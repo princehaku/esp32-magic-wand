@@ -1,0 +1,114 @@
+{
+  "stl_types": 18,
+  "total_printed_pieces": 21,
+  "parts": [
+    {
+      "file": "STL/grip_rear_upper.stl",
+      "quantity": 1,
+      "size_bytes": 598184,
+      "sha256": "aeee5d3402e81de3e913af3c62f2e9cd4aed0cb31180739477115495338dc008"
+    },
+    {
+      "file": "STL/grip_rear_lower.stl",
+      "quantity": 1,
+      "size_bytes": 762384,
+      "sha256": "39a5ec79fae94940e605e8ef499cbb52d884a2b6abbbef69e75d9ade0017c372"
+    },
+    {
+      "file": "STL/grip_front_camera_upper.stl",
+      "quantity": 1,
+      "size_bytes": 3344084,
+      "sha256": "c69b9d9727f01f7456b3b142338780d6bc750c8a59b820d823e7a373a91af12b"
+    },
+    {
+      "file": "STL/grip_front_camera_lower.stl",
+      "quantity": 1,
+      "size_bytes": 1344784,
+      "sha256": "8491e5941dfcde73ac06fb1e6eef590050a412126203f4fd494c8b0633623184"
+    },
+    {
+      "file": "STL/shaft_1_upper.stl",
+      "quantity": 1,
+      "size_bytes": 379084,
+      "sha256": "b276cc13e303c3fe5771c7beaec8d1b79ccca6659daa603b1ede0d11c37316e8"
+    },
+    {
+      "file": "STL/shaft_1_lower.stl",
+      "quantity": 1,
+      "size_bytes": 282884,
+      "sha256": "4c4c8bab08fa7dc39829d26f12521f6d79aa83e7140e6142890b4f18c8256f0c"
+    },
+    {
+      "file": "STL/shaft_2_upper.stl",
+      "quantity": 1,
+      "size_bytes": 235584,
+      "sha256": "93efe27b4b86d83a4b55387618e7fc1b05b6394a069de721b6a552f693942073"
+    },
+    {
+      "file": "STL/shaft_2_lower.stl",
+      "quantity": 1,
+      "size_bytes": 277084,
+      "sha256": "b0206f1bbf5406025b30d36752820a35b72e9784dd916890e8935c8919156738"
+    },
+    {
+      "file": "STL/shaft_3_upper.stl",
+      "quantity": 1,
+      "size_bytes": 167784,
+      "sha256": "dfee7b3348489714d10e118f03852286d042d98b9152cd3c212573dbad91bcd0"
+    },
+    {
+      "file": "STL/shaft_3_lower.stl",
+      "quantity": 1,
+      "size_bytes": 222684,
+      "sha256": "3012db436b644086b8b08b5a7fff19bf78e9b24dc566e286fd7efec428621690"
+    },
+    {
+      "file": "STL/battery_tray.stl",
+      "quantity": 1,
+      "size_bytes": 3484,
+      "sha256": "d1ed132f61cac523a257cb7d596c7a4f5073f10df068b408f1d62dccbd465f19"
+    },
+    {
+      "file": "STL/mainboard_cradle.stl",
+      "quantity": 1,
+      "size_bytes": 2284,
+      "sha256": "38796dbc050106def7b4c291c1fea294fd0789c43fd7d8f2e383b17bba9f671c"
+    },
+    {
+      "file": "STL/camera_holder_trial.stl",
+      "quantity": 1,
+      "size_bytes": 16684,
+      "sha256": "a01da66cc34a83df53f535657d9e8a7fc0b4aaa6c86a6d696d64b18e2976ce20"
+    },
+    {
+      "file": "STL/thumb_plunger_trial.stl",
+      "quantity": 1,
+      "size_bytes": 31484,
+      "sha256": "cee418372dbaabd4b0163d62ccb6a28186f0b933899b8077370b1e4088f24f58"
+    },
+    {
+      "file": "STL/shaft_sleeve_01_print_1.stl",
+      "quantity": 1,
+      "size_bytes": 31684,
+      "sha256": "6b14cbfa5d11251251a378d033f9b034291ac7dfaee212b20f5e4b9260345abb"
+    },
+    {
+      "file": "STL/shaft_sleeve_02_print_1.stl",
+      "quantity": 1,
+      "size_bytes": 31684,
+      "sha256": "0b60bc6075965103eb6ca9295ca48091714dc0a6a41c1b080474cb5e9611b7bd"
+    },
+    {
+      "file": "STL/shaft_sleeve_03_print_1.stl",
+      "quantity": 1,
+      "size_bytes": 31684,
+      "sha256": "66038dfd4fd6d06f9f8b41aa93f9361df93f99a91a879856daf88825390ffc95"
+    },
+    {
+      "file": "STL/grip_alignment_pin_print_4.stl",
+      "quantity": 4,
+      "size_bytes": 15684,
+      "sha256": "779da1f8a5ddc165907af969d4a4cf94f237e766eb482fe6b078d8f0d1441508"
+    }
+  ]
+}

@@ -1,0 +1,128 @@
+{
+  "version": "v0.1",
+  "units": "mm",
+  "assembled_length_mm": 300,
+  "part_count": 10,
+  "parts": [
+    {
+      "part": "grip_rear_upper",
+      "watertight": true,
+      "positive_volume": true,
+      "components": 1,
+      "print_size_mm": [
+        36.0,
+        54.0,
+        17.98
+      ],
+      "triangles": 3292
+    },
+    {
+      "part": "grip_rear_lower",
+      "watertight": true,
+      "positive_volume": true,
+      "components": 1,
+      "print_size_mm": [
+        36.0,
+        54.0,
+        17.98
+      ],
+      "triangles": 2760
+    },
+    {
+      "part": "grip_front_upper",
+      "watertight": true,
+      "positive_volume": true,
+      "components": 1,
+      "print_size_mm": [
+        36.0,
+        54.0,
+        18.0
+      ],
+      "triangles": 5096
+    },
+    {
+      "part": "grip_front_lower",
+      "watertight": true,
+      "positive_volume": true,
+      "components": 1,
+      "print_size_mm": [
+        36.0,
+        54.0,
+        17.98
+      ],
+      "triangles": 3344
+    },
+    {
+      "part": "shaft_rear_upper",
+      "watertight": true,
+      "positive_volume": true,
+      "components": 1,
+      "print_size_mm": [
+        22.0,
+        90.0,
+        10.99
+      ],
+      "triangles": 2818
+    },
+    {
+      "part": "shaft_rear_lower",
+      "watertight": true,
+      "positive_volume": true,
+      "components": 1,
+      "print_size_mm": [
+        22.0,
+        90.0,
+        10.99
+      ],
+      "triangles": 2494
+    },
+    {
+      "part": "shaft_front_upper",
+      "watertight": true,
+      "positive_volume": true,
+      "components": 1,
+      "print_size_mm": [
+        17.56,
+        72.0,
+        8.77
+      ],
+      "triangles": 2642
+    },
+    {
+      "part": "shaft_front_lower",
+      "watertight": true,
+      "positive_volume": true,
+      "components": 1,
+      "print_size_mm": [
+        17.56,
+        72.0,
+        8.77
+      ],
+      "triangles": 2506
+    },
+    {
+      "part": "camera_head_upper",
+      "watertight": true,
+      "positive_volume": true,
+      "components": 1,
+      "print_size_mm": [
+        38.0,
+        30.0,
+        18.98
+      ],
+      "triangles": 1676
+    },
+    {
+      "part": "camera_head_lower",
+      "watertight": true,
+      "positive_volume": true,
+      "components": 1,
+      "print_size_mm": [
+        38.0,
+        30.0,
+        18.98
+      ],
+      "triangles": 1444
+    }
+  ]
+}

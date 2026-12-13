@@ -1,0 +1,92 @@
+[
+  {
+    "id": 0,
+    "family": "tag36h11",
+    "original_pixels": [
+      10,
+      10
+    ],
+    "black_bounds_pixels": [
+      1,
+      1,
+      9,
+      9
+    ],
+    "decoder_validated": false
+  },
+  {
+    "id": 1,
+    "family": "tag36h11",
+    "original_pixels": [
+      10,
+      10
+    ],
+    "black_bounds_pixels": [
+      1,
+      1,
+      9,
+      9
+    ],
+    "decoder_validated": false
+  },
+  {
+    "id": 2,
+    "family": "tag36h11",
+    "original_pixels": [
+      10,
+      10
+    ],
+    "black_bounds_pixels": [
+      1,
+      1,
+      9,
+      9
+    ],
+    "decoder_validated": false
+  },
+  {
+    "id": 3,
+    "family": "tag36h11",
+    "original_pixels": [
+      10,
+      10
+    ],
+    "black_bounds_pixels": [
+      1,
+      1,
+      9,
+      9
+    ],
+    "decoder_validated": false
+  },
+  {
+    "id": 4,
+    "family": "tag36h11",
+    "original_pixels": [
+      10,
+      10
+    ],
+    "black_bounds_pixels": [
+      1,
+      1,
+      9,
+      9
+    ],
+    "decoder_validated": false
+  },
+  {
+    "id": 5,
+    "family": "tag36h11",
+    "original_pixels": [
+      10,
+      10
+    ],
+    "black_bounds_pixels": [
+      1,
+      1,
+      9,
+      9
+    ],
+    "decoder_validated": false
+  }
+]

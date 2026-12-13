@@ -1,0 +1,14 @@
+# Preserve generated geometry and vendor assets without text diff noise.
+*.step binary
+*.stp binary
+*.stl binary
+*.pdf binary
+*.png binary
+*.jpg binary
+*.jpeg binary
+
+# Python csv.writer emits valid CRLF records; do not flag the CR as whitespace.
+*.csv whitespace=cr-at-eol
+
+# Saved vendor web pages are source snapshots, not formatted project code.
+research/**/*.html -whitespace

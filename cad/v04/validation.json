@@ -1,0 +1,16 @@
+{
+  "stage": "appearance CAD only; not a hardware enclosure",
+  "length_mm": 340,
+  "mesh_bounds_mm": [
+    21.965736389160156,
+    19.043176651000977,
+    340.0
+  ],
+  "watertight": true,
+  "positive_volume": true,
+  "components": 1,
+  "electronics_fit_verified": false,
+  "battery_retained_as_requirement": true,
+  "camera_location_verified": false,
+  "solid_appearance_model_not_split_for_printer": true
+}

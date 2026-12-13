@@ -1,0 +1,274 @@
+{
+  "version": "v0.3",
+  "units": "mm",
+  "length_mm": 350,
+  "battery_reference": "Adafruit 2750 / 36x19.6x5.2mm; pouch + connector must be verified",
+  "board_reference": "official Seeed downloadable STEP, original camera included conservatively; exact purchased revision not verified",
+  "camera_proxy_mm": [
+    8.5,
+    8.5,
+    5.2
+  ],
+  "camera_location": "grip-root forward offset, y=12mm, not the thin tip",
+  "camera_center_ray_clear_of_shaft": true,
+  "full_camera_fov_verified": false,
+  "interference_mm3": {
+    "shell_battery_mm3": 0.0,
+    "shell_official_board_mm3": 0.0,
+    "shell_camera_proxy_mm3": 0.0,
+    "tray_battery_mm3": 0.0,
+    "cradle_official_board_mm3": 0.0,
+    "holder_camera_proxy_mm3": 0.0,
+    "shell_tray_mm3": 0.0,
+    "shell_cradle_mm3": 0.0,
+    "shell_camera_holder_mm3": 0.0,
+    "shell_thumb_plunger_mm3": 0.0,
+    "shell_motor_mm3": 0.0,
+    "shell_driver_reserve_mm3": 0.0,
+    "shell_switch_reserve_mm3": 0.0,
+    "shell_indicator_mm3": 0.0,
+    "motor_driver_mm3": 0.0,
+    "driver_plunger_mm3": 0.0,
+    "driver_board_mm3": 0.0,
+    "motor_battery_mm3": 0.0
+  },
+  "printable_stl_types": 18,
+  "parts": [
+    {
+      "part": "grip_rear_upper",
+      "watertight": true,
+      "positive_volume": true,
+      "components": 1,
+      "print_size_mm": [
+        32.0,
+        60.0,
+        16.0
+      ]
+    },
+    {
+      "part": "grip_rear_lower",
+      "watertight": true,
+      "positive_volume": true,
+      "components": 1,
+      "print_size_mm": [
+        32.0,
+        60.0,
+        16.54
+      ]
+    },
+    {
+      "part": "grip_front_camera_upper",
+      "watertight": true,
+      "positive_volume": true,
+      "components": 1,
+      "print_size_mm": [
+        32.39,
+        72.0,
+        21.0
+      ]
+    },
+    {
+      "part": "grip_front_camera_lower",
+      "watertight": true,
+      "positive_volume": true,
+      "components": 1,
+      "print_size_mm": [
+        32.04,
+        72.0,
+        16.07
+      ]
+    },
+    {
+      "part": "shaft_1_upper",
+      "watertight": true,
+      "positive_volume": true,
+      "components": 1,
+      "print_size_mm": [
+        15.0,
+        75.0,
+        7.5
+      ]
+    },
+    {
+      "part": "shaft_1_lower",
+      "watertight": true,
+      "positive_volume": true,
+      "components": 1,
+      "print_size_mm": [
+        15.0,
+        75.0,
+        7.5
+      ]
+    },
+    {
+      "part": "shaft_2_upper",
+      "watertight": true,
+      "positive_volume": true,
+      "components": 1,
+      "print_size_mm": [
+        10.9,
+        75.0,
+        5.45
+      ]
+    },
+    {
+      "part": "shaft_2_lower",
+      "watertight": true,
+      "positive_volume": true,
+      "components": 1,
+      "print_size_mm": [
+        10.9,
+        75.0,
+        5.45
+      ]
+    },
+    {
+      "part": "shaft_3_upper",
+      "watertight": true,
+      "positive_volume": true,
+      "components": 1,
+      "print_size_mm": [
+        7.62,
+        68.0,
+        3.81
+      ]
+    },
+    {
+      "part": "shaft_3_lower",
+      "watertight": true,
+      "positive_volume": true,
+      "components": 1,
+      "print_size_mm": [
+        7.62,
+        68.0,
+        3.81
+      ]
+    },
+    {
+      "part": "battery_tray",
+      "watertight": true,
+      "positive_volume": true,
+      "components": 1,
+      "print_size_mm": [
+        23.0,
+        40.0,
+        8.6
+      ]
+    },
+    {
+      "part": "mainboard_cradle",
+      "watertight": true,
+      "positive_volume": true,
+      "components": 1,
+      "print_size_mm": [
+        21.2,
+        29.0,
+        8.8
+      ]
+    },
+    {
+      "part": "camera_holder_trial",
+      "watertight": true,
+      "positive_volume": true,
+      "components": 1,
+      "print_size_mm": [
+        14.29,
+        14.3,
+        6.2
+      ]
+    },
+    {
+      "part": "thumb_plunger_trial",
+      "watertight": true,
+      "positive_volume": true,
+      "components": 1,
+      "print_size_mm": [
+        8.0,
+        8.0,
+        5.9
+      ]
+    },
+    {
+      "part": "shaft_sleeve_01_print_1",
+      "watertight": true,
+      "positive_volume": true,
+      "components": 1,
+      "print_size_mm": [
+        6.8,
+        6.8,
+        13.0
+      ]
+    },
+    {
+      "part": "shaft_sleeve_02_print_1",
+      "watertight": true,
+      "positive_volume": true,
+      "components": 1,
+      "print_size_mm": [
+        5.2,
+        5.2,
+        11.0
+      ]
+    },
+    {
+      "part": "shaft_sleeve_03_print_1",
+      "watertight": true,
+      "positive_volume": true,
+      "components": 1,
+      "print_size_mm": [
+        3.9,
+        3.9,
+        9.0
+      ]
+    },
+    {
+      "part": "grip_alignment_pin_print_4",
+      "watertight": true,
+      "positive_volume": true,
+      "components": 1,
+      "print_size_mm": [
+        2.0,
+        2.0,
+        7.6
+      ]
+    }
+  ],
+  "not_verified": [
+    "physical assembly",
+    "exact FPC connector and bend radius",
+    "camera complete optical window and view cone",
+    "USB alignment on purchased board",
+    "actual switch and button travel",
+    "battery connector, swelling allowance, temperature and power load",
+    "slicing and printing",
+    "firmware and home-assistant behavior"
+  ],
+  "minimum_shaft_socket_wall_nominal_mm": 1.5181818181818176,
+  "power_and_layout": {
+    "battery_bay_mm": [
+      24,
+      17,
+      42
+    ],
+    "board_bay_mm": [
+      22.4,
+      18.4,
+      34
+    ],
+    "driver_reserve_mm": [
+      12,
+      4,
+      8
+    ],
+    "motor_proxy_mm": [
+      10,
+      2.7
+    ],
+    "switch_proxy_mm": [
+      6,
+      4,
+      3
+    ],
+    "charging": "open removable upper shell to access original USB; no unverified external USB alignment"
+  }
+}

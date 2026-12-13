@@ -1,0 +1,22 @@
+{
+  "battery2750": {
+    "transverse_mm": [
+      19.6,
+      5.2
+    ],
+    "wall_mm": 2,
+    "clearance_per_face_mm": 0.6,
+    "required_outer_diameter_mm": 25.76235281397671,
+    "fits_A_30mm_conservative_envelope": true
+  },
+  "battery4237_not_recommended_for_A": {
+    "transverse_mm": [
+      25,
+      5
+    ],
+    "wall_mm": 2,
+    "clearance_per_face_mm": 0.6,
+    "required_outer_diameter_mm": 30.923595599399423,
+    "fits_A_30mm_conservative_envelope": false
+  }
+}

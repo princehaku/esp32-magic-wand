@@ -1,0 +1,68 @@
+[
+  {
+    "id": "A",
+    "name": "HARRY / NATURAL WOOD",
+    "length": 350,
+    "grip_od": 30,
+    "reference": "harry-reference.jpg",
+    "color": "#4d2c1b",
+    "wall_mm": 2,
+    "clearance_per_face_mm": 0.6,
+    "required_od_for_envelope_mm": 28.291274144190083,
+    "camera_factory_orientation": "SIDEWAYS - forward optical layout NOT verified",
+    "envelope_fit": true,
+    "outside_envelope_volume_mm3": 0,
+    "inner_diameter_mm": 26,
+    "official_step_dimensions_mm": [
+      24.363340291762498,
+      13.95999998509884,
+      17.780000000000022
+    ],
+    "optical_fit": false,
+    "battery_fit": "Unselected; reserve a separate axial compartment, no unverified battery dimensions"
+  },
+  {
+    "id": "B",
+    "name": "HERMIONE / FINE VINE",
+    "length": 365,
+    "grip_od": 26,
+    "reference": "hermione-reference.jpg",
+    "color": "#a18150",
+    "wall_mm": 2,
+    "clearance_per_face_mm": 0.6,
+    "required_od_for_envelope_mm": 28.291274144190083,
+    "camera_factory_orientation": "SIDEWAYS - forward optical layout NOT verified",
+    "envelope_fit": false,
+    "outside_envelope_volume_mm3": 144.1246227306669,
+    "inner_diameter_mm": 22,
+    "official_step_dimensions_mm": [
+      24.363340291762498,
+      13.95999998509884,
+      17.780000000000022
+    ],
+    "optical_fit": false,
+    "battery_fit": "Unselected; reserve a separate axial compartment, no unverified battery dimensions"
+  },
+  {
+    "id": "C",
+    "name": "ELDER / KNOTTED WOOD",
+    "length": 370,
+    "grip_od": 34,
+    "reference": "elder-reference.jpg",
+    "color": "#65584b",
+    "wall_mm": 2,
+    "clearance_per_face_mm": 0.6,
+    "required_od_for_envelope_mm": 28.291274144190083,
+    "camera_factory_orientation": "SIDEWAYS - forward optical layout NOT verified",
+    "envelope_fit": true,
+    "outside_envelope_volume_mm3": 0,
+    "inner_diameter_mm": 30,
+    "official_step_dimensions_mm": [
+      24.363340291762498,
+      13.95999998509884,
+      17.780000000000022
+    ],
+    "optical_fit": false,
+    "battery_fit": "Unselected; reserve a separate axial compartment, no unverified battery dimensions"
+  }
+]

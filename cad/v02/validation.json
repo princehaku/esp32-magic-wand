@@ -1,0 +1,93 @@
+{
+  "length_mm": 320,
+  "parts": [
+    {
+      "part": "segment_01_front",
+      "watertight": true,
+      "positive_volume": true,
+      "components": 1,
+      "size_mm": [
+        28.96,
+        80.0,
+        14.51
+      ]
+    },
+    {
+      "part": "segment_01_back",
+      "watertight": true,
+      "positive_volume": true,
+      "components": 1,
+      "size_mm": [
+        27.99,
+        80.0,
+        14.85
+      ]
+    },
+    {
+      "part": "segment_02_front",
+      "watertight": true,
+      "positive_volume": true,
+      "components": 1,
+      "size_mm": [
+        23.98,
+        80.0,
+        12.8
+      ]
+    },
+    {
+      "part": "segment_02_back",
+      "watertight": true,
+      "positive_volume": true,
+      "components": 1,
+      "size_mm": [
+        23.98,
+        80.0,
+        10.69
+      ]
+    },
+    {
+      "part": "segment_03_front",
+      "watertight": true,
+      "positive_volume": true,
+      "components": 1,
+      "size_mm": [
+        11.85,
+        80.0,
+        6.24
+      ]
+    },
+    {
+      "part": "segment_03_back",
+      "watertight": true,
+      "positive_volume": true,
+      "components": 1,
+      "size_mm": [
+        11.84,
+        80.0,
+        5.62
+      ]
+    },
+    {
+      "part": "segment_04_front",
+      "watertight": true,
+      "positive_volume": true,
+      "components": 1,
+      "size_mm": [
+        11.96,
+        80.0,
+        5.42
+      ]
+    },
+    {
+      "part": "segment_04_back",
+      "watertight": true,
+      "positive_volume": true,
+      "components": 1,
+      "size_mm": [
+        12.01,
+        80.0,
+        6.6
+      ]
+    }
+  ]
+}

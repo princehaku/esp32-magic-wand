@@ -1,0 +1,24 @@
+# Local Python environments and caches
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.DS_Store
+
+# Local secrets / device-specific credentials
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+include/config.h
+secrets.yaml
+secrets.yml
+
+# Reproducible bundles / downloaded archives (sources and models are tracked)
+*.zip
+
+# Obsolete V0.3 connector superseded by three individually sized sleeves
+cad/v03/shaft_sleeve_print_3.stl

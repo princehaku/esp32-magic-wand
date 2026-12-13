@@ -1,0 +1,20 @@
+{
+  "source": "Official Seeed Studio downloadable STEP",
+  "bbox_mm": {
+    "x": 24.363340291762498,
+    "y": 13.95999998509884,
+    "z": 17.780000000000022
+  },
+  "min_mm": [
+    -8.973341314413569,
+    -0.24999998509883903,
+    -15.00139995541252
+  ],
+  "max_mm": [
+    15.389998977348931,
+    13.71,
+    2.7786000445875025
+  ],
+  "solids": 103,
+  "note": "Published model may differ from latest shipped camera; nominal PCB footprint is not full assembly envelope."
+}
