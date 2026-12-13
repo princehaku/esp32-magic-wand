@@ -1,0 +1,3799 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<export version="E">
+  <design>
+    <source>/Users/m4/apps/x2d/esp-wander/hardware/revA/kicad/wand.kicad_sch</source>
+    <date>2026-12-13T17:57:09</date>
+    <tool>Eeschema 10.0.8</tool>
+    <sheet number="1" name="/" tstamps="/">
+      <title_block>
+        <title>ESP Wander custom circuit / REV A0</title>
+        <company/>
+        <rev>DRAFT NOT FOR FAB</rev>
+        <date/>
+        <source>wand.kicad_sch</source>
+        <comment number="1" value=""/>
+        <comment number="2" value=""/>
+        <comment number="3" value=""/>
+        <comment number="4" value=""/>
+        <comment number="5" value=""/>
+        <comment number="6" value=""/>
+        <comment number="7" value=""/>
+        <comment number="8" value=""/>
+        <comment number="9" value=""/>
+      </title_block>
+    </sheet>
+    <sheet number="2" name="/USB-C + protected 1S battery + power-path + 3V3 buck-boost/" tstamps="/1f9bffed-7157-546b-87f9-b5d533fcc6ad/">
+      <title_block>
+        <title>power</title>
+        <company/>
+        <rev>A0 / DRAFT NOT FOR FAB</rev>
+        <date/>
+        <source>power.kicad_sch</source>
+        <comment number="1" value=""/>
+        <comment number="2" value=""/>
+        <comment number="3" value=""/>
+        <comment number="4" value=""/>
+        <comment number="5" value=""/>
+        <comment number="6" value=""/>
+        <comment number="7" value=""/>
+        <comment number="8" value=""/>
+        <comment number="9" value=""/>
+      </title_block>
+    </sheet>
+    <sheet number="3" name="/ESP32-S3-PICO-1-N8R8 / no external flash or crystal/" tstamps="/dcdb0853-08b1-59d1-bb9a-13f62099f167/">
+      <title_block>
+        <title>mcu rf</title>
+        <company/>
+        <rev>A0 / DRAFT NOT FOR FAB</rev>
+        <date/>
+        <source>mcu_rf.kicad_sch</source>
+        <comment number="1" value=""/>
+        <comment number="2" value=""/>
+        <comment number="3" value=""/>
+        <comment number="4" value=""/>
+        <comment number="5" value=""/>
+        <comment number="6" value=""/>
+        <comment number="7" value=""/>
+        <comment number="8" value=""/>
+        <comment number="9" value=""/>
+      </title_block>
+    </sheet>
+    <sheet number="4" name="/OV5640 FPC24 + switched 2V8 / 1V5 camera rails/" tstamps="/51904b8c-2959-5c42-b843-c2d2c37a6ee0/">
+      <title_block>
+        <title>camera rails</title>
+        <company/>
+        <rev>A0 / DRAFT NOT FOR FAB</rev>
+        <date/>
+        <source>camera_rails.kicad_sch</source>
+        <comment number="1" value=""/>
+        <comment number="2" value=""/>
+        <comment number="3" value=""/>
+        <comment number="4" value=""/>
+        <comment number="5" value=""/>
+        <comment number="6" value=""/>
+        <comment number="7" value=""/>
+        <comment number="8" value=""/>
+        <comment number="9" value=""/>
+      </title_block>
+    </sheet>
+    <sheet number="5" name="/Camera voltage translation: no 3V3 direct drive into 2V8 IO/" tstamps="/70777de7-4a41-50ac-ae70-f6ddf4d490ee/">
+      <title_block>
+        <title>camera levels</title>
+        <company/>
+        <rev>A0 / DRAFT NOT FOR FAB</rev>
+        <date/>
+        <source>camera_levels.kicad_sch</source>
+        <comment number="1" value=""/>
+        <comment number="2" value=""/>
+        <comment number="3" value=""/>
+        <comment number="4" value=""/>
+        <comment number="5" value=""/>
+        <comment number="6" value=""/>
+        <comment number="7" value=""/>
+        <comment number="8" value=""/>
+        <comment number="9" value=""/>
+      </title_block>
+    </sheet>
+    <sheet number="6" name="/PDM microphone + haptic driver + fuel gauge + spell button/" tstamps="/b37bd453-14b9-5c38-95f9-cbc1ae015c95/">
+      <title_block>
+        <title>audio haptics gauge</title>
+        <company/>
+        <rev>A0 / DRAFT NOT FOR FAB</rev>
+        <date/>
+        <source>audio_haptics_gauge.kicad_sch</source>
+        <comment number="1" value=""/>
+        <comment number="2" value=""/>
+        <comment number="3" value=""/>
+        <comment number="4" value=""/>
+        <comment number="5" value=""/>
+        <comment number="6" value=""/>
+        <comment number="7" value=""/>
+        <comment number="8" value=""/>
+        <comment number="9" value=""/>
+      </title_block>
+    </sheet>
+  </design>
+  <components>
+    <comp ref="C1">
+      <value>1uF 10V</value>
+      <fields>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="Wand" part="C" description=""/>
+      <property name="Sheetname" value="USB-C + protected 1S battery + power-path + 3V3 buck-boost"/>
+      <property name="Sheetfile" value="power.kicad_sch"/>
+      <sheetpath names="/USB-C + protected 1S battery + power-path + 3V3 buck-boost/" tstamps="/1f9bffed-7157-546b-87f9-b5d533fcc6ad/"/>
+      <tstamps>b60f5074-426b-5ab1-97f5-ef4e80f9e48e</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="C2">
+      <value>4.7uF 10V</value>
+      <fields>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="Wand" part="C" description=""/>
+      <property name="Sheetname" value="USB-C + protected 1S battery + power-path + 3V3 buck-boost"/>
+      <property name="Sheetfile" value="power.kicad_sch"/>
+      <sheetpath names="/USB-C + protected 1S battery + power-path + 3V3 buck-boost/" tstamps="/1f9bffed-7157-546b-87f9-b5d533fcc6ad/"/>
+      <tstamps>76b85202-e144-594d-9667-5f3f8ab7bccc</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="C3">
+      <value>10uF 10V</value>
+      <fields>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="Wand" part="C" description=""/>
+      <property name="Sheetname" value="USB-C + protected 1S battery + power-path + 3V3 buck-boost"/>
+      <property name="Sheetfile" value="power.kicad_sch"/>
+      <sheetpath names="/USB-C + protected 1S battery + power-path + 3V3 buck-boost/" tstamps="/1f9bffed-7157-546b-87f9-b5d533fcc6ad/"/>
+      <tstamps>1812c9e9-a96f-5276-b366-bd893b5df0b8</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="C4">
+      <value>10uF 10V</value>
+      <fields>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="Wand" part="C" description=""/>
+      <property name="Sheetname" value="USB-C + protected 1S battery + power-path + 3V3 buck-boost"/>
+      <property name="Sheetfile" value="power.kicad_sch"/>
+      <sheetpath names="/USB-C + protected 1S battery + power-path + 3V3 buck-boost/" tstamps="/1f9bffed-7157-546b-87f9-b5d533fcc6ad/"/>
+      <tstamps>aa7053ea-a87c-5156-b08d-ae69ba69b60a</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="C5">
+      <value>22uF 10V X5R</value>
+      <fields>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="Wand" part="C" description=""/>
+      <property name="Sheetname" value="USB-C + protected 1S battery + power-path + 3V3 buck-boost"/>
+      <property name="Sheetfile" value="power.kicad_sch"/>
+      <sheetpath names="/USB-C + protected 1S battery + power-path + 3V3 buck-boost/" tstamps="/1f9bffed-7157-546b-87f9-b5d533fcc6ad/"/>
+      <tstamps>70e6ba74-164b-5432-94ab-fce32e9c36b4</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="C6">
+      <value>22uF 10V X5R</value>
+      <fields>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="Wand" part="C" description=""/>
+      <property name="Sheetname" value="USB-C + protected 1S battery + power-path + 3V3 buck-boost"/>
+      <property name="Sheetfile" value="power.kicad_sch"/>
+      <sheetpath names="/USB-C + protected 1S battery + power-path + 3V3 buck-boost/" tstamps="/1f9bffed-7157-546b-87f9-b5d533fcc6ad/"/>
+      <tstamps>4021b4c3-475b-598d-b49d-57aa2883699a</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="D1">
+      <value>Charge indicator LED</value>
+      <fields>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="Wand" part="LED" description=""/>
+      <property name="Sheetname" value="USB-C + protected 1S battery + power-path + 3V3 buck-boost"/>
+      <property name="Sheetfile" value="power.kicad_sch"/>
+      <sheetpath names="/USB-C + protected 1S battery + power-path + 3V3 buck-boost/" tstamps="/1f9bffed-7157-546b-87f9-b5d533fcc6ad/"/>
+      <tstamps>d4e470f6-14fd-5919-8f9a-4546a20a54eb</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="J1">
+      <value>USB-C USB2.0 receptacle; MPN/contact orientation REVIEW</value>
+      <fields>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="Wand" part="USB2" description=""/>
+      <property name="Sheetname" value="USB-C + protected 1S battery + power-path + 3V3 buck-boost"/>
+      <property name="Sheetfile" value="power.kicad_sch"/>
+      <sheetpath names="/USB-C + protected 1S battery + power-path + 3V3 buck-boost/" tstamps="/1f9bffed-7157-546b-87f9-b5d533fcc6ad/"/>
+      <tstamps>e42b03e2-0917-58dd-adc9-0b3bd9e54cb9</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="A1"/>
+            <pin num="A4"/>
+            <pin num="A5"/>
+            <pin num="A6"/>
+            <pin num="A7"/>
+            <pin num="A9"/>
+            <pin num="A12"/>
+            <pin num="B1"/>
+            <pin num="B4"/>
+            <pin num="B5"/>
+            <pin num="B6"/>
+            <pin num="B7"/>
+            <pin num="B9"/>
+            <pin num="B12"/>
+            <pin num="SH"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="J2">
+      <value>Protected 1S cell / keyed JST-PH; verify polarity</value>
+      <footprint>Connector_JST:JST_PH_B2B-PH-K_1x02_P2.00mm_Vertical</footprint>
+      <fields>
+        <field name="Footprint">Connector_JST:JST_PH_B2B-PH-K_1x02_P2.00mm_Vertical</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="Wand" part="JST2" description=""/>
+      <property name="Sheetname" value="USB-C + protected 1S battery + power-path + 3V3 buck-boost"/>
+      <property name="Sheetfile" value="power.kicad_sch"/>
+      <sheetpath names="/USB-C + protected 1S battery + power-path + 3V3 buck-boost/" tstamps="/1f9bffed-7157-546b-87f9-b5d533fcc6ad/"/>
+      <tstamps>fce37cd6-b5d6-5c35-8b8f-ce17008c0665</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="J3">
+      <value>10k 103AT-2 thermistor on cell; NOT fixed bypass</value>
+      <fields>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="Wand" part="NTC2" description=""/>
+      <property name="Sheetname" value="USB-C + protected 1S battery + power-path + 3V3 buck-boost"/>
+      <property name="Sheetfile" value="power.kicad_sch"/>
+      <sheetpath names="/USB-C + protected 1S battery + power-path + 3V3 buck-boost/" tstamps="/1f9bffed-7157-546b-87f9-b5d533fcc6ad/"/>
+      <tstamps>0bbd310a-f622-5abe-80ea-30b34cedcd50</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="L1">
+      <value>0.47uH shielded / Isat&gt;=5A; MPN REVIEW</value>
+      <fields>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="Wand" part="L" description=""/>
+      <property name="Sheetname" value="USB-C + protected 1S battery + power-path + 3V3 buck-boost"/>
+      <property name="Sheetfile" value="power.kicad_sch"/>
+      <sheetpath names="/USB-C + protected 1S battery + power-path + 3V3 buck-boost/" tstamps="/1f9bffed-7157-546b-87f9-b5d533fcc6ad/"/>
+      <tstamps>4eb9ef5b-472c-5cc1-b909-cea785e81b45</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="R1">
+      <value>5.1k 1%</value>
+      <fields>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="Wand" part="R" description=""/>
+      <property name="Sheetname" value="USB-C + protected 1S battery + power-path + 3V3 buck-boost"/>
+      <property name="Sheetfile" value="power.kicad_sch"/>
+      <sheetpath names="/USB-C + protected 1S battery + power-path + 3V3 buck-boost/" tstamps="/1f9bffed-7157-546b-87f9-b5d533fcc6ad/"/>
+      <tstamps>1d95fa9d-1e69-5cb4-af27-0ae9f4e6e6bb</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="R2">
+      <value>5.1k 1%</value>
+      <fields>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="Wand" part="R" description=""/>
+      <property name="Sheetname" value="USB-C + protected 1S battery + power-path + 3V3 buck-boost"/>
+      <property name="Sheetfile" value="power.kicad_sch"/>
+      <sheetpath names="/USB-C + protected 1S battery + power-path + 3V3 buck-boost/" tstamps="/1f9bffed-7157-546b-87f9-b5d533fcc6ad/"/>
+      <tstamps>c644088d-286a-59c4-b909-507cd32d1842</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="R3">
+      <value>3.57k 1% / nominal 249mA</value>
+      <fields>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="Wand" part="R" description=""/>
+      <property name="Sheetname" value="USB-C + protected 1S battery + power-path + 3V3 buck-boost"/>
+      <property name="Sheetfile" value="power.kicad_sch"/>
+      <sheetpath names="/USB-C + protected 1S battery + power-path + 3V3 buck-boost/" tstamps="/1f9bffed-7157-546b-87f9-b5d533fcc6ad/"/>
+      <tstamps>a724a575-c3e6-53fd-98b8-4eafe32070d4</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="R4">
+      <value>3.24k 1% / fallback only</value>
+      <fields>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="Wand" part="R" description=""/>
+      <property name="Sheetname" value="USB-C + protected 1S battery + power-path + 3V3 buck-boost"/>
+      <property name="Sheetfile" value="power.kicad_sch"/>
+      <sheetpath names="/USB-C + protected 1S battery + power-path + 3V3 buck-boost/" tstamps="/1f9bffed-7157-546b-87f9-b5d533fcc6ad/"/>
+      <tstamps>134de10e-da64-5728-85a5-d029a8f00d53</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="R5">
+      <value>49.9k 1%</value>
+      <fields>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="Wand" part="R" description=""/>
+      <property name="Sheetname" value="USB-C + protected 1S battery + power-path + 3V3 buck-boost"/>
+      <property name="Sheetfile" value="power.kicad_sch"/>
+      <sheetpath names="/USB-C + protected 1S battery + power-path + 3V3 buck-boost/" tstamps="/1f9bffed-7157-546b-87f9-b5d533fcc6ad/"/>
+      <tstamps>e5e9aa5e-66ad-50aa-a3d2-6efb9f12e80e</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="R6">
+      <value>1.21k 1% / USB500 nominal 10mA</value>
+      <fields>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="Wand" part="R" description=""/>
+      <property name="Sheetname" value="USB-C + protected 1S battery + power-path + 3V3 buck-boost"/>
+      <property name="Sheetfile" value="power.kicad_sch"/>
+      <sheetpath names="/USB-C + protected 1S battery + power-path + 3V3 buck-boost/" tstamps="/1f9bffed-7157-546b-87f9-b5d533fcc6ad/"/>
+      <tstamps>15b13968-6936-564f-aa51-d6cce03f5922</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="R7">
+      <value>100k default USB100</value>
+      <fields>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="Wand" part="R" description=""/>
+      <property name="Sheetname" value="USB-C + protected 1S battery + power-path + 3V3 buck-boost"/>
+      <property name="Sheetfile" value="power.kicad_sch"/>
+      <sheetpath names="/USB-C + protected 1S battery + power-path + 3V3 buck-boost/" tstamps="/1f9bffed-7157-546b-87f9-b5d533fcc6ad/"/>
+      <tstamps>f9882825-cafd-5c38-838b-98ca7b00aa03</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="R8">
+      <value>2.2k</value>
+      <fields>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="Wand" part="R" description=""/>
+      <property name="Sheetname" value="USB-C + protected 1S battery + power-path + 3V3 buck-boost"/>
+      <property name="Sheetfile" value="power.kicad_sch"/>
+      <sheetpath names="/USB-C + protected 1S battery + power-path + 3V3 buck-boost/" tstamps="/1f9bffed-7157-546b-87f9-b5d533fcc6ad/"/>
+      <tstamps>a1385a53-de1c-5831-9405-b4f962c3d9e3</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="R9">
+      <value>100k</value>
+      <fields>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="Wand" part="R" description=""/>
+      <property name="Sheetname" value="USB-C + protected 1S battery + power-path + 3V3 buck-boost"/>
+      <property name="Sheetfile" value="power.kicad_sch"/>
+      <sheetpath names="/USB-C + protected 1S battery + power-path + 3V3 buck-boost/" tstamps="/1f9bffed-7157-546b-87f9-b5d533fcc6ad/"/>
+      <tstamps>4fc547b6-3cb7-5f9f-8307-2b2a8fdcff35</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="R10">
+      <value>560k 1%</value>
+      <fields>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="Wand" part="R" description=""/>
+      <property name="Sheetname" value="USB-C + protected 1S battery + power-path + 3V3 buck-boost"/>
+      <property name="Sheetfile" value="power.kicad_sch"/>
+      <sheetpath names="/USB-C + protected 1S battery + power-path + 3V3 buck-boost/" tstamps="/1f9bffed-7157-546b-87f9-b5d533fcc6ad/"/>
+      <tstamps>0d95168c-fa95-5a22-9468-fe26ae6ff5fb</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="R11">
+      <value>100k 1%</value>
+      <fields>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="Wand" part="R" description=""/>
+      <property name="Sheetname" value="USB-C + protected 1S battery + power-path + 3V3 buck-boost"/>
+      <property name="Sheetfile" value="power.kicad_sch"/>
+      <sheetpath names="/USB-C + protected 1S battery + power-path + 3V3 buck-boost/" tstamps="/1f9bffed-7157-546b-87f9-b5d533fcc6ad/"/>
+      <tstamps>b354b53d-4568-5160-a667-f6239c7ebed1</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="R12">
+      <value>100k</value>
+      <fields>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="Wand" part="R" description=""/>
+      <property name="Sheetname" value="USB-C + protected 1S battery + power-path + 3V3 buck-boost"/>
+      <property name="Sheetfile" value="power.kicad_sch"/>
+      <sheetpath names="/USB-C + protected 1S battery + power-path + 3V3 buck-boost/" tstamps="/1f9bffed-7157-546b-87f9-b5d533fcc6ad/"/>
+      <tstamps>61511355-eed2-59b3-a205-6aa608c22f73</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="SW1">
+      <value>Main ON/OFF; switch regulator EN only</value>
+      <fields>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="Wand" part="SW" description=""/>
+      <property name="Sheetname" value="USB-C + protected 1S battery + power-path + 3V3 buck-boost"/>
+      <property name="Sheetfile" value="power.kicad_sch"/>
+      <sheetpath names="/USB-C + protected 1S battery + power-path + 3V3 buck-boost/" tstamps="/1f9bffed-7157-546b-87f9-b5d533fcc6ad/"/>
+      <tstamps>2a2f7815-cd28-57e2-90e1-11ef8eeeed8d</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="TP1">
+      <value>CHG_PGOODn</value>
+      <footprint>TestPoint:TestPoint_Pad_D1.0mm</footprint>
+      <fields>
+        <field name="Footprint">TestPoint:TestPoint_Pad_D1.0mm</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="Wand" part="TP" description=""/>
+      <property name="Sheetname" value="USB-C + protected 1S battery + power-path + 3V3 buck-boost"/>
+      <property name="Sheetfile" value="power.kicad_sch"/>
+      <sheetpath names="/USB-C + protected 1S battery + power-path + 3V3 buck-boost/" tstamps="/1f9bffed-7157-546b-87f9-b5d533fcc6ad/"/>
+      <tstamps>7201928e-03a1-5e89-bfbc-f405a818ed79</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="TP2">
+      <value>BUCK_PG</value>
+      <footprint>TestPoint:TestPoint_Pad_D1.0mm</footprint>
+      <fields>
+        <field name="Footprint">TestPoint:TestPoint_Pad_D1.0mm</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="Wand" part="TP" description=""/>
+      <property name="Sheetname" value="USB-C + protected 1S battery + power-path + 3V3 buck-boost"/>
+      <property name="Sheetfile" value="power.kicad_sch"/>
+      <sheetpath names="/USB-C + protected 1S battery + power-path + 3V3 buck-boost/" tstamps="/1f9bffed-7157-546b-87f9-b5d533fcc6ad/"/>
+      <tstamps>17c6aefb-60af-512a-885a-a5d195f16f06</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="U1">
+      <value>USBLC6-2SC6</value>
+      <footprint>Package_TO_SOT_SMD:SOT-23-6</footprint>
+      <datasheet>https://www.st.com/resource/en/datasheet/usblc6-2.pdf</datasheet>
+      <fields>
+        <field name="Footprint">Package_TO_SOT_SMD:SOT-23-6</field>
+        <field name="Datasheet">https://www.st.com/resource/en/datasheet/usblc6-2.pdf</field>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="Wand" part="USBLC6" description=""/>
+      <property name="Sheetname" value="USB-C + protected 1S battery + power-path + 3V3 buck-boost"/>
+      <property name="Sheetfile" value="power.kicad_sch"/>
+      <sheetpath names="/USB-C + protected 1S battery + power-path + 3V3 buck-boost/" tstamps="/1f9bffed-7157-546b-87f9-b5d533fcc6ad/"/>
+      <tstamps>b82f2777-a127-5301-80d4-a5dcd4d262c7</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+            <pin num="3"/>
+            <pin num="4"/>
+            <pin num="5"/>
+            <pin num="6"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="U2">
+      <value>BQ24074RGTR</value>
+      <footprint>Package_DFN_QFN:VQFN-16-1EP_3x3mm_P0.5mm_EP1.6x1.6mm</footprint>
+      <datasheet>https://www.ti.com/lit/ds/symlink/bq24074.pdf</datasheet>
+      <fields>
+        <field name="Footprint">Package_DFN_QFN:VQFN-16-1EP_3x3mm_P0.5mm_EP1.6x1.6mm</field>
+        <field name="Datasheet">https://www.ti.com/lit/ds/symlink/bq24074.pdf</field>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="Wand" part="BQ24074" description=""/>
+      <property name="Sheetname" value="USB-C + protected 1S battery + power-path + 3V3 buck-boost"/>
+      <property name="Sheetfile" value="power.kicad_sch"/>
+      <sheetpath names="/USB-C + protected 1S battery + power-path + 3V3 buck-boost/" tstamps="/1f9bffed-7157-546b-87f9-b5d533fcc6ad/"/>
+      <tstamps>272f0e7c-a5a0-5940-965b-60ed8e012208</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+            <pin num="3"/>
+            <pin num="4"/>
+            <pin num="5"/>
+            <pin num="6"/>
+            <pin num="7"/>
+            <pin num="8"/>
+            <pin num="9"/>
+            <pin num="10"/>
+            <pin num="11"/>
+            <pin num="12"/>
+            <pin num="13"/>
+            <pin num="14"/>
+            <pin num="15"/>
+            <pin num="16"/>
+            <pin num="17"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="U3">
+      <value>TPS63802DLAR</value>
+      <datasheet>https://www.ti.com/lit/ds/symlink/tps63802.pdf</datasheet>
+      <fields>
+        <field name="Footprint"/>
+        <field name="Datasheet">https://www.ti.com/lit/ds/symlink/tps63802.pdf</field>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="Wand" part="TPS63802" description=""/>
+      <property name="Sheetname" value="USB-C + protected 1S battery + power-path + 3V3 buck-boost"/>
+      <property name="Sheetfile" value="power.kicad_sch"/>
+      <sheetpath names="/USB-C + protected 1S battery + power-path + 3V3 buck-boost/" tstamps="/1f9bffed-7157-546b-87f9-b5d533fcc6ad/"/>
+      <tstamps>5454c3e6-eb27-5c65-b5ae-73405f50f2b9</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+            <pin num="3"/>
+            <pin num="4"/>
+            <pin num="5"/>
+            <pin num="6"/>
+            <pin num="7"/>
+            <pin num="8"/>
+            <pin num="9"/>
+            <pin num="10"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="C7">
+      <value>100nF local at each supply</value>
+      <fields>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="Wand" part="C" description=""/>
+      <property name="Sheetname" value="ESP32-S3-PICO-1-N8R8 / no external flash or crystal"/>
+      <property name="Sheetfile" value="mcu_rf.kicad_sch"/>
+      <sheetpath names="/ESP32-S3-PICO-1-N8R8 / no external flash or crystal/" tstamps="/dcdb0853-08b1-59d1-bb9a-13f62099f167/"/>
+      <tstamps>9849144b-654a-5ffa-acf5-28cc67636404</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="C8">
+      <value>100nF local at each supply</value>
+      <fields>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="Wand" part="C" description=""/>
+      <property name="Sheetname" value="ESP32-S3-PICO-1-N8R8 / no external flash or crystal"/>
+      <property name="Sheetfile" value="mcu_rf.kicad_sch"/>
+      <sheetpath names="/ESP32-S3-PICO-1-N8R8 / no external flash or crystal/" tstamps="/dcdb0853-08b1-59d1-bb9a-13f62099f167/"/>
+      <tstamps>c9f3ac95-1336-59e4-b784-0d51e1201ad5</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="C9">
+      <value>100nF local at each supply</value>
+      <fields>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="Wand" part="C" description=""/>
+      <property name="Sheetname" value="ESP32-S3-PICO-1-N8R8 / no external flash or crystal"/>
+      <property name="Sheetfile" value="mcu_rf.kicad_sch"/>
+      <sheetpath names="/ESP32-S3-PICO-1-N8R8 / no external flash or crystal/" tstamps="/dcdb0853-08b1-59d1-bb9a-13f62099f167/"/>
+      <tstamps>c090f739-adef-5601-bac2-41c1f833edcc</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="C10">
+      <value>100nF local at each supply</value>
+      <fields>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="Wand" part="C" description=""/>
+      <property name="Sheetname" value="ESP32-S3-PICO-1-N8R8 / no external flash or crystal"/>
+      <property name="Sheetfile" value="mcu_rf.kicad_sch"/>
+      <sheetpath names="/ESP32-S3-PICO-1-N8R8 / no external flash or crystal/" tstamps="/dcdb0853-08b1-59d1-bb9a-13f62099f167/"/>
+      <tstamps>71b36399-a639-5719-bce5-12bb591fd7dc</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="C11">
+      <value>100nF local at each supply</value>
+      <fields>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="Wand" part="C" description=""/>
+      <property name="Sheetname" value="ESP32-S3-PICO-1-N8R8 / no external flash or crystal"/>
+      <property name="Sheetfile" value="mcu_rf.kicad_sch"/>
+      <sheetpath names="/ESP32-S3-PICO-1-N8R8 / no external flash or crystal/" tstamps="/dcdb0853-08b1-59d1-bb9a-13f62099f167/"/>
+      <tstamps>e68c070b-7618-57d8-aa17-80f2fdcc71ac</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="C12">
+      <value>100nF local at each supply</value>
+      <fields>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="Wand" part="C" description=""/>
+      <property name="Sheetname" value="ESP32-S3-PICO-1-N8R8 / no external flash or crystal"/>
+      <property name="Sheetfile" value="mcu_rf.kicad_sch"/>
+      <sheetpath names="/ESP32-S3-PICO-1-N8R8 / no external flash or crystal/" tstamps="/dcdb0853-08b1-59d1-bb9a-13f62099f167/"/>
+      <tstamps>54ba6c81-e391-52bd-8b51-2757a7f6a8c3</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="C13">
+      <value>22uF local bulk</value>
+      <fields>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="Wand" part="C" description=""/>
+      <property name="Sheetname" value="ESP32-S3-PICO-1-N8R8 / no external flash or crystal"/>
+      <property name="Sheetfile" value="mcu_rf.kicad_sch"/>
+      <sheetpath names="/ESP32-S3-PICO-1-N8R8 / no external flash or crystal/" tstamps="/dcdb0853-08b1-59d1-bb9a-13f62099f167/"/>
+      <tstamps>2f2af81e-8627-580c-9e4c-0230c6cb104d</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="C14">
+      <value>100nF per reference</value>
+      <fields>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="Wand" part="C" description=""/>
+      <property name="Sheetname" value="ESP32-S3-PICO-1-N8R8 / no external flash or crystal"/>
+      <property name="Sheetfile" value="mcu_rf.kicad_sch"/>
+      <sheetpath names="/ESP32-S3-PICO-1-N8R8 / no external flash or crystal/" tstamps="/dcdb0853-08b1-59d1-bb9a-13f62099f167/"/>
+      <tstamps>3b3f0829-234f-5342-8537-7e27ba7e4134</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="C15">
+      <value>1uF</value>
+      <fields>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="Wand" part="C" description=""/>
+      <property name="Sheetname" value="ESP32-S3-PICO-1-N8R8 / no external flash or crystal"/>
+      <property name="Sheetfile" value="mcu_rf.kicad_sch"/>
+      <sheetpath names="/ESP32-S3-PICO-1-N8R8 / no external flash or crystal/" tstamps="/dcdb0853-08b1-59d1-bb9a-13f62099f167/"/>
+      <tstamps>455e02a8-3d8f-5670-aefd-271b64a8cc28</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="C16">
+      <value>DNP RF tuning</value>
+      <fields>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="Wand" part="C" description=""/>
+      <property name="Sheetname" value="ESP32-S3-PICO-1-N8R8 / no external flash or crystal"/>
+      <property name="Sheetfile" value="mcu_rf.kicad_sch"/>
+      <property name="dnp"/>
+      <sheetpath names="/ESP32-S3-PICO-1-N8R8 / no external flash or crystal/" tstamps="/dcdb0853-08b1-59d1-bb9a-13f62099f167/"/>
+      <tstamps>241b0aee-8421-5f59-95ac-c6ab83c50352</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="C17">
+      <value>DNP RF tuning</value>
+      <fields>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="Wand" part="C" description=""/>
+      <property name="Sheetname" value="ESP32-S3-PICO-1-N8R8 / no external flash or crystal"/>
+      <property name="Sheetfile" value="mcu_rf.kicad_sch"/>
+      <property name="dnp"/>
+      <sheetpath names="/ESP32-S3-PICO-1-N8R8 / no external flash or crystal/" tstamps="/dcdb0853-08b1-59d1-bb9a-13f62099f167/"/>
+      <tstamps>4404f36e-7b46-5e64-8521-d7409fa5af31</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="J4">
+      <value>External 2.4GHz antenna / U.FL</value>
+      <footprint>Connector_Coaxial:U.FL_Hirose_U.FL-R-SMT-1_Vertical</footprint>
+      <fields>
+        <field name="Footprint">Connector_Coaxial:U.FL_Hirose_U.FL-R-SMT-1_Vertical</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="Wand" part="UFL" description=""/>
+      <property name="Sheetname" value="ESP32-S3-PICO-1-N8R8 / no external flash or crystal"/>
+      <property name="Sheetfile" value="mcu_rf.kicad_sch"/>
+      <sheetpath names="/ESP32-S3-PICO-1-N8R8 / no external flash or crystal/" tstamps="/dcdb0853-08b1-59d1-bb9a-13f62099f167/"/>
+      <tstamps>79e952f8-de80-540e-a5eb-9f51bb749746</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+            <pin num="3"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="R13">
+      <value>10k</value>
+      <fields>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="Wand" part="R" description=""/>
+      <property name="Sheetname" value="ESP32-S3-PICO-1-N8R8 / no external flash or crystal"/>
+      <property name="Sheetfile" value="mcu_rf.kicad_sch"/>
+      <sheetpath names="/ESP32-S3-PICO-1-N8R8 / no external flash or crystal/" tstamps="/dcdb0853-08b1-59d1-bb9a-13f62099f167/"/>
+      <tstamps>beb51f72-5846-52a8-9ae3-4efdb00e6cd6</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="R14">
+      <value>10k</value>
+      <fields>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="Wand" part="R" description=""/>
+      <property name="Sheetname" value="ESP32-S3-PICO-1-N8R8 / no external flash or crystal"/>
+      <property name="Sheetfile" value="mcu_rf.kicad_sch"/>
+      <sheetpath names="/ESP32-S3-PICO-1-N8R8 / no external flash or crystal/" tstamps="/dcdb0853-08b1-59d1-bb9a-13f62099f167/"/>
+      <tstamps>a246396a-fba9-5ab0-abda-595bcf827df5</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="R15">
+      <value>10k</value>
+      <fields>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="Wand" part="R" description=""/>
+      <property name="Sheetname" value="ESP32-S3-PICO-1-N8R8 / no external flash or crystal"/>
+      <property name="Sheetfile" value="mcu_rf.kicad_sch"/>
+      <sheetpath names="/ESP32-S3-PICO-1-N8R8 / no external flash or crystal/" tstamps="/dcdb0853-08b1-59d1-bb9a-13f62099f167/"/>
+      <tstamps>90997954-ab89-5e2b-9239-cfba233b8434</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="R16">
+      <value>10k</value>
+      <fields>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="Wand" part="R" description=""/>
+      <property name="Sheetname" value="ESP32-S3-PICO-1-N8R8 / no external flash or crystal"/>
+      <property name="Sheetfile" value="mcu_rf.kicad_sch"/>
+      <sheetpath names="/ESP32-S3-PICO-1-N8R8 / no external flash or crystal/" tstamps="/dcdb0853-08b1-59d1-bb9a-13f62099f167/"/>
+      <tstamps>843e4636-193c-5fb7-83fa-6b02e714a486</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="R17">
+      <value>10k</value>
+      <fields>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="Wand" part="R" description=""/>
+      <property name="Sheetname" value="ESP32-S3-PICO-1-N8R8 / no external flash or crystal"/>
+      <property name="Sheetfile" value="mcu_rf.kicad_sch"/>
+      <sheetpath names="/ESP32-S3-PICO-1-N8R8 / no external flash or crystal/" tstamps="/dcdb0853-08b1-59d1-bb9a-13f62099f167/"/>
+      <tstamps>4a702f81-8354-5974-a96e-35213fa23a25</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="R18">
+      <value>22R; final SI tune</value>
+      <fields>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="Wand" part="R" description=""/>
+      <property name="Sheetname" value="ESP32-S3-PICO-1-N8R8 / no external flash or crystal"/>
+      <property name="Sheetfile" value="mcu_rf.kicad_sch"/>
+      <sheetpath names="/ESP32-S3-PICO-1-N8R8 / no external flash or crystal/" tstamps="/dcdb0853-08b1-59d1-bb9a-13f62099f167/"/>
+      <tstamps>1ae14b6e-9388-5d8d-8b25-572ba7b58874</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="R19">
+      <value>22R; final SI tune</value>
+      <fields>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="Wand" part="R" description=""/>
+      <property name="Sheetname" value="ESP32-S3-PICO-1-N8R8 / no external flash or crystal"/>
+      <property name="Sheetfile" value="mcu_rf.kicad_sch"/>
+      <sheetpath names="/ESP32-S3-PICO-1-N8R8 / no external flash or crystal/" tstamps="/dcdb0853-08b1-59d1-bb9a-13f62099f167/"/>
+      <tstamps>36874f35-e1f2-5367-b566-de6b5151cb3b</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="R20">
+      <value>0R 0402 tuneable RF series</value>
+      <fields>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="Wand" part="R" description=""/>
+      <property name="Sheetname" value="ESP32-S3-PICO-1-N8R8 / no external flash or crystal"/>
+      <property name="Sheetfile" value="mcu_rf.kicad_sch"/>
+      <sheetpath names="/ESP32-S3-PICO-1-N8R8 / no external flash or crystal/" tstamps="/dcdb0853-08b1-59d1-bb9a-13f62099f167/"/>
+      <tstamps>6d6289cf-8539-56f5-bf58-8935c703a696</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="SW2">
+      <value>RESET service button</value>
+      <fields>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="Wand" part="SW" description=""/>
+      <property name="Sheetname" value="ESP32-S3-PICO-1-N8R8 / no external flash or crystal"/>
+      <property name="Sheetfile" value="mcu_rf.kicad_sch"/>
+      <sheetpath names="/ESP32-S3-PICO-1-N8R8 / no external flash or crystal/" tstamps="/dcdb0853-08b1-59d1-bb9a-13f62099f167/"/>
+      <tstamps>55c435b9-46b4-5480-9feb-b1f57865c898</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="SW3">
+      <value>BOOT service button</value>
+      <fields>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="Wand" part="SW" description=""/>
+      <property name="Sheetname" value="ESP32-S3-PICO-1-N8R8 / no external flash or crystal"/>
+      <property name="Sheetfile" value="mcu_rf.kicad_sch"/>
+      <sheetpath names="/ESP32-S3-PICO-1-N8R8 / no external flash or crystal/" tstamps="/dcdb0853-08b1-59d1-bb9a-13f62099f167/"/>
+      <tstamps>64f79cbf-72fe-54cc-8997-66ccffa6a692</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="TP3">
+      <value>UART_TX</value>
+      <footprint>TestPoint:TestPoint_Pad_D1.0mm</footprint>
+      <fields>
+        <field name="Footprint">TestPoint:TestPoint_Pad_D1.0mm</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="Wand" part="TP" description=""/>
+      <property name="Sheetname" value="ESP32-S3-PICO-1-N8R8 / no external flash or crystal"/>
+      <property name="Sheetfile" value="mcu_rf.kicad_sch"/>
+      <sheetpath names="/ESP32-S3-PICO-1-N8R8 / no external flash or crystal/" tstamps="/dcdb0853-08b1-59d1-bb9a-13f62099f167/"/>
+      <tstamps>7a46381c-8787-54bf-9049-d2e4fe9a03d1</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="TP4">
+      <value>UART_RX</value>
+      <footprint>TestPoint:TestPoint_Pad_D1.0mm</footprint>
+      <fields>
+        <field name="Footprint">TestPoint:TestPoint_Pad_D1.0mm</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="Wand" part="TP" description=""/>
+      <property name="Sheetname" value="ESP32-S3-PICO-1-N8R8 / no external flash or crystal"/>
+      <property name="Sheetfile" value="mcu_rf.kicad_sch"/>
+      <sheetpath names="/ESP32-S3-PICO-1-N8R8 / no external flash or crystal/" tstamps="/dcdb0853-08b1-59d1-bb9a-13f62099f167/"/>
+      <tstamps>03c7e68f-f2cd-5e3a-a543-d19506d5014b</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="TP5">
+      <value>GND</value>
+      <footprint>TestPoint:TestPoint_Pad_D1.0mm</footprint>
+      <fields>
+        <field name="Footprint">TestPoint:TestPoint_Pad_D1.0mm</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="Wand" part="TP" description=""/>
+      <property name="Sheetname" value="ESP32-S3-PICO-1-N8R8 / no external flash or crystal"/>
+      <property name="Sheetfile" value="mcu_rf.kicad_sch"/>
+      <sheetpath names="/ESP32-S3-PICO-1-N8R8 / no external flash or crystal/" tstamps="/dcdb0853-08b1-59d1-bb9a-13f62099f167/"/>
+      <tstamps>4eb676f7-99ee-5903-91ce-8ef1579a98eb</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="TP6">
+      <value>BOOT0</value>
+      <footprint>TestPoint:TestPoint_Pad_D1.0mm</footprint>
+      <fields>
+        <field name="Footprint">TestPoint:TestPoint_Pad_D1.0mm</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="Wand" part="TP" description=""/>
+      <property name="Sheetname" value="ESP32-S3-PICO-1-N8R8 / no external flash or crystal"/>
+      <property name="Sheetfile" value="mcu_rf.kicad_sch"/>
+      <sheetpath names="/ESP32-S3-PICO-1-N8R8 / no external flash or crystal/" tstamps="/dcdb0853-08b1-59d1-bb9a-13f62099f167/"/>
+      <tstamps>8f6005a6-17c4-577f-9df3-e49a223e166b</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="TP7">
+      <value>MCU_EN</value>
+      <footprint>TestPoint:TestPoint_Pad_D1.0mm</footprint>
+      <fields>
+        <field name="Footprint">TestPoint:TestPoint_Pad_D1.0mm</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="Wand" part="TP" description=""/>
+      <property name="Sheetname" value="ESP32-S3-PICO-1-N8R8 / no external flash or crystal"/>
+      <property name="Sheetfile" value="mcu_rf.kicad_sch"/>
+      <sheetpath names="/ESP32-S3-PICO-1-N8R8 / no external flash or crystal/" tstamps="/dcdb0853-08b1-59d1-bb9a-13f62099f167/"/>
+      <tstamps>99fa9094-3ffe-5e4b-b32f-aade53ffccbe</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="U4">
+      <value>ESP32-S3-PICO-1-N8R8</value>
+      <datasheet>https://documentation.espressif.com/esp32-s3-pico-1_datasheet_en.pdf</datasheet>
+      <fields>
+        <field name="Footprint"/>
+        <field name="Datasheet">https://documentation.espressif.com/esp32-s3-pico-1_datasheet_en.pdf</field>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="Wand" part="ESP32_S3_PICO_1_N8R8" description=""/>
+      <property name="Sheetname" value="ESP32-S3-PICO-1-N8R8 / no external flash or crystal"/>
+      <property name="Sheetfile" value="mcu_rf.kicad_sch"/>
+      <sheetpath names="/ESP32-S3-PICO-1-N8R8 / no external flash or crystal/" tstamps="/dcdb0853-08b1-59d1-bb9a-13f62099f167/"/>
+      <tstamps>6896d4a5-dd93-5530-b453-0cb31a0a87ad</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+            <pin num="3"/>
+            <pin num="4"/>
+            <pin num="5"/>
+            <pin num="6"/>
+            <pin num="7"/>
+            <pin num="8"/>
+            <pin num="9"/>
+            <pin num="10"/>
+            <pin num="11"/>
+            <pin num="12"/>
+            <pin num="13"/>
+            <pin num="14"/>
+            <pin num="15"/>
+            <pin num="16"/>
+            <pin num="17"/>
+            <pin num="18"/>
+            <pin num="19"/>
+            <pin num="20"/>
+            <pin num="21"/>
+            <pin num="22"/>
+            <pin num="23"/>
+            <pin num="24"/>
+            <pin num="25"/>
+            <pin num="26"/>
+            <pin num="27"/>
+            <pin num="28"/>
+            <pin num="29"/>
+            <pin num="30"/>
+            <pin num="31"/>
+            <pin num="32"/>
+            <pin num="33"/>
+            <pin num="34"/>
+            <pin num="35"/>
+            <pin num="36"/>
+            <pin num="37"/>
+            <pin num="38"/>
+            <pin num="39"/>
+            <pin num="40"/>
+            <pin num="41"/>
+            <pin num="42"/>
+            <pin num="43"/>
+            <pin num="44"/>
+            <pin num="45"/>
+            <pin num="46"/>
+            <pin num="47"/>
+            <pin num="48"/>
+            <pin num="49"/>
+            <pin num="50"/>
+            <pin num="51"/>
+            <pin num="52"/>
+            <pin num="53"/>
+            <pin num="54"/>
+            <pin num="55"/>
+            <pin num="56"/>
+            <pin num="57"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="C18">
+      <value>1uF LDO input</value>
+      <fields>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="Wand" part="C" description=""/>
+      <property name="Sheetname" value="OV5640 FPC24 + switched 2V8 / 1V5 camera rails"/>
+      <property name="Sheetfile" value="camera_rails.kicad_sch"/>
+      <sheetpath names="/OV5640 FPC24 + switched 2V8 / 1V5 camera rails/" tstamps="/51904b8c-2959-5c42-b843-c2d2c37a6ee0/"/>
+      <tstamps>8cd75503-ddf4-52b6-a953-568239a37e34</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="C19">
+      <value>1uF</value>
+      <fields>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="Wand" part="C" description=""/>
+      <property name="Sheetname" value="OV5640 FPC24 + switched 2V8 / 1V5 camera rails"/>
+      <property name="Sheetfile" value="camera_rails.kicad_sch"/>
+      <sheetpath names="/OV5640 FPC24 + switched 2V8 / 1V5 camera rails/" tstamps="/51904b8c-2959-5c42-b843-c2d2c37a6ee0/"/>
+      <tstamps>f87ec867-b3f9-5193-9689-d9e6210121b5</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="C20">
+      <value>1uF</value>
+      <fields>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="Wand" part="C" description=""/>
+      <property name="Sheetname" value="OV5640 FPC24 + switched 2V8 / 1V5 camera rails"/>
+      <property name="Sheetfile" value="camera_rails.kicad_sch"/>
+      <sheetpath names="/OV5640 FPC24 + switched 2V8 / 1V5 camera rails/" tstamps="/51904b8c-2959-5c42-b843-c2d2c37a6ee0/"/>
+      <tstamps>2b444c9e-2023-5a94-904a-980957ad5cea</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="C21">
+      <value>1uF</value>
+      <fields>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="Wand" part="C" description=""/>
+      <property name="Sheetname" value="OV5640 FPC24 + switched 2V8 / 1V5 camera rails"/>
+      <property name="Sheetfile" value="camera_rails.kicad_sch"/>
+      <sheetpath names="/OV5640 FPC24 + switched 2V8 / 1V5 camera rails/" tstamps="/51904b8c-2959-5c42-b843-c2d2c37a6ee0/"/>
+      <tstamps>edabf073-ea65-5186-85bb-463866b20ed8</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="C22">
+      <value>100nF</value>
+      <fields>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="Wand" part="C" description=""/>
+      <property name="Sheetname" value="OV5640 FPC24 + switched 2V8 / 1V5 camera rails"/>
+      <property name="Sheetfile" value="camera_rails.kicad_sch"/>
+      <sheetpath names="/OV5640 FPC24 + switched 2V8 / 1V5 camera rails/" tstamps="/51904b8c-2959-5c42-b843-c2d2c37a6ee0/"/>
+      <tstamps>7d2c5e32-3567-517e-a811-e61bdcc6caf4</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="C23">
+      <value>100nF at FPC</value>
+      <fields>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="Wand" part="C" description=""/>
+      <property name="Sheetname" value="OV5640 FPC24 + switched 2V8 / 1V5 camera rails"/>
+      <property name="Sheetfile" value="camera_rails.kicad_sch"/>
+      <sheetpath names="/OV5640 FPC24 + switched 2V8 / 1V5 camera rails/" tstamps="/51904b8c-2959-5c42-b843-c2d2c37a6ee0/"/>
+      <tstamps>cc0fc74e-ff75-51c2-ad6f-1eed724c93ec</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="C24">
+      <value>100nF at FPC</value>
+      <fields>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="Wand" part="C" description=""/>
+      <property name="Sheetname" value="OV5640 FPC24 + switched 2V8 / 1V5 camera rails"/>
+      <property name="Sheetfile" value="camera_rails.kicad_sch"/>
+      <sheetpath names="/OV5640 FPC24 + switched 2V8 / 1V5 camera rails/" tstamps="/51904b8c-2959-5c42-b843-c2d2c37a6ee0/"/>
+      <tstamps>d67d8b74-2a39-5466-82c9-283a16ca0651</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="FB1">
+      <value>600R@100MHz, low DCR, &gt;150mA; MPN REVIEW</value>
+      <fields>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="Wand" part="FB" description=""/>
+      <property name="Sheetname" value="OV5640 FPC24 + switched 2V8 / 1V5 camera rails"/>
+      <property name="Sheetfile" value="camera_rails.kicad_sch"/>
+      <sheetpath names="/OV5640 FPC24 + switched 2V8 / 1V5 camera rails/" tstamps="/51904b8c-2959-5c42-b843-c2d2c37a6ee0/"/>
+      <tstamps>e593c08f-9a80-54e7-85ee-3f74e54d5c7b</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="J5">
+      <value>OV5640 fixed module FPC24; connector MPN/orientation REVIEW</value>
+      <datasheet>https://files.seeedstudio.com/wiki/SeeedStudio-XIAO-ESP32S3/new-res/OV5640_Camera_Module_Specification.pdf</datasheet>
+      <fields>
+        <field name="Footprint"/>
+        <field name="Datasheet">https://files.seeedstudio.com/wiki/SeeedStudio-XIAO-ESP32S3/new-res/OV5640_Camera_Module_Specification.pdf</field>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="Wand" part="OV5640_FPC24" description=""/>
+      <property name="Sheetname" value="OV5640 FPC24 + switched 2V8 / 1V5 camera rails"/>
+      <property name="Sheetfile" value="camera_rails.kicad_sch"/>
+      <sheetpath names="/OV5640 FPC24 + switched 2V8 / 1V5 camera rails/" tstamps="/51904b8c-2959-5c42-b843-c2d2c37a6ee0/"/>
+      <tstamps>59a5824a-7864-5957-8cda-d3c51101b0c3</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+            <pin num="3"/>
+            <pin num="4"/>
+            <pin num="5"/>
+            <pin num="6"/>
+            <pin num="7"/>
+            <pin num="8"/>
+            <pin num="9"/>
+            <pin num="10"/>
+            <pin num="11"/>
+            <pin num="12"/>
+            <pin num="13"/>
+            <pin num="14"/>
+            <pin num="15"/>
+            <pin num="16"/>
+            <pin num="17"/>
+            <pin num="18"/>
+            <pin num="19"/>
+            <pin num="20"/>
+            <pin num="21"/>
+            <pin num="22"/>
+            <pin num="23"/>
+            <pin num="24"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="R21">
+      <value>100k</value>
+      <fields>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="Wand" part="R" description=""/>
+      <property name="Sheetname" value="OV5640 FPC24 + switched 2V8 / 1V5 camera rails"/>
+      <property name="Sheetfile" value="camera_rails.kicad_sch"/>
+      <sheetpath names="/OV5640 FPC24 + switched 2V8 / 1V5 camera rails/" tstamps="/51904b8c-2959-5c42-b843-c2d2c37a6ee0/"/>
+      <tstamps>85f60030-8d9d-562e-a0e5-66e4e5eb534a</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="R22">
+      <value>4.7k</value>
+      <fields>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="Wand" part="R" description=""/>
+      <property name="Sheetname" value="OV5640 FPC24 + switched 2V8 / 1V5 camera rails"/>
+      <property name="Sheetfile" value="camera_rails.kicad_sch"/>
+      <sheetpath names="/OV5640 FPC24 + switched 2V8 / 1V5 camera rails/" tstamps="/51904b8c-2959-5c42-b843-c2d2c37a6ee0/"/>
+      <tstamps>f22a6973-d9d8-526c-b24d-305fa19043c6</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="R23">
+      <value>4.7k</value>
+      <fields>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="Wand" part="R" description=""/>
+      <property name="Sheetname" value="OV5640 FPC24 + switched 2V8 / 1V5 camera rails"/>
+      <property name="Sheetfile" value="camera_rails.kicad_sch"/>
+      <sheetpath names="/OV5640 FPC24 + switched 2V8 / 1V5 camera rails/" tstamps="/51904b8c-2959-5c42-b843-c2d2c37a6ee0/"/>
+      <tstamps>ede3a163-5bca-51bf-bbba-81a3477de4da</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="U5">
+      <value>TLV70028DCKR</value>
+      <footprint>Package_TO_SOT_SMD:SOT-353_SC-70-5</footprint>
+      <datasheet>https://www.ti.com/lit/ds/symlink/tlv700.pdf</datasheet>
+      <fields>
+        <field name="Footprint">Package_TO_SOT_SMD:SOT-353_SC-70-5</field>
+        <field name="Datasheet">https://www.ti.com/lit/ds/symlink/tlv700.pdf</field>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="Wand" part="TLV70028" description=""/>
+      <property name="Sheetname" value="OV5640 FPC24 + switched 2V8 / 1V5 camera rails"/>
+      <property name="Sheetfile" value="camera_rails.kicad_sch"/>
+      <sheetpath names="/OV5640 FPC24 + switched 2V8 / 1V5 camera rails/" tstamps="/51904b8c-2959-5c42-b843-c2d2c37a6ee0/"/>
+      <tstamps>57c694cd-261a-57e4-b66d-c15ce1f8c82b</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+            <pin num="3"/>
+            <pin num="4"/>
+            <pin num="5"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="U6">
+      <value>TLV70015DCKR</value>
+      <footprint>Package_TO_SOT_SMD:SOT-353_SC-70-5</footprint>
+      <datasheet>https://www.ti.com/lit/ds/symlink/tlv700.pdf</datasheet>
+      <fields>
+        <field name="Footprint">Package_TO_SOT_SMD:SOT-353_SC-70-5</field>
+        <field name="Datasheet">https://www.ti.com/lit/ds/symlink/tlv700.pdf</field>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="Wand" part="TLV70015" description=""/>
+      <property name="Sheetname" value="OV5640 FPC24 + switched 2V8 / 1V5 camera rails"/>
+      <property name="Sheetfile" value="camera_rails.kicad_sch"/>
+      <sheetpath names="/OV5640 FPC24 + switched 2V8 / 1V5 camera rails/" tstamps="/51904b8c-2959-5c42-b843-c2d2c37a6ee0/"/>
+      <tstamps>eb48e405-f818-555f-9b6a-99856887549c</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+            <pin num="3"/>
+            <pin num="4"/>
+            <pin num="5"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="C25">
+      <value>100nF translator A</value>
+      <fields>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="Wand" part="C" description=""/>
+      <property name="Sheetname" value="Camera voltage translation: no 3V3 direct drive into 2V8 IO"/>
+      <property name="Sheetfile" value="camera_levels.kicad_sch"/>
+      <sheetpath names="/Camera voltage translation: no 3V3 direct drive into 2V8 IO/" tstamps="/70777de7-4a41-50ac-ae70-f6ddf4d490ee/"/>
+      <tstamps>559aa556-0e24-5f5b-825c-37f212172fcf</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="C26">
+      <value>100nF translator B</value>
+      <fields>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="Wand" part="C" description=""/>
+      <property name="Sheetname" value="Camera voltage translation: no 3V3 direct drive into 2V8 IO"/>
+      <property name="Sheetfile" value="camera_levels.kicad_sch"/>
+      <sheetpath names="/Camera voltage translation: no 3V3 direct drive into 2V8 IO/" tstamps="/70777de7-4a41-50ac-ae70-f6ddf4d490ee/"/>
+      <tstamps>750f4d99-49b5-5974-900e-44d31a38cd2f</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="C27">
+      <value>100nF translator A</value>
+      <fields>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="Wand" part="C" description=""/>
+      <property name="Sheetname" value="Camera voltage translation: no 3V3 direct drive into 2V8 IO"/>
+      <property name="Sheetfile" value="camera_levels.kicad_sch"/>
+      <sheetpath names="/Camera voltage translation: no 3V3 direct drive into 2V8 IO/" tstamps="/70777de7-4a41-50ac-ae70-f6ddf4d490ee/"/>
+      <tstamps>1c94cf2d-ce40-5464-ae66-1597f408c264</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="C28">
+      <value>100nF translator B</value>
+      <fields>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="Wand" part="C" description=""/>
+      <property name="Sheetname" value="Camera voltage translation: no 3V3 direct drive into 2V8 IO"/>
+      <property name="Sheetfile" value="camera_levels.kicad_sch"/>
+      <sheetpath names="/Camera voltage translation: no 3V3 direct drive into 2V8 IO/" tstamps="/70777de7-4a41-50ac-ae70-f6ddf4d490ee/"/>
+      <tstamps>745387d1-04b0-5c5c-9439-51a343d733f3</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="C29">
+      <value>100nF translator A</value>
+      <fields>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="Wand" part="C" description=""/>
+      <property name="Sheetname" value="Camera voltage translation: no 3V3 direct drive into 2V8 IO"/>
+      <property name="Sheetfile" value="camera_levels.kicad_sch"/>
+      <sheetpath names="/Camera voltage translation: no 3V3 direct drive into 2V8 IO/" tstamps="/70777de7-4a41-50ac-ae70-f6ddf4d490ee/"/>
+      <tstamps>6136e0e4-5425-5af8-ad5f-7a186566ce99</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="C30">
+      <value>100nF translator B</value>
+      <fields>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="Wand" part="C" description=""/>
+      <property name="Sheetname" value="Camera voltage translation: no 3V3 direct drive into 2V8 IO"/>
+      <property name="Sheetfile" value="camera_levels.kicad_sch"/>
+      <sheetpath names="/Camera voltage translation: no 3V3 direct drive into 2V8 IO/" tstamps="/70777de7-4a41-50ac-ae70-f6ddf4d490ee/"/>
+      <tstamps>4b832f8e-3b66-53e5-ad30-58b3a94196de</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="C31">
+      <value>100nF translator A</value>
+      <fields>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="Wand" part="C" description=""/>
+      <property name="Sheetname" value="Camera voltage translation: no 3V3 direct drive into 2V8 IO"/>
+      <property name="Sheetfile" value="camera_levels.kicad_sch"/>
+      <sheetpath names="/Camera voltage translation: no 3V3 direct drive into 2V8 IO/" tstamps="/70777de7-4a41-50ac-ae70-f6ddf4d490ee/"/>
+      <tstamps>6525d918-3786-5cb3-adc1-89f45207e17b</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="C32">
+      <value>100nF translator B</value>
+      <fields>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="Wand" part="C" description=""/>
+      <property name="Sheetname" value="Camera voltage translation: no 3V3 direct drive into 2V8 IO"/>
+      <property name="Sheetfile" value="camera_levels.kicad_sch"/>
+      <sheetpath names="/Camera voltage translation: no 3V3 direct drive into 2V8 IO/" tstamps="/70777de7-4a41-50ac-ae70-f6ddf4d490ee/"/>
+      <tstamps>81c89df0-ea13-583b-98f1-37d157c6eecb</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="C33">
+      <value>100nF translator A</value>
+      <fields>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="Wand" part="C" description=""/>
+      <property name="Sheetname" value="Camera voltage translation: no 3V3 direct drive into 2V8 IO"/>
+      <property name="Sheetfile" value="camera_levels.kicad_sch"/>
+      <sheetpath names="/Camera voltage translation: no 3V3 direct drive into 2V8 IO/" tstamps="/70777de7-4a41-50ac-ae70-f6ddf4d490ee/"/>
+      <tstamps>48e4aada-06a9-52df-b18b-b16c1cdfff8a</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="C34">
+      <value>100nF translator B</value>
+      <fields>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="Wand" part="C" description=""/>
+      <property name="Sheetname" value="Camera voltage translation: no 3V3 direct drive into 2V8 IO"/>
+      <property name="Sheetfile" value="camera_levels.kicad_sch"/>
+      <sheetpath names="/Camera voltage translation: no 3V3 direct drive into 2V8 IO/" tstamps="/70777de7-4a41-50ac-ae70-f6ddf4d490ee/"/>
+      <tstamps>3ca1cdee-cbb3-5eb4-9282-059ac4a513a3</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="R24">
+      <value>22R source damping</value>
+      <fields>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="Wand" part="R" description=""/>
+      <property name="Sheetname" value="Camera voltage translation: no 3V3 direct drive into 2V8 IO"/>
+      <property name="Sheetfile" value="camera_levels.kicad_sch"/>
+      <sheetpath names="/Camera voltage translation: no 3V3 direct drive into 2V8 IO/" tstamps="/70777de7-4a41-50ac-ae70-f6ddf4d490ee/"/>
+      <tstamps>63a9e9e4-10bf-539c-8650-1e3cb35f822b</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="R25">
+      <value>22R source damping</value>
+      <fields>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="Wand" part="R" description=""/>
+      <property name="Sheetname" value="Camera voltage translation: no 3V3 direct drive into 2V8 IO"/>
+      <property name="Sheetfile" value="camera_levels.kicad_sch"/>
+      <sheetpath names="/Camera voltage translation: no 3V3 direct drive into 2V8 IO/" tstamps="/70777de7-4a41-50ac-ae70-f6ddf4d490ee/"/>
+      <tstamps>5806af81-7079-567c-86f9-fd40246a6a04</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="R26">
+      <value>22R source damping</value>
+      <fields>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="Wand" part="R" description=""/>
+      <property name="Sheetname" value="Camera voltage translation: no 3V3 direct drive into 2V8 IO"/>
+      <property name="Sheetfile" value="camera_levels.kicad_sch"/>
+      <sheetpath names="/Camera voltage translation: no 3V3 direct drive into 2V8 IO/" tstamps="/70777de7-4a41-50ac-ae70-f6ddf4d490ee/"/>
+      <tstamps>8755ebdf-2139-57bc-a39e-22deec4bd40a</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="R27">
+      <value>10k</value>
+      <fields>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="Wand" part="R" description=""/>
+      <property name="Sheetname" value="Camera voltage translation: no 3V3 direct drive into 2V8 IO"/>
+      <property name="Sheetfile" value="camera_levels.kicad_sch"/>
+      <sheetpath names="/Camera voltage translation: no 3V3 direct drive into 2V8 IO/" tstamps="/70777de7-4a41-50ac-ae70-f6ddf4d490ee/"/>
+      <tstamps>0329e82e-4ad9-569b-816b-bcb6da888e46</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="R28">
+      <value>100k default powerdown</value>
+      <fields>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="Wand" part="R" description=""/>
+      <property name="Sheetname" value="Camera voltage translation: no 3V3 direct drive into 2V8 IO"/>
+      <property name="Sheetfile" value="camera_levels.kicad_sch"/>
+      <sheetpath names="/Camera voltage translation: no 3V3 direct drive into 2V8 IO/" tstamps="/70777de7-4a41-50ac-ae70-f6ddf4d490ee/"/>
+      <tstamps>7dd9d916-ef82-5021-b95f-0f6da9a7dc21</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="U7">
+      <value>SN74AXC8T245PWR</value>
+      <footprint>Package_SO:TSSOP-24_4.4x7.8mm_P0.65mm</footprint>
+      <datasheet>https://www.ti.com/lit/ds/symlink/sn74axc8t245.pdf</datasheet>
+      <fields>
+        <field name="Footprint">Package_SO:TSSOP-24_4.4x7.8mm_P0.65mm</field>
+        <field name="Datasheet">https://www.ti.com/lit/ds/symlink/sn74axc8t245.pdf</field>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="Wand" part="SN74AXC8T245PW" description=""/>
+      <property name="Sheetname" value="Camera voltage translation: no 3V3 direct drive into 2V8 IO"/>
+      <property name="Sheetfile" value="camera_levels.kicad_sch"/>
+      <sheetpath names="/Camera voltage translation: no 3V3 direct drive into 2V8 IO/" tstamps="/70777de7-4a41-50ac-ae70-f6ddf4d490ee/"/>
+      <tstamps>2617e0df-5229-5a43-9e90-73644aff1448</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+            <pin num="3"/>
+            <pin num="4"/>
+            <pin num="5"/>
+            <pin num="6"/>
+            <pin num="7"/>
+            <pin num="8"/>
+            <pin num="9"/>
+            <pin num="10"/>
+            <pin num="11"/>
+            <pin num="12"/>
+            <pin num="13"/>
+            <pin num="14"/>
+            <pin num="15"/>
+            <pin num="16"/>
+            <pin num="17"/>
+            <pin num="18"/>
+            <pin num="19"/>
+            <pin num="20"/>
+            <pin num="21"/>
+            <pin num="22"/>
+            <pin num="23"/>
+            <pin num="24"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="U8">
+      <value>SN74AXC8T245PWR</value>
+      <footprint>Package_SO:TSSOP-24_4.4x7.8mm_P0.65mm</footprint>
+      <datasheet>https://www.ti.com/lit/ds/symlink/sn74axc8t245.pdf</datasheet>
+      <fields>
+        <field name="Footprint">Package_SO:TSSOP-24_4.4x7.8mm_P0.65mm</field>
+        <field name="Datasheet">https://www.ti.com/lit/ds/symlink/sn74axc8t245.pdf</field>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="Wand" part="SN74AXC8T245PW" description=""/>
+      <property name="Sheetname" value="Camera voltage translation: no 3V3 direct drive into 2V8 IO"/>
+      <property name="Sheetfile" value="camera_levels.kicad_sch"/>
+      <sheetpath names="/Camera voltage translation: no 3V3 direct drive into 2V8 IO/" tstamps="/70777de7-4a41-50ac-ae70-f6ddf4d490ee/"/>
+      <tstamps>385d0949-8a4f-5fe2-ae84-0d3efe203444</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+            <pin num="3"/>
+            <pin num="4"/>
+            <pin num="5"/>
+            <pin num="6"/>
+            <pin num="7"/>
+            <pin num="8"/>
+            <pin num="9"/>
+            <pin num="10"/>
+            <pin num="11"/>
+            <pin num="12"/>
+            <pin num="13"/>
+            <pin num="14"/>
+            <pin num="15"/>
+            <pin num="16"/>
+            <pin num="17"/>
+            <pin num="18"/>
+            <pin num="19"/>
+            <pin num="20"/>
+            <pin num="21"/>
+            <pin num="22"/>
+            <pin num="23"/>
+            <pin num="24"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="U9">
+      <value>SN74AXC1T45DBVR</value>
+      <footprint>Package_TO_SOT_SMD:SOT-23-6</footprint>
+      <datasheet>https://www.ti.com/lit/ds/symlink/sn74axc1t45.pdf</datasheet>
+      <fields>
+        <field name="Footprint">Package_TO_SOT_SMD:SOT-23-6</field>
+        <field name="Datasheet">https://www.ti.com/lit/ds/symlink/sn74axc1t45.pdf</field>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="Wand" part="SN74AXC1T45DBV" description=""/>
+      <property name="Sheetname" value="Camera voltage translation: no 3V3 direct drive into 2V8 IO"/>
+      <property name="Sheetfile" value="camera_levels.kicad_sch"/>
+      <sheetpath names="/Camera voltage translation: no 3V3 direct drive into 2V8 IO/" tstamps="/70777de7-4a41-50ac-ae70-f6ddf4d490ee/"/>
+      <tstamps>8117ad12-62a9-5fa9-b516-d947372d5dfe</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+            <pin num="3"/>
+            <pin num="4"/>
+            <pin num="5"/>
+            <pin num="6"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="U10">
+      <value>SN74AXC1T45DBVR</value>
+      <footprint>Package_TO_SOT_SMD:SOT-23-6</footprint>
+      <datasheet>https://www.ti.com/lit/ds/symlink/sn74axc1t45.pdf</datasheet>
+      <fields>
+        <field name="Footprint">Package_TO_SOT_SMD:SOT-23-6</field>
+        <field name="Datasheet">https://www.ti.com/lit/ds/symlink/sn74axc1t45.pdf</field>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="Wand" part="SN74AXC1T45DBV" description=""/>
+      <property name="Sheetname" value="Camera voltage translation: no 3V3 direct drive into 2V8 IO"/>
+      <property name="Sheetfile" value="camera_levels.kicad_sch"/>
+      <sheetpath names="/Camera voltage translation: no 3V3 direct drive into 2V8 IO/" tstamps="/70777de7-4a41-50ac-ae70-f6ddf4d490ee/"/>
+      <tstamps>27e37139-4038-52ca-aa6f-fd137f91aa88</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+            <pin num="3"/>
+            <pin num="4"/>
+            <pin num="5"/>
+            <pin num="6"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="U11">
+      <value>SN74AXC1T45DBVR</value>
+      <footprint>Package_TO_SOT_SMD:SOT-23-6</footprint>
+      <datasheet>https://www.ti.com/lit/ds/symlink/sn74axc1t45.pdf</datasheet>
+      <fields>
+        <field name="Footprint">Package_TO_SOT_SMD:SOT-23-6</field>
+        <field name="Datasheet">https://www.ti.com/lit/ds/symlink/sn74axc1t45.pdf</field>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="Wand" part="SN74AXC1T45DBV" description=""/>
+      <property name="Sheetname" value="Camera voltage translation: no 3V3 direct drive into 2V8 IO"/>
+      <property name="Sheetfile" value="camera_levels.kicad_sch"/>
+      <sheetpath names="/Camera voltage translation: no 3V3 direct drive into 2V8 IO/" tstamps="/70777de7-4a41-50ac-ae70-f6ddf4d490ee/"/>
+      <tstamps>4a5896a5-f720-52ad-b5c9-ac3d3ba74ee1</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+            <pin num="3"/>
+            <pin num="4"/>
+            <pin num="5"/>
+            <pin num="6"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="C35">
+      <value>1uF mic local</value>
+      <fields>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="Wand" part="C" description=""/>
+      <property name="Sheetname" value="PDM microphone + haptic driver + fuel gauge + spell button"/>
+      <property name="Sheetfile" value="audio_haptics_gauge.kicad_sch"/>
+      <sheetpath names="/PDM microphone + haptic driver + fuel gauge + spell button/" tstamps="/b37bd453-14b9-5c38-95f9-cbc1ae015c95/"/>
+      <tstamps>3e1be190-864a-52f0-b91d-53a5ca98a2ad</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="C36">
+      <value>100nF mic local</value>
+      <fields>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="Wand" part="C" description=""/>
+      <property name="Sheetname" value="PDM microphone + haptic driver + fuel gauge + spell button"/>
+      <property name="Sheetfile" value="audio_haptics_gauge.kicad_sch"/>
+      <sheetpath names="/PDM microphone + haptic driver + fuel gauge + spell button/" tstamps="/b37bd453-14b9-5c38-95f9-cbc1ae015c95/"/>
+      <tstamps>21e1dd42-420d-5e1c-9242-2c1407025dc2</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="C37">
+      <value>1uF</value>
+      <fields>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="Wand" part="C" description=""/>
+      <property name="Sheetname" value="PDM microphone + haptic driver + fuel gauge + spell button"/>
+      <property name="Sheetfile" value="audio_haptics_gauge.kicad_sch"/>
+      <sheetpath names="/PDM microphone + haptic driver + fuel gauge + spell button/" tstamps="/b37bd453-14b9-5c38-95f9-cbc1ae015c95/"/>
+      <tstamps>c374036c-6591-5432-b6d8-4da7cff2eddd</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="C38">
+      <value>1uF haptic local</value>
+      <fields>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="Wand" part="C" description=""/>
+      <property name="Sheetname" value="PDM microphone + haptic driver + fuel gauge + spell button"/>
+      <property name="Sheetfile" value="audio_haptics_gauge.kicad_sch"/>
+      <sheetpath names="/PDM microphone + haptic driver + fuel gauge + spell button/" tstamps="/b37bd453-14b9-5c38-95f9-cbc1ae015c95/"/>
+      <tstamps>a270c4b9-06b3-5c40-a84a-74366c35873b</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="C39">
+      <value>22uF haptic bulk</value>
+      <fields>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="Wand" part="C" description=""/>
+      <property name="Sheetname" value="PDM microphone + haptic driver + fuel gauge + spell button"/>
+      <property name="Sheetfile" value="audio_haptics_gauge.kicad_sch"/>
+      <sheetpath names="/PDM microphone + haptic driver + fuel gauge + spell button/" tstamps="/b37bd453-14b9-5c38-95f9-cbc1ae015c95/"/>
+      <tstamps>38da63a7-869a-5d0f-a8d7-17255054cbe3</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="C40">
+      <value>100nF gauge local</value>
+      <fields>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="Wand" part="C" description=""/>
+      <property name="Sheetname" value="PDM microphone + haptic driver + fuel gauge + spell button"/>
+      <property name="Sheetfile" value="audio_haptics_gauge.kicad_sch"/>
+      <sheetpath names="/PDM microphone + haptic driver + fuel gauge + spell button/" tstamps="/b37bd453-14b9-5c38-95f9-cbc1ae015c95/"/>
+      <tstamps>74967524-bcf6-5326-90bf-feaec02e0cf0</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="C41">
+      <value>100nF</value>
+      <fields>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="Wand" part="C" description=""/>
+      <property name="Sheetname" value="PDM microphone + haptic driver + fuel gauge + spell button"/>
+      <property name="Sheetfile" value="audio_haptics_gauge.kicad_sch"/>
+      <sheetpath names="/PDM microphone + haptic driver + fuel gauge + spell button/" tstamps="/b37bd453-14b9-5c38-95f9-cbc1ae015c95/"/>
+      <tstamps>f9387514-2426-5786-a591-db15e5467413</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="J6">
+      <value>10x2.7mm ERM motor; firmware voltage/clamp calibration REQUIRED</value>
+      <footprint>Connector_JST:JST_PH_B2B-PH-K_1x02_P2.00mm_Vertical</footprint>
+      <fields>
+        <field name="Footprint">Connector_JST:JST_PH_B2B-PH-K_1x02_P2.00mm_Vertical</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="Wand" part="JST2" description=""/>
+      <property name="Sheetname" value="PDM microphone + haptic driver + fuel gauge + spell button"/>
+      <property name="Sheetfile" value="audio_haptics_gauge.kicad_sch"/>
+      <sheetpath names="/PDM microphone + haptic driver + fuel gauge + spell button/" tstamps="/b37bd453-14b9-5c38-95f9-cbc1ae015c95/"/>
+      <tstamps>352a59ec-741a-5f83-8f74-4384f5e1d81f</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="R29">
+      <value>33R source damping</value>
+      <fields>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="Wand" part="R" description=""/>
+      <property name="Sheetname" value="PDM microphone + haptic driver + fuel gauge + spell button"/>
+      <property name="Sheetfile" value="audio_haptics_gauge.kicad_sch"/>
+      <sheetpath names="/PDM microphone + haptic driver + fuel gauge + spell button/" tstamps="/b37bd453-14b9-5c38-95f9-cbc1ae015c95/"/>
+      <tstamps>9d82fad9-682d-5a35-9a4c-c61145bc78a5</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="R30">
+      <value>4.7k</value>
+      <fields>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="Wand" part="R" description=""/>
+      <property name="Sheetname" value="PDM microphone + haptic driver + fuel gauge + spell button"/>
+      <property name="Sheetfile" value="audio_haptics_gauge.kicad_sch"/>
+      <sheetpath names="/PDM microphone + haptic driver + fuel gauge + spell button/" tstamps="/b37bd453-14b9-5c38-95f9-cbc1ae015c95/"/>
+      <tstamps>fa46eee9-eb2f-5dae-83ee-902273dfac5c</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="R31">
+      <value>4.7k</value>
+      <fields>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="Wand" part="R" description=""/>
+      <property name="Sheetname" value="PDM microphone + haptic driver + fuel gauge + spell button"/>
+      <property name="Sheetfile" value="audio_haptics_gauge.kicad_sch"/>
+      <sheetpath names="/PDM microphone + haptic driver + fuel gauge + spell button/" tstamps="/b37bd453-14b9-5c38-95f9-cbc1ae015c95/"/>
+      <tstamps>a41a613c-3788-5288-915e-764b53cc2bff</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="R32">
+      <value>10k</value>
+      <fields>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="Wand" part="R" description=""/>
+      <property name="Sheetname" value="PDM microphone + haptic driver + fuel gauge + spell button"/>
+      <property name="Sheetfile" value="audio_haptics_gauge.kicad_sch"/>
+      <sheetpath names="/PDM microphone + haptic driver + fuel gauge + spell button/" tstamps="/b37bd453-14b9-5c38-95f9-cbc1ae015c95/"/>
+      <tstamps>47f22d4c-f824-5e21-86c1-b69ac4bd8ce0</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="SW4">
+      <value>Momentary spell button; switch MPN REVIEW</value>
+      <fields>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="Wand" part="SW" description=""/>
+      <property name="Sheetname" value="PDM microphone + haptic driver + fuel gauge + spell button"/>
+      <property name="Sheetfile" value="audio_haptics_gauge.kicad_sch"/>
+      <sheetpath names="/PDM microphone + haptic driver + fuel gauge + spell button/" tstamps="/b37bd453-14b9-5c38-95f9-cbc1ae015c95/"/>
+      <tstamps>2d58dbab-9b74-5066-bc26-1bb96b7993f6</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="TP8">
+      <value>+3V3</value>
+      <footprint>TestPoint:TestPoint_Pad_D1.0mm</footprint>
+      <fields>
+        <field name="Footprint">TestPoint:TestPoint_Pad_D1.0mm</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="Wand" part="TP" description=""/>
+      <property name="Sheetname" value="PDM microphone + haptic driver + fuel gauge + spell button"/>
+      <property name="Sheetfile" value="audio_haptics_gauge.kicad_sch"/>
+      <sheetpath names="/PDM microphone + haptic driver + fuel gauge + spell button/" tstamps="/b37bd453-14b9-5c38-95f9-cbc1ae015c95/"/>
+      <tstamps>1e1b9268-92f7-5d33-81de-b2707a0ba99e</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="TP9">
+      <value>CAM_2V8</value>
+      <footprint>TestPoint:TestPoint_Pad_D1.0mm</footprint>
+      <fields>
+        <field name="Footprint">TestPoint:TestPoint_Pad_D1.0mm</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="Wand" part="TP" description=""/>
+      <property name="Sheetname" value="PDM microphone + haptic driver + fuel gauge + spell button"/>
+      <property name="Sheetfile" value="audio_haptics_gauge.kicad_sch"/>
+      <sheetpath names="/PDM microphone + haptic driver + fuel gauge + spell button/" tstamps="/b37bd453-14b9-5c38-95f9-cbc1ae015c95/"/>
+      <tstamps>3cb95b16-fef9-560c-913d-e21c0fe0f23f</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="TP10">
+      <value>CAM_1V5</value>
+      <footprint>TestPoint:TestPoint_Pad_D1.0mm</footprint>
+      <fields>
+        <field name="Footprint">TestPoint:TestPoint_Pad_D1.0mm</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="Wand" part="TP" description=""/>
+      <property name="Sheetname" value="PDM microphone + haptic driver + fuel gauge + spell button"/>
+      <property name="Sheetfile" value="audio_haptics_gauge.kicad_sch"/>
+      <sheetpath names="/PDM microphone + haptic driver + fuel gauge + spell button/" tstamps="/b37bd453-14b9-5c38-95f9-cbc1ae015c95/"/>
+      <tstamps>5a82405d-60cf-55f3-994f-5392fc4c973a</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="TP11">
+      <value>SYS</value>
+      <footprint>TestPoint:TestPoint_Pad_D1.0mm</footprint>
+      <fields>
+        <field name="Footprint">TestPoint:TestPoint_Pad_D1.0mm</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="Wand" part="TP" description=""/>
+      <property name="Sheetname" value="PDM microphone + haptic driver + fuel gauge + spell button"/>
+      <property name="Sheetfile" value="audio_haptics_gauge.kicad_sch"/>
+      <sheetpath names="/PDM microphone + haptic driver + fuel gauge + spell button/" tstamps="/b37bd453-14b9-5c38-95f9-cbc1ae015c95/"/>
+      <tstamps>4b1be1cf-02e6-534d-8154-b8ed615af34b</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="TP12">
+      <value>BAT</value>
+      <footprint>TestPoint:TestPoint_Pad_D1.0mm</footprint>
+      <fields>
+        <field name="Footprint">TestPoint:TestPoint_Pad_D1.0mm</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="Wand" part="TP" description=""/>
+      <property name="Sheetname" value="PDM microphone + haptic driver + fuel gauge + spell button"/>
+      <property name="Sheetfile" value="audio_haptics_gauge.kicad_sch"/>
+      <sheetpath names="/PDM microphone + haptic driver + fuel gauge + spell button/" tstamps="/b37bd453-14b9-5c38-95f9-cbc1ae015c95/"/>
+      <tstamps>ea61ca6c-22eb-555e-801d-e96b21012ece</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="U12">
+      <value>MP34DT06JTR</value>
+      <datasheet>https://www.st.com/resource/en/datasheet/mp34dt06j.pdf</datasheet>
+      <fields>
+        <field name="Footprint"/>
+        <field name="Datasheet">https://www.st.com/resource/en/datasheet/mp34dt06j.pdf</field>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="Wand" part="MP34DT06J" description=""/>
+      <property name="Sheetname" value="PDM microphone + haptic driver + fuel gauge + spell button"/>
+      <property name="Sheetfile" value="audio_haptics_gauge.kicad_sch"/>
+      <sheetpath names="/PDM microphone + haptic driver + fuel gauge + spell button/" tstamps="/b37bd453-14b9-5c38-95f9-cbc1ae015c95/"/>
+      <tstamps>34b49dd8-f587-51ea-a754-6b4f80edd9a4</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+            <pin num="3"/>
+            <pin num="4"/>
+            <pin num="5"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="U13">
+      <value>DRV2605LDGSR</value>
+      <footprint>Package_SO:TSSOP-10_3x3mm_P0.5mm</footprint>
+      <datasheet>https://www.ti.com/lit/ds/symlink/drv2605l.pdf</datasheet>
+      <fields>
+        <field name="Footprint">Package_SO:TSSOP-10_3x3mm_P0.5mm</field>
+        <field name="Datasheet">https://www.ti.com/lit/ds/symlink/drv2605l.pdf</field>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="Wand" part="DRV2605L" description=""/>
+      <property name="Sheetname" value="PDM microphone + haptic driver + fuel gauge + spell button"/>
+      <property name="Sheetfile" value="audio_haptics_gauge.kicad_sch"/>
+      <sheetpath names="/PDM microphone + haptic driver + fuel gauge + spell button/" tstamps="/b37bd453-14b9-5c38-95f9-cbc1ae015c95/"/>
+      <tstamps>e51fb82a-1400-574f-a40c-6e7266dc9374</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+            <pin num="3"/>
+            <pin num="4"/>
+            <pin num="5"/>
+            <pin num="6"/>
+            <pin num="7"/>
+            <pin num="8"/>
+            <pin num="9"/>
+            <pin num="10"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="U14">
+      <value>MAX17048G+T10</value>
+      <datasheet>https://www.analog.com/media/en/technical-documentation/data-sheets/max17048-max17049.pdf</datasheet>
+      <fields>
+        <field name="Footprint"/>
+        <field name="Datasheet">https://www.analog.com/media/en/technical-documentation/data-sheets/max17048-max17049.pdf</field>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="Wand" part="MAX17048" description=""/>
+      <property name="Sheetname" value="PDM microphone + haptic driver + fuel gauge + spell button"/>
+      <property name="Sheetfile" value="audio_haptics_gauge.kicad_sch"/>
+      <sheetpath names="/PDM microphone + haptic driver + fuel gauge + spell button/" tstamps="/b37bd453-14b9-5c38-95f9-cbc1ae015c95/"/>
+      <tstamps>038a03e2-d203-52fe-ad98-483ecaa1c446</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+            <pin num="3"/>
+            <pin num="4"/>
+            <pin num="5"/>
+            <pin num="6"/>
+            <pin num="7"/>
+            <pin num="8"/>
+            <pin num="9"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+  </components>
+  <libparts>
+    <libpart lib="Wand" part="BQ24074">
+      <fields>
+        <field name="Reference">U</field>
+        <field name="Value">BQ24074</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="TS" type="passive"/>
+        <pin num="2" name="BAT" type="power_out"/>
+        <pin num="3" name="BAT" type="passive"/>
+        <pin num="4" name="nCE" type="input"/>
+        <pin num="5" name="EN2" type="input"/>
+        <pin num="6" name="EN1" type="input"/>
+        <pin num="7" name="nPGOOD" type="open_collector"/>
+        <pin num="8" name="VSS" type="power_in"/>
+        <pin num="9" name="nCHG" type="open_collector"/>
+        <pin num="10" name="OUT" type="power_out"/>
+        <pin num="11" name="OUT" type="passive"/>
+        <pin num="12" name="ILIM" type="passive"/>
+        <pin num="13" name="IN" type="power_in"/>
+        <pin num="14" name="TMR" type="input"/>
+        <pin num="15" name="ITERM" type="input"/>
+        <pin num="16" name="ISET" type="passive"/>
+        <pin num="17" name="EP_VSS" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="Wand" part="C">
+      <fields>
+        <field name="Reference">U</field>
+        <field name="Value">C</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="1" type="passive"/>
+        <pin num="2" name="2" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="Wand" part="DRV2605L">
+      <fields>
+        <field name="Reference">U</field>
+        <field name="Value">DRV2605L</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="REG" type="passive"/>
+        <pin num="2" name="SCL" type="input"/>
+        <pin num="3" name="SDA" type="bidirectional"/>
+        <pin num="4" name="IN_TRIG" type="input"/>
+        <pin num="5" name="EN" type="input"/>
+        <pin num="6" name="VDD_NC" type="power_in"/>
+        <pin num="7" name="OUT_PLUS" type="output"/>
+        <pin num="8" name="GND" type="power_in"/>
+        <pin num="9" name="OUT_MINUS" type="output"/>
+        <pin num="10" name="VDD" type="power_in"/>
+      </pins>
+    </libpart>
+    <libpart lib="Wand" part="ESP32_S3_PICO_1_N8R8">
+      <fields>
+        <field name="Reference">U</field>
+        <field name="Value">ESP32_S3_PICO_1_N8R8</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="LNA_IN" type="bidirectional"/>
+        <pin num="2" name="VDD3P3" type="power_in"/>
+        <pin num="3" name="VDD3P3" type="power_in"/>
+        <pin num="4" name="CHIP_PU" type="input"/>
+        <pin num="5" name="GPIO0" type="bidirectional"/>
+        <pin num="6" name="GPIO1" type="bidirectional"/>
+        <pin num="7" name="GPIO2" type="bidirectional"/>
+        <pin num="8" name="GPIO3" type="bidirectional"/>
+        <pin num="9" name="GPIO4" type="bidirectional"/>
+        <pin num="10" name="GPIO5" type="bidirectional"/>
+        <pin num="11" name="GPIO6" type="bidirectional"/>
+        <pin num="12" name="GPIO7" type="bidirectional"/>
+        <pin num="13" name="GPIO8" type="bidirectional"/>
+        <pin num="14" name="GPIO9" type="bidirectional"/>
+        <pin num="15" name="GPIO10" type="bidirectional"/>
+        <pin num="16" name="GPIO11" type="bidirectional"/>
+        <pin num="17" name="GPIO12" type="bidirectional"/>
+        <pin num="18" name="GPIO13" type="bidirectional"/>
+        <pin num="19" name="GPIO14" type="bidirectional"/>
+        <pin num="20" name="VDD3P3_RTC" type="power_in"/>
+        <pin num="21" name="GPIO15" type="bidirectional"/>
+        <pin num="22" name="GPIO16" type="bidirectional"/>
+        <pin num="23" name="GPIO17" type="bidirectional"/>
+        <pin num="24" name="GPIO18" type="bidirectional"/>
+        <pin num="25" name="GPIO19" type="bidirectional"/>
+        <pin num="26" name="GPIO20" type="bidirectional"/>
+        <pin num="27" name="GPIO21" type="bidirectional"/>
+        <pin num="28" name="SPICS1_RESERVED_N8R8" type="no_connect"/>
+        <pin num="29" name="VDD_SPI" type="power_out"/>
+        <pin num="30" name="NC" type="no_connect"/>
+        <pin num="31" name="NC" type="no_connect"/>
+        <pin num="32" name="NC" type="no_connect"/>
+        <pin num="33" name="NC" type="no_connect"/>
+        <pin num="34" name="NC" type="no_connect"/>
+        <pin num="35" name="NC" type="no_connect"/>
+        <pin num="36" name="GPIO48_NOT_USED" type="bidirectional"/>
+        <pin num="37" name="GPIO47_NOT_USED" type="bidirectional"/>
+        <pin num="38" name="GPIO33_RESERVED_N8R8" type="no_connect"/>
+        <pin num="39" name="GPIO34_RESERVED_N8R8" type="no_connect"/>
+        <pin num="40" name="GPIO35_RESERVED_N8R8" type="no_connect"/>
+        <pin num="41" name="GPIO36_RESERVED_N8R8" type="no_connect"/>
+        <pin num="42" name="GPIO37_RESERVED_N8R8" type="no_connect"/>
+        <pin num="43" name="GPIO38" type="bidirectional"/>
+        <pin num="44" name="GPIO39" type="bidirectional"/>
+        <pin num="45" name="GPIO40" type="bidirectional"/>
+        <pin num="46" name="VDD3P3_CPU" type="power_in"/>
+        <pin num="47" name="GPIO41" type="bidirectional"/>
+        <pin num="48" name="GPIO42" type="bidirectional"/>
+        <pin num="49" name="GPIO43" type="bidirectional"/>
+        <pin num="50" name="GPIO44" type="bidirectional"/>
+        <pin num="51" name="GPIO45" type="bidirectional"/>
+        <pin num="52" name="GPIO46" type="bidirectional"/>
+        <pin num="53" name="NC" type="no_connect"/>
+        <pin num="54" name="NC" type="no_connect"/>
+        <pin num="55" name="VDDA" type="power_in"/>
+        <pin num="56" name="VDDA" type="power_in"/>
+        <pin num="57" name="EP_GND" type="power_in"/>
+      </pins>
+    </libpart>
+    <libpart lib="Wand" part="FB">
+      <fields>
+        <field name="Reference">U</field>
+        <field name="Value">FB</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="1" type="passive"/>
+        <pin num="2" name="2" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="Wand" part="JST2">
+      <fields>
+        <field name="Reference">U</field>
+        <field name="Value">JST2</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="POS" type="passive"/>
+        <pin num="2" name="NEG" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="Wand" part="L">
+      <fields>
+        <field name="Reference">U</field>
+        <field name="Value">L</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="1" type="passive"/>
+        <pin num="2" name="2" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="Wand" part="LED">
+      <fields>
+        <field name="Reference">U</field>
+        <field name="Value">LED</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="1" type="passive"/>
+        <pin num="2" name="2" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="Wand" part="MAX17048">
+      <fields>
+        <field name="Reference">U</field>
+        <field name="Value">MAX17048</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="CTG" type="input"/>
+        <pin num="2" name="CELL_UNUSED_1S" type="passive"/>
+        <pin num="3" name="VDD" type="power_in"/>
+        <pin num="4" name="GND" type="power_in"/>
+        <pin num="5" name="nALRT" type="open_collector"/>
+        <pin num="6" name="QSTRT" type="input"/>
+        <pin num="7" name="SCL" type="input"/>
+        <pin num="8" name="SDA" type="bidirectional"/>
+        <pin num="9" name="EP_GND" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="Wand" part="MP34DT06J">
+      <fields>
+        <field name="Reference">U</field>
+        <field name="Value">MP34DT06J</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="VDD" type="power_in"/>
+        <pin num="2" name="LR" type="input"/>
+        <pin num="3" name="CLK" type="input"/>
+        <pin num="4" name="DOUT" type="output"/>
+        <pin num="5" name="GROUND_RING" type="power_in"/>
+      </pins>
+    </libpart>
+    <libpart lib="Wand" part="NTC2">
+      <fields>
+        <field name="Reference">U</field>
+        <field name="Value">NTC2</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="TS" type="passive"/>
+        <pin num="2" name="GND" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="Wand" part="OV5640_FPC24">
+      <fields>
+        <field name="Reference">U</field>
+        <field name="Value">OV5640_FPC24</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="NC" type="passive"/>
+        <pin num="2" name="AGND" type="passive"/>
+        <pin num="3" name="SIOD" type="passive"/>
+        <pin num="4" name="AVDD" type="passive"/>
+        <pin num="5" name="SIOC" type="passive"/>
+        <pin num="6" name="RESETn" type="passive"/>
+        <pin num="7" name="VSYNC" type="passive"/>
+        <pin num="8" name="PWDN" type="passive"/>
+        <pin num="9" name="HREF" type="passive"/>
+        <pin num="10" name="DVDD" type="passive"/>
+        <pin num="11" name="DOVDD" type="passive"/>
+        <pin num="12" name="D7" type="passive"/>
+        <pin num="13" name="XCLK" type="passive"/>
+        <pin num="14" name="D6" type="passive"/>
+        <pin num="15" name="DGND" type="passive"/>
+        <pin num="16" name="D5" type="passive"/>
+        <pin num="17" name="PCLK" type="passive"/>
+        <pin num="18" name="D4" type="passive"/>
+        <pin num="19" name="D0" type="passive"/>
+        <pin num="20" name="D3" type="passive"/>
+        <pin num="21" name="D1" type="passive"/>
+        <pin num="22" name="D2" type="passive"/>
+        <pin num="23" name="NC" type="passive"/>
+        <pin num="24" name="NC" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="Wand" part="R">
+      <fields>
+        <field name="Reference">U</field>
+        <field name="Value">R</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="1" type="passive"/>
+        <pin num="2" name="2" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="Wand" part="SN74AXC1T45DBV">
+      <fields>
+        <field name="Reference">U</field>
+        <field name="Value">SN74AXC1T45DBV</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="VCCA" type="power_in"/>
+        <pin num="2" name="GND" type="power_in"/>
+        <pin num="3" name="A" type="input"/>
+        <pin num="4" name="B" type="output"/>
+        <pin num="5" name="DIR" type="input"/>
+        <pin num="6" name="VCCB" type="power_in"/>
+      </pins>
+    </libpart>
+    <libpart lib="Wand" part="SN74AXC8T245PW">
+      <fields>
+        <field name="Reference">U</field>
+        <field name="Value">SN74AXC8T245PW</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="VCCA" type="power_in"/>
+        <pin num="2" name="DIR1" type="input"/>
+        <pin num="3" name="A1" type="input"/>
+        <pin num="4" name="A2" type="input"/>
+        <pin num="5" name="A3" type="input"/>
+        <pin num="6" name="A4" type="input"/>
+        <pin num="7" name="A5" type="input"/>
+        <pin num="8" name="A6" type="input"/>
+        <pin num="9" name="A7" type="input"/>
+        <pin num="10" name="A8" type="input"/>
+        <pin num="11" name="DIR2" type="input"/>
+        <pin num="12" name="GND" type="power_in"/>
+        <pin num="13" name="GND" type="power_in"/>
+        <pin num="14" name="B8" type="output"/>
+        <pin num="15" name="B7" type="output"/>
+        <pin num="16" name="B6" type="output"/>
+        <pin num="17" name="B5" type="output"/>
+        <pin num="18" name="B4" type="output"/>
+        <pin num="19" name="B3" type="output"/>
+        <pin num="20" name="B2" type="output"/>
+        <pin num="21" name="B1" type="output"/>
+        <pin num="22" name="nOE" type="input"/>
+        <pin num="23" name="VCCB" type="power_in"/>
+        <pin num="24" name="VCCB" type="power_in"/>
+      </pins>
+    </libpart>
+    <libpart lib="Wand" part="SW">
+      <fields>
+        <field name="Reference">U</field>
+        <field name="Value">SW</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="1" type="passive"/>
+        <pin num="2" name="2" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="Wand" part="TLV70015">
+      <fields>
+        <field name="Reference">U</field>
+        <field name="Value">TLV70015</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="IN" type="power_in"/>
+        <pin num="2" name="GND" type="power_in"/>
+        <pin num="3" name="EN" type="input"/>
+        <pin num="4" name="NC" type="no_connect"/>
+        <pin num="5" name="OUT" type="power_out"/>
+      </pins>
+    </libpart>
+    <libpart lib="Wand" part="TLV70028">
+      <fields>
+        <field name="Reference">U</field>
+        <field name="Value">TLV70028</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="IN" type="power_in"/>
+        <pin num="2" name="GND" type="power_in"/>
+        <pin num="3" name="EN" type="input"/>
+        <pin num="4" name="NC" type="no_connect"/>
+        <pin num="5" name="OUT" type="power_out"/>
+      </pins>
+    </libpart>
+    <libpart lib="Wand" part="TP">
+      <fields>
+        <field name="Reference">U</field>
+        <field name="Value">TP</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="TP" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="Wand" part="TPS63802">
+      <fields>
+        <field name="Reference">U</field>
+        <field name="Value">TPS63802</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="EN" type="input"/>
+        <pin num="2" name="MODE" type="input"/>
+        <pin num="3" name="AGND" type="power_in"/>
+        <pin num="4" name="FB" type="input"/>
+        <pin num="5" name="PG" type="open_collector"/>
+        <pin num="6" name="VOUT" type="power_out"/>
+        <pin num="7" name="L2" type="passive"/>
+        <pin num="8" name="GND" type="power_in"/>
+        <pin num="9" name="L1" type="passive"/>
+        <pin num="10" name="VIN" type="power_in"/>
+      </pins>
+    </libpart>
+    <libpart lib="Wand" part="UFL">
+      <fields>
+        <field name="Reference">U</field>
+        <field name="Value">UFL</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="RF" type="passive"/>
+        <pin num="2" name="GND" type="passive"/>
+        <pin num="3" name="GND" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="Wand" part="USB2">
+      <fields>
+        <field name="Reference">U</field>
+        <field name="Value">USB2</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="A1" name="GND" type="passive"/>
+        <pin num="A4" name="VBUS" type="passive"/>
+        <pin num="A5" name="CC1" type="passive"/>
+        <pin num="A6" name="D+" type="passive"/>
+        <pin num="A7" name="D-" type="passive"/>
+        <pin num="A9" name="VBUS" type="passive"/>
+        <pin num="A12" name="GND" type="passive"/>
+        <pin num="B1" name="GND" type="passive"/>
+        <pin num="B4" name="VBUS" type="passive"/>
+        <pin num="B5" name="CC2" type="passive"/>
+        <pin num="B6" name="D+" type="passive"/>
+        <pin num="B7" name="D-" type="passive"/>
+        <pin num="B9" name="VBUS" type="passive"/>
+        <pin num="B12" name="GND" type="passive"/>
+        <pin num="SH" name="SHIELD" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="Wand" part="USBLC6">
+      <fields>
+        <field name="Reference">U</field>
+        <field name="Value">USBLC6</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="IO1_IN" type="passive"/>
+        <pin num="2" name="GND" type="power_in"/>
+        <pin num="3" name="IO2_IN" type="passive"/>
+        <pin num="4" name="IO2_OUT" type="passive"/>
+        <pin num="5" name="VBUS" type="power_in"/>
+        <pin num="6" name="IO1_OUT" type="passive"/>
+      </pins>
+    </libpart>
+  </libparts>
+  <libraries>
+    <library logical="Wand">
+      <uri>${KIPRJMOD}/Wand.kicad_sym</uri>
+    </library>
+  </libraries>
+  <nets>
+    <net code="1" name="+3V3" class="Default">
+      <node ref="C10" pin="1" pinfunction="1_1" pintype="passive"/>
+      <node ref="C11" pin="1" pinfunction="1_1" pintype="passive"/>
+      <node ref="C12" pin="1" pinfunction="1_1" pintype="passive"/>
+      <node ref="C13" pin="1" pinfunction="1_1" pintype="passive"/>
+      <node ref="C18" pin="1" pinfunction="1_1" pintype="passive"/>
+      <node ref="C26" pin="1" pinfunction="1_1" pintype="passive"/>
+      <node ref="C28" pin="1" pinfunction="1_1" pintype="passive"/>
+      <node ref="C29" pin="1" pinfunction="1_1" pintype="passive"/>
+      <node ref="C31" pin="1" pinfunction="1_1" pintype="passive"/>
+      <node ref="C33" pin="1" pinfunction="1_1" pintype="passive"/>
+      <node ref="C35" pin="1" pinfunction="1_1" pintype="passive"/>
+      <node ref="C36" pin="1" pinfunction="1_1" pintype="passive"/>
+      <node ref="C38" pin="1" pinfunction="1_1" pintype="passive"/>
+      <node ref="C39" pin="1" pinfunction="1_1" pintype="passive"/>
+      <node ref="C5" pin="1" pinfunction="1_1" pintype="passive"/>
+      <node ref="C6" pin="1" pinfunction="1_1" pintype="passive"/>
+      <node ref="C7" pin="1" pinfunction="1_1" pintype="passive"/>
+      <node ref="C8" pin="1" pinfunction="1_1" pintype="passive"/>
+      <node ref="C9" pin="1" pinfunction="1_1" pintype="passive"/>
+      <node ref="R10" pin="1" pinfunction="1_1" pintype="passive"/>
+      <node ref="R12" pin="1" pinfunction="1_1" pintype="passive"/>
+      <node ref="R13" pin="1" pinfunction="1_1" pintype="passive"/>
+      <node ref="R14" pin="1" pinfunction="1_1" pintype="passive"/>
+      <node ref="R30" pin="1" pinfunction="1_1" pintype="passive"/>
+      <node ref="R31" pin="1" pinfunction="1_1" pintype="passive"/>
+      <node ref="R32" pin="1" pinfunction="1_1" pintype="passive"/>
+      <node ref="TP8" pin="1" pinfunction="TP_1" pintype="passive"/>
+      <node ref="U10" pin="1" pinfunction="VCCA_1" pintype="power_in"/>
+      <node ref="U10" pin="5" pinfunction="DIR_5" pintype="input"/>
+      <node ref="U11" pin="1" pinfunction="VCCA_1" pintype="power_in"/>
+      <node ref="U11" pin="5" pinfunction="DIR_5" pintype="input"/>
+      <node ref="U12" pin="1" pinfunction="VDD_1" pintype="power_in"/>
+      <node ref="U13" pin="10" pinfunction="VDD_10" pintype="power_in"/>
+      <node ref="U13" pin="5" pinfunction="EN_5" pintype="input"/>
+      <node ref="U13" pin="6" pinfunction="VDD_NC_6" pintype="power_in"/>
+      <node ref="U3" pin="6" pinfunction="VOUT_6" pintype="power_out"/>
+      <node ref="U4" pin="2" pinfunction="VDD3P3_2" pintype="power_in"/>
+      <node ref="U4" pin="20" pinfunction="VDD3P3_RTC_20" pintype="power_in"/>
+      <node ref="U4" pin="3" pinfunction="VDD3P3_3" pintype="power_in"/>
+      <node ref="U4" pin="46" pinfunction="VDD3P3_CPU_46" pintype="power_in"/>
+      <node ref="U4" pin="55" pinfunction="VDDA_55" pintype="power_in"/>
+      <node ref="U4" pin="56" pinfunction="VDDA_56" pintype="power_in"/>
+      <node ref="U5" pin="1" pinfunction="IN_1" pintype="power_in"/>
+      <node ref="U6" pin="1" pinfunction="IN_1" pintype="power_in"/>
+      <node ref="U7" pin="23" pinfunction="VCCB_23" pintype="power_in"/>
+      <node ref="U7" pin="24" pinfunction="VCCB_24" pintype="power_in"/>
+      <node ref="U8" pin="23" pinfunction="VCCB_23" pintype="power_in"/>
+      <node ref="U8" pin="24" pinfunction="VCCB_24" pintype="power_in"/>
+      <node ref="U9" pin="1" pinfunction="VCCA_1" pintype="power_in"/>
+      <node ref="U9" pin="5" pinfunction="DIR_5" pintype="input"/>
+    </net>
+    <net code="2" name="AUX_SCL" class="Default">
+      <node ref="R31" pin="2" pinfunction="2_2" pintype="passive"/>
+      <node ref="U13" pin="2" pinfunction="SCL_2" pintype="input"/>
+      <node ref="U14" pin="7" pinfunction="SCL_7" pintype="input"/>
+      <node ref="U4" pin="44" pinfunction="GPIO39_44" pintype="bidirectional"/>
+    </net>
+    <net code="3" name="AUX_SDA" class="Default">
+      <node ref="R30" pin="2" pinfunction="2_2" pintype="passive"/>
+      <node ref="U13" pin="3" pinfunction="SDA_3" pintype="bidirectional"/>
+      <node ref="U14" pin="8" pinfunction="SDA_8" pintype="bidirectional"/>
+      <node ref="U4" pin="43" pinfunction="GPIO38_43" pintype="bidirectional"/>
+    </net>
+    <net code="4" name="BAT" class="Default">
+      <node ref="C2" pin="1" pinfunction="1_1" pintype="passive"/>
+      <node ref="C40" pin="1" pinfunction="1_1" pintype="passive"/>
+      <node ref="J2" pin="1" pinfunction="POS_1" pintype="passive"/>
+      <node ref="TP12" pin="1" pinfunction="TP_1" pintype="passive"/>
+      <node ref="U14" pin="2" pinfunction="CELL_UNUSED_1S_2" pintype="passive"/>
+      <node ref="U14" pin="3" pinfunction="VDD_3" pintype="power_in"/>
+      <node ref="U2" pin="2" pinfunction="BAT_2" pintype="power_out"/>
+      <node ref="U2" pin="3" pinfunction="BAT_3" pintype="passive"/>
+    </net>
+    <net code="5" name="BAT_TS" class="Default">
+      <node ref="J3" pin="1" pinfunction="TS_1" pintype="passive"/>
+      <node ref="U2" pin="1" pinfunction="TS_1" pintype="passive"/>
+    </net>
+    <net code="6" name="BOOT0" class="Default">
+      <node ref="R14" pin="2" pinfunction="2_2" pintype="passive"/>
+      <node ref="SW3" pin="1" pinfunction="1_1" pintype="passive"/>
+      <node ref="TP6" pin="1" pinfunction="TP_1" pintype="passive"/>
+      <node ref="U4" pin="5" pinfunction="GPIO0_5" pintype="bidirectional"/>
+    </net>
+    <net code="7" name="BUCK_FB" class="Default">
+      <node ref="R10" pin="2" pinfunction="2_2" pintype="passive"/>
+      <node ref="R11" pin="1" pinfunction="1_1" pintype="passive"/>
+      <node ref="U3" pin="4" pinfunction="FB_4" pintype="input"/>
+    </net>
+    <net code="8" name="BUCK_L1" class="Default">
+      <node ref="L1" pin="1" pinfunction="1_1" pintype="passive"/>
+      <node ref="U3" pin="9" pinfunction="L1_9" pintype="passive"/>
+    </net>
+    <net code="9" name="BUCK_L2" class="Default">
+      <node ref="L1" pin="2" pinfunction="2_2" pintype="passive"/>
+      <node ref="U3" pin="7" pinfunction="L2_7" pintype="passive"/>
+    </net>
+    <net code="10" name="BUCK_PG" class="Default">
+      <node ref="R12" pin="2" pinfunction="2_2" pintype="passive"/>
+      <node ref="TP2" pin="1" pinfunction="TP_1" pintype="passive"/>
+      <node ref="U3" pin="5" pinfunction="PG_5" pintype="open_collector"/>
+    </net>
+    <net code="11" name="CAM_1V5" class="Default">
+      <node ref="C20" pin="1" pinfunction="1_1" pintype="passive"/>
+      <node ref="C23" pin="1" pinfunction="1_1" pintype="passive"/>
+      <node ref="J5" pin="10" pinfunction="DVDD_10" pintype="passive"/>
+      <node ref="TP10" pin="1" pinfunction="TP_1" pintype="passive"/>
+      <node ref="U6" pin="5" pinfunction="OUT_5" pintype="power_out"/>
+    </net>
+    <net code="12" name="CAM_2V8" class="Default">
+      <node ref="C19" pin="1" pinfunction="1_1" pintype="passive"/>
+      <node ref="C24" pin="1" pinfunction="1_1" pintype="passive"/>
+      <node ref="C25" pin="1" pinfunction="1_1" pintype="passive"/>
+      <node ref="C27" pin="1" pinfunction="1_1" pintype="passive"/>
+      <node ref="C30" pin="1" pinfunction="1_1" pintype="passive"/>
+      <node ref="C32" pin="1" pinfunction="1_1" pintype="passive"/>
+      <node ref="C34" pin="1" pinfunction="1_1" pintype="passive"/>
+      <node ref="FB1" pin="1" pinfunction="1_1" pintype="passive"/>
+      <node ref="J5" pin="11" pinfunction="DOVDD_11" pintype="passive"/>
+      <node ref="R22" pin="1" pinfunction="1_1" pintype="passive"/>
+      <node ref="R23" pin="1" pinfunction="1_1" pintype="passive"/>
+      <node ref="R27" pin="1" pinfunction="1_1" pintype="passive"/>
+      <node ref="R28" pin="2" pinfunction="2_2" pintype="passive"/>
+      <node ref="TP9" pin="1" pinfunction="TP_1" pintype="passive"/>
+      <node ref="U10" pin="6" pinfunction="VCCB_6" pintype="power_in"/>
+      <node ref="U11" pin="6" pinfunction="VCCB_6" pintype="power_in"/>
+      <node ref="U5" pin="5" pinfunction="OUT_5" pintype="power_out"/>
+      <node ref="U7" pin="1" pinfunction="VCCA_1" pintype="power_in"/>
+      <node ref="U7" pin="2" pinfunction="DIR1_2" pintype="input"/>
+      <node ref="U8" pin="1" pinfunction="VCCA_1" pintype="power_in"/>
+      <node ref="U8" pin="2" pinfunction="DIR1_2" pintype="input"/>
+      <node ref="U9" pin="6" pinfunction="VCCB_6" pintype="power_in"/>
+    </net>
+    <net code="13" name="CAM_AVDD" class="Default">
+      <node ref="C21" pin="1" pinfunction="1_1" pintype="passive"/>
+      <node ref="C22" pin="1" pinfunction="1_1" pintype="passive"/>
+      <node ref="FB1" pin="2" pinfunction="2_2" pintype="passive"/>
+      <node ref="J5" pin="4" pinfunction="AVDD_4" pintype="passive"/>
+    </net>
+    <net code="14" name="CAM_D0_2V8" class="Default">
+      <node ref="J5" pin="19" pinfunction="D0_19" pintype="passive"/>
+      <node ref="U7" pin="3" pinfunction="A1_3" pintype="input"/>
+    </net>
+    <net code="15" name="CAM_D0_CPU" class="Default">
+      <node ref="U4" pin="9" pinfunction="GPIO4_9" pintype="bidirectional"/>
+      <node ref="U7" pin="21" pinfunction="B1_21" pintype="output"/>
+    </net>
+    <net code="16" name="CAM_D1_2V8" class="Default">
+      <node ref="J5" pin="21" pinfunction="D1_21" pintype="passive"/>
+      <node ref="U7" pin="4" pinfunction="A2_4" pintype="input"/>
+    </net>
+    <net code="17" name="CAM_D1_CPU" class="Default">
+      <node ref="U4" pin="10" pinfunction="GPIO5_10" pintype="bidirectional"/>
+      <node ref="U7" pin="20" pinfunction="B2_20" pintype="output"/>
+    </net>
+    <net code="18" name="CAM_D2_2V8" class="Default">
+      <node ref="J5" pin="22" pinfunction="D2_22" pintype="passive"/>
+      <node ref="U7" pin="5" pinfunction="A3_5" pintype="input"/>
+    </net>
+    <net code="19" name="CAM_D2_CPU" class="Default">
+      <node ref="U4" pin="11" pinfunction="GPIO6_11" pintype="bidirectional"/>
+      <node ref="U7" pin="19" pinfunction="B3_19" pintype="output"/>
+    </net>
+    <net code="20" name="CAM_D3_2V8" class="Default">
+      <node ref="J5" pin="20" pinfunction="D3_20" pintype="passive"/>
+      <node ref="U7" pin="6" pinfunction="A4_6" pintype="input"/>
+    </net>
+    <net code="21" name="CAM_D3_CPU" class="Default">
+      <node ref="U4" pin="12" pinfunction="GPIO7_12" pintype="bidirectional"/>
+      <node ref="U7" pin="18" pinfunction="B4_18" pintype="output"/>
+    </net>
+    <net code="22" name="CAM_D4_2V8" class="Default">
+      <node ref="J5" pin="18" pinfunction="D4_18" pintype="passive"/>
+      <node ref="U7" pin="7" pinfunction="A5_7" pintype="input"/>
+    </net>
+    <net code="23" name="CAM_D4_CPU" class="Default">
+      <node ref="U4" pin="13" pinfunction="GPIO8_13" pintype="bidirectional"/>
+      <node ref="U7" pin="17" pinfunction="B5_17" pintype="output"/>
+    </net>
+    <net code="24" name="CAM_D5_2V8" class="Default">
+      <node ref="J5" pin="16" pinfunction="D5_16" pintype="passive"/>
+      <node ref="U7" pin="8" pinfunction="A6_8" pintype="input"/>
+    </net>
+    <net code="25" name="CAM_D5_CPU" class="Default">
+      <node ref="U4" pin="14" pinfunction="GPIO9_14" pintype="bidirectional"/>
+      <node ref="U7" pin="16" pinfunction="B6_16" pintype="output"/>
+    </net>
+    <net code="26" name="CAM_D6_2V8" class="Default">
+      <node ref="J5" pin="14" pinfunction="D6_14" pintype="passive"/>
+      <node ref="U7" pin="9" pinfunction="A7_9" pintype="input"/>
+    </net>
+    <net code="27" name="CAM_D6_CPU" class="Default">
+      <node ref="U4" pin="15" pinfunction="GPIO10_15" pintype="bidirectional"/>
+      <node ref="U7" pin="15" pinfunction="B7_15" pintype="output"/>
+    </net>
+    <net code="28" name="CAM_D7_2V8" class="Default">
+      <node ref="J5" pin="12" pinfunction="D7_12" pintype="passive"/>
+      <node ref="U7" pin="10" pinfunction="A8_10" pintype="input"/>
+    </net>
+    <net code="29" name="CAM_D7_CPU" class="Default">
+      <node ref="U4" pin="16" pinfunction="GPIO11_16" pintype="bidirectional"/>
+      <node ref="U7" pin="14" pinfunction="B8_14" pintype="output"/>
+    </net>
+    <net code="30" name="CAM_HREF_2V8" class="Default">
+      <node ref="J5" pin="9" pinfunction="HREF_9" pintype="passive"/>
+      <node ref="U8" pin="5" pinfunction="A3_5" pintype="input"/>
+    </net>
+    <net code="31" name="CAM_HREF_CPU" class="Default">
+      <node ref="U4" pin="21" pinfunction="GPIO15_21" pintype="bidirectional"/>
+      <node ref="U8" pin="19" pinfunction="B3_19" pintype="output"/>
+    </net>
+    <net code="32" name="CAM_PCLK_2V8" class="Default">
+      <node ref="J5" pin="17" pinfunction="PCLK_17" pintype="passive"/>
+      <node ref="U8" pin="3" pinfunction="A1_3" pintype="input"/>
+    </net>
+    <net code="33" name="CAM_PCLK_CPU" class="Default">
+      <node ref="U4" pin="18" pinfunction="GPIO13_18" pintype="bidirectional"/>
+      <node ref="U8" pin="21" pinfunction="B1_21" pintype="output"/>
+    </net>
+    <net code="34" name="CAM_PWDN_2V8" class="Default">
+      <node ref="J5" pin="8" pinfunction="PWDN_8" pintype="passive"/>
+      <node ref="R25" pin="2" pinfunction="2_2" pintype="passive"/>
+      <node ref="R28" pin="1" pinfunction="1_1" pintype="passive"/>
+    </net>
+    <net code="35" name="CAM_PWDN_CPU" class="Default">
+      <node ref="U10" pin="3" pinfunction="A_3" pintype="input"/>
+      <node ref="U4" pin="22" pinfunction="GPIO16_22" pintype="bidirectional"/>
+    </net>
+    <net code="36" name="CAM_PWDN_SHIFT" class="Default">
+      <node ref="R25" pin="1" pinfunction="1_1" pintype="passive"/>
+      <node ref="U10" pin="4" pinfunction="B_4" pintype="output"/>
+    </net>
+    <net code="37" name="CAM_PWR_EN" class="Default">
+      <node ref="R21" pin="1" pinfunction="1_1" pintype="passive"/>
+      <node ref="U4" pin="24" pinfunction="GPIO18_24" pintype="bidirectional"/>
+      <node ref="U5" pin="3" pinfunction="EN_3" pintype="input"/>
+      <node ref="U6" pin="3" pinfunction="EN_3" pintype="input"/>
+    </net>
+    <net code="38" name="CAM_RESETn_2V8" class="Default">
+      <node ref="J5" pin="6" pinfunction="RESETn_6" pintype="passive"/>
+      <node ref="R26" pin="2" pinfunction="2_2" pintype="passive"/>
+      <node ref="R27" pin="2" pinfunction="2_2" pintype="passive"/>
+    </net>
+    <net code="39" name="CAM_RESETn_CPU" class="Default">
+      <node ref="U11" pin="3" pinfunction="A_3" pintype="input"/>
+      <node ref="U4" pin="23" pinfunction="GPIO17_23" pintype="bidirectional"/>
+    </net>
+    <net code="40" name="CAM_RESETn_SHIFT" class="Default">
+      <node ref="R26" pin="1" pinfunction="1_1" pintype="passive"/>
+      <node ref="U11" pin="4" pinfunction="B_4" pintype="output"/>
+    </net>
+    <net code="41" name="CAM_SCL" class="Default">
+      <node ref="J5" pin="5" pinfunction="SIOC_5" pintype="passive"/>
+      <node ref="R23" pin="2" pinfunction="2_2" pintype="passive"/>
+      <node ref="U4" pin="7" pinfunction="GPIO2_7" pintype="bidirectional"/>
+    </net>
+    <net code="42" name="CAM_SDA" class="Default">
+      <node ref="J5" pin="3" pinfunction="SIOD_3" pintype="passive"/>
+      <node ref="R22" pin="2" pinfunction="2_2" pintype="passive"/>
+      <node ref="U4" pin="6" pinfunction="GPIO1_6" pintype="bidirectional"/>
+    </net>
+    <net code="43" name="CAM_VSYNC_2V8" class="Default">
+      <node ref="J5" pin="7" pinfunction="VSYNC_7" pintype="passive"/>
+      <node ref="U8" pin="4" pinfunction="A2_4" pintype="input"/>
+    </net>
+    <net code="44" name="CAM_VSYNC_CPU" class="Default">
+      <node ref="U4" pin="19" pinfunction="GPIO14_19" pintype="bidirectional"/>
+      <node ref="U8" pin="20" pinfunction="B2_20" pintype="output"/>
+    </net>
+    <net code="45" name="CAM_XCLK_2V8" class="Default">
+      <node ref="J5" pin="13" pinfunction="XCLK_13" pintype="passive"/>
+      <node ref="R24" pin="2" pinfunction="2_2" pintype="passive"/>
+    </net>
+    <net code="46" name="CAM_XCLK_CPU" class="Default">
+      <node ref="U4" pin="17" pinfunction="GPIO12_17" pintype="bidirectional"/>
+      <node ref="U9" pin="3" pinfunction="A_3" pintype="input"/>
+    </net>
+    <net code="47" name="CAM_XCLK_SHIFT" class="Default">
+      <node ref="R24" pin="1" pinfunction="1_1" pintype="passive"/>
+      <node ref="U9" pin="4" pinfunction="B_4" pintype="output"/>
+    </net>
+    <net code="48" name="CC1" class="Default">
+      <node ref="J1" pin="A5" pinfunction="CC1_A5" pintype="passive"/>
+      <node ref="R1" pin="1" pinfunction="1_1" pintype="passive"/>
+    </net>
+    <net code="49" name="CC2" class="Default">
+      <node ref="J1" pin="B5" pinfunction="CC2_B5" pintype="passive"/>
+      <node ref="R2" pin="1" pinfunction="1_1" pintype="passive"/>
+    </net>
+    <net code="50" name="CHG_ILIM" class="Default">
+      <node ref="R4" pin="1" pinfunction="1_1" pintype="passive"/>
+      <node ref="U2" pin="12" pinfunction="ILIM_12" pintype="passive"/>
+    </net>
+    <net code="51" name="CHG_ISET" class="Default">
+      <node ref="R3" pin="1" pinfunction="1_1" pintype="passive"/>
+      <node ref="U2" pin="16" pinfunction="ISET_16" pintype="passive"/>
+    </net>
+    <net code="52" name="CHG_ITERM" class="Default">
+      <node ref="R6" pin="1" pinfunction="1_1" pintype="passive"/>
+      <node ref="U2" pin="15" pinfunction="ITERM_15" pintype="input"/>
+    </net>
+    <net code="53" name="CHG_LED_A" class="Default">
+      <node ref="D1" pin="1" pinfunction="1_1" pintype="passive"/>
+      <node ref="R8" pin="2" pinfunction="2_2" pintype="passive"/>
+    </net>
+    <net code="54" name="CHG_PGOODn" class="Default">
+      <node ref="TP1" pin="1" pinfunction="TP_1" pintype="passive"/>
+      <node ref="U2" pin="7" pinfunction="nPGOOD_7" pintype="open_collector"/>
+    </net>
+    <net code="55" name="CHG_STATUSn" class="Default">
+      <node ref="D1" pin="2" pinfunction="2_2" pintype="passive"/>
+      <node ref="U2" pin="9" pinfunction="nCHG_9" pintype="open_collector"/>
+    </net>
+    <net code="56" name="CHG_TMR" class="Default">
+      <node ref="R5" pin="1" pinfunction="1_1" pintype="passive"/>
+      <node ref="U2" pin="14" pinfunction="TMR_14" pintype="input"/>
+    </net>
+    <net code="57" name="GND" class="Default">
+      <node ref="C1" pin="2" pinfunction="2_2" pintype="passive"/>
+      <node ref="C10" pin="2" pinfunction="2_2" pintype="passive"/>
+      <node ref="C11" pin="2" pinfunction="2_2" pintype="passive"/>
+      <node ref="C12" pin="2" pinfunction="2_2" pintype="passive"/>
+      <node ref="C13" pin="2" pinfunction="2_2" pintype="passive"/>
+      <node ref="C14" pin="2" pinfunction="2_2" pintype="passive"/>
+      <node ref="C15" pin="2" pinfunction="2_2" pintype="passive"/>
+      <node ref="C16" pin="2" pinfunction="2_2" pintype="passive"/>
+      <node ref="C17" pin="2" pinfunction="2_2" pintype="passive"/>
+      <node ref="C18" pin="2" pinfunction="2_2" pintype="passive"/>
+      <node ref="C19" pin="2" pinfunction="2_2" pintype="passive"/>
+      <node ref="C2" pin="2" pinfunction="2_2" pintype="passive"/>
+      <node ref="C20" pin="2" pinfunction="2_2" pintype="passive"/>
+      <node ref="C21" pin="2" pinfunction="2_2" pintype="passive"/>
+      <node ref="C22" pin="2" pinfunction="2_2" pintype="passive"/>
+      <node ref="C23" pin="2" pinfunction="2_2" pintype="passive"/>
+      <node ref="C24" pin="2" pinfunction="2_2" pintype="passive"/>
+      <node ref="C25" pin="2" pinfunction="2_2" pintype="passive"/>
+      <node ref="C26" pin="2" pinfunction="2_2" pintype="passive"/>
+      <node ref="C27" pin="2" pinfunction="2_2" pintype="passive"/>
+      <node ref="C28" pin="2" pinfunction="2_2" pintype="passive"/>
+      <node ref="C29" pin="2" pinfunction="2_2" pintype="passive"/>
+      <node ref="C3" pin="2" pinfunction="2_2" pintype="passive"/>
+      <node ref="C30" pin="2" pinfunction="2_2" pintype="passive"/>
+      <node ref="C31" pin="2" pinfunction="2_2" pintype="passive"/>
+      <node ref="C32" pin="2" pinfunction="2_2" pintype="passive"/>
+      <node ref="C33" pin="2" pinfunction="2_2" pintype="passive"/>
+      <node ref="C34" pin="2" pinfunction="2_2" pintype="passive"/>
+      <node ref="C35" pin="2" pinfunction="2_2" pintype="passive"/>
+      <node ref="C36" pin="2" pinfunction="2_2" pintype="passive"/>
+      <node ref="C37" pin="2" pinfunction="2_2" pintype="passive"/>
+      <node ref="C38" pin="2" pinfunction="2_2" pintype="passive"/>
+      <node ref="C39" pin="2" pinfunction="2_2" pintype="passive"/>
+      <node ref="C4" pin="2" pinfunction="2_2" pintype="passive"/>
+      <node ref="C40" pin="2" pinfunction="2_2" pintype="passive"/>
+      <node ref="C41" pin="2" pinfunction="2_2" pintype="passive"/>
+      <node ref="C5" pin="2" pinfunction="2_2" pintype="passive"/>
+      <node ref="C6" pin="2" pinfunction="2_2" pintype="passive"/>
+      <node ref="C7" pin="2" pinfunction="2_2" pintype="passive"/>
+      <node ref="C8" pin="2" pinfunction="2_2" pintype="passive"/>
+      <node ref="C9" pin="2" pinfunction="2_2" pintype="passive"/>
+      <node ref="J1" pin="A1" pinfunction="GND_A1" pintype="passive"/>
+      <node ref="J1" pin="A12" pinfunction="GND_A12" pintype="passive"/>
+      <node ref="J1" pin="B1" pinfunction="GND_B1" pintype="passive"/>
+      <node ref="J1" pin="B12" pinfunction="GND_B12" pintype="passive"/>
+      <node ref="J1" pin="SH" pinfunction="SHIELD_SH" pintype="passive"/>
+      <node ref="J2" pin="2" pinfunction="NEG_2" pintype="passive"/>
+      <node ref="J3" pin="2" pinfunction="GND_2" pintype="passive"/>
+      <node ref="J4" pin="2" pinfunction="GND_2" pintype="passive"/>
+      <node ref="J4" pin="3" pinfunction="GND_3" pintype="passive"/>
+      <node ref="J5" pin="15" pinfunction="DGND_15" pintype="passive"/>
+      <node ref="J5" pin="2" pinfunction="AGND_2" pintype="passive"/>
+      <node ref="R1" pin="2" pinfunction="2_2" pintype="passive"/>
+      <node ref="R11" pin="2" pinfunction="2_2" pintype="passive"/>
+      <node ref="R15" pin="2" pinfunction="2_2" pintype="passive"/>
+      <node ref="R16" pin="2" pinfunction="2_2" pintype="passive"/>
+      <node ref="R17" pin="2" pinfunction="2_2" pintype="passive"/>
+      <node ref="R2" pin="2" pinfunction="2_2" pintype="passive"/>
+      <node ref="R21" pin="2" pinfunction="2_2" pintype="passive"/>
+      <node ref="R3" pin="2" pinfunction="2_2" pintype="passive"/>
+      <node ref="R4" pin="2" pinfunction="2_2" pintype="passive"/>
+      <node ref="R5" pin="2" pinfunction="2_2" pintype="passive"/>
+      <node ref="R6" pin="2" pinfunction="2_2" pintype="passive"/>
+      <node ref="R7" pin="2" pinfunction="2_2" pintype="passive"/>
+      <node ref="R9" pin="2" pinfunction="2_2" pintype="passive"/>
+      <node ref="SW2" pin="2" pinfunction="2_2" pintype="passive"/>
+      <node ref="SW3" pin="2" pinfunction="2_2" pintype="passive"/>
+      <node ref="SW4" pin="2" pinfunction="2_2" pintype="passive"/>
+      <node ref="TP5" pin="1" pinfunction="TP_1" pintype="passive"/>
+      <node ref="U1" pin="2" pinfunction="GND_2" pintype="power_in"/>
+      <node ref="U10" pin="2" pinfunction="GND_2" pintype="power_in"/>
+      <node ref="U11" pin="2" pinfunction="GND_2" pintype="power_in"/>
+      <node ref="U12" pin="2" pinfunction="LR_2" pintype="input"/>
+      <node ref="U12" pin="5" pinfunction="GROUND_RING_5" pintype="power_in"/>
+      <node ref="U13" pin="4" pinfunction="IN_TRIG_4" pintype="input"/>
+      <node ref="U13" pin="8" pinfunction="GND_8" pintype="power_in"/>
+      <node ref="U14" pin="1" pinfunction="CTG_1" pintype="input"/>
+      <node ref="U14" pin="4" pinfunction="GND_4" pintype="power_in"/>
+      <node ref="U14" pin="6" pinfunction="QSTRT_6" pintype="input"/>
+      <node ref="U14" pin="9" pinfunction="EP_GND_9" pintype="passive"/>
+      <node ref="U2" pin="17" pinfunction="EP_VSS_17" pintype="passive"/>
+      <node ref="U2" pin="4" pinfunction="nCE_4" pintype="input"/>
+      <node ref="U2" pin="5" pinfunction="EN2_5" pintype="input"/>
+      <node ref="U2" pin="8" pinfunction="VSS_8" pintype="power_in"/>
+      <node ref="U3" pin="2" pinfunction="MODE_2" pintype="input"/>
+      <node ref="U3" pin="3" pinfunction="AGND_3" pintype="power_in"/>
+      <node ref="U3" pin="8" pinfunction="GND_8" pintype="power_in"/>
+      <node ref="U4" pin="57" pinfunction="EP_GND_57" pintype="power_in"/>
+      <node ref="U5" pin="2" pinfunction="GND_2" pintype="power_in"/>
+      <node ref="U6" pin="2" pinfunction="GND_2" pintype="power_in"/>
+      <node ref="U7" pin="11" pinfunction="DIR2_11" pintype="input"/>
+      <node ref="U7" pin="12" pinfunction="GND_12" pintype="power_in"/>
+      <node ref="U7" pin="13" pinfunction="GND_13" pintype="power_in"/>
+      <node ref="U7" pin="22" pinfunction="nOE_22" pintype="input"/>
+      <node ref="U8" pin="10" pinfunction="A8_10" pintype="input"/>
+      <node ref="U8" pin="11" pinfunction="DIR2_11" pintype="input"/>
+      <node ref="U8" pin="12" pinfunction="GND_12" pintype="power_in"/>
+      <node ref="U8" pin="13" pinfunction="GND_13" pintype="power_in"/>
+      <node ref="U8" pin="22" pinfunction="nOE_22" pintype="input"/>
+      <node ref="U8" pin="6" pinfunction="A4_6" pintype="input"/>
+      <node ref="U8" pin="7" pinfunction="A5_7" pintype="input"/>
+      <node ref="U8" pin="8" pinfunction="A6_8" pintype="input"/>
+      <node ref="U8" pin="9" pinfunction="A7_9" pintype="input"/>
+      <node ref="U9" pin="2" pinfunction="GND_2" pintype="power_in"/>
+    </net>
+    <net code="58" name="HAPTIC_REG" class="Default">
+      <node ref="C37" pin="1" pinfunction="1_1" pintype="passive"/>
+      <node ref="U13" pin="1" pinfunction="REG_1" pintype="passive"/>
+    </net>
+    <net code="59" name="MAIN_EN" class="Default">
+      <node ref="R9" pin="1" pinfunction="1_1" pintype="passive"/>
+      <node ref="SW1" pin="2" pinfunction="2_2" pintype="passive"/>
+      <node ref="U3" pin="1" pinfunction="EN_1" pintype="input"/>
+    </net>
+    <net code="60" name="MCU_EN" class="Default">
+      <node ref="C15" pin="1" pinfunction="1_1" pintype="passive"/>
+      <node ref="R13" pin="2" pinfunction="2_2" pintype="passive"/>
+      <node ref="SW2" pin="1" pinfunction="1_1" pintype="passive"/>
+      <node ref="TP7" pin="1" pinfunction="TP_1" pintype="passive"/>
+      <node ref="U4" pin="4" pinfunction="CHIP_PU_4" pintype="input"/>
+    </net>
+    <net code="61" name="MIC_CLK" class="Default">
+      <node ref="R29" pin="2" pinfunction="2_2" pintype="passive"/>
+      <node ref="U12" pin="3" pinfunction="CLK_3" pintype="input"/>
+    </net>
+    <net code="62" name="MIC_CLK_SOC" class="Default">
+      <node ref="R29" pin="1" pinfunction="1_1" pintype="passive"/>
+      <node ref="U4" pin="48" pinfunction="GPIO42_48" pintype="bidirectional"/>
+    </net>
+    <net code="63" name="MIC_DATA" class="Default">
+      <node ref="U12" pin="4" pinfunction="DOUT_4" pintype="output"/>
+      <node ref="U4" pin="47" pinfunction="GPIO41_47" pintype="bidirectional"/>
+    </net>
+    <net code="64" name="MOTOR_MINUS" class="Default">
+      <node ref="J6" pin="2" pinfunction="NEG_2" pintype="passive"/>
+      <node ref="U13" pin="9" pinfunction="OUT_MINUS_9" pintype="output"/>
+    </net>
+    <net code="65" name="MOTOR_PLUS" class="Default">
+      <node ref="J6" pin="1" pinfunction="POS_1" pintype="passive"/>
+      <node ref="U13" pin="7" pinfunction="OUT_PLUS_7" pintype="output"/>
+    </net>
+    <net code="66" name="RF_ANT" class="Default">
+      <node ref="C17" pin="1" pinfunction="1_1" pintype="passive"/>
+      <node ref="J4" pin="1" pinfunction="RF_1" pintype="passive"/>
+      <node ref="R20" pin="2" pinfunction="2_2" pintype="passive"/>
+    </net>
+    <net code="67" name="RF_SOC" class="Default">
+      <node ref="C16" pin="1" pinfunction="1_1" pintype="passive"/>
+      <node ref="R20" pin="1" pinfunction="1_1" pintype="passive"/>
+      <node ref="U4" pin="1" pinfunction="LNA_IN_1" pintype="bidirectional"/>
+    </net>
+    <net code="68" name="SPELL_BTN" class="Default">
+      <node ref="C41" pin="1" pinfunction="1_1" pintype="passive"/>
+      <node ref="R32" pin="2" pinfunction="2_2" pintype="passive"/>
+      <node ref="SW4" pin="1" pinfunction="1_1" pintype="passive"/>
+      <node ref="U4" pin="27" pinfunction="GPIO21_27" pintype="bidirectional"/>
+    </net>
+    <net code="69" name="STRAP_GPIO3" class="Default">
+      <node ref="R15" pin="1" pinfunction="1_1" pintype="passive"/>
+      <node ref="U4" pin="8" pinfunction="GPIO3_8" pintype="bidirectional"/>
+    </net>
+    <net code="70" name="STRAP_GPIO45" class="Default">
+      <node ref="R16" pin="1" pinfunction="1_1" pintype="passive"/>
+      <node ref="U4" pin="51" pinfunction="GPIO45_51" pintype="bidirectional"/>
+    </net>
+    <net code="71" name="STRAP_GPIO46" class="Default">
+      <node ref="R17" pin="1" pinfunction="1_1" pintype="passive"/>
+      <node ref="U4" pin="52" pinfunction="GPIO46_52" pintype="bidirectional"/>
+    </net>
+    <net code="72" name="SYS" class="Default">
+      <node ref="C3" pin="1" pinfunction="1_1" pintype="passive"/>
+      <node ref="C4" pin="1" pinfunction="1_1" pintype="passive"/>
+      <node ref="SW1" pin="1" pinfunction="1_1" pintype="passive"/>
+      <node ref="TP11" pin="1" pinfunction="TP_1" pintype="passive"/>
+      <node ref="U2" pin="10" pinfunction="OUT_10" pintype="power_out"/>
+      <node ref="U2" pin="11" pinfunction="OUT_11" pintype="passive"/>
+      <node ref="U3" pin="10" pinfunction="VIN_10" pintype="power_in"/>
+    </net>
+    <net code="73" name="UART_RX" class="Default">
+      <node ref="TP4" pin="1" pinfunction="TP_1" pintype="passive"/>
+      <node ref="U4" pin="50" pinfunction="GPIO44_50" pintype="bidirectional"/>
+    </net>
+    <net code="74" name="UART_TX" class="Default">
+      <node ref="TP3" pin="1" pinfunction="TP_1" pintype="passive"/>
+      <node ref="U4" pin="49" pinfunction="GPIO43_49" pintype="bidirectional"/>
+    </net>
+    <net code="75" name="USB500_EN" class="Default">
+      <node ref="R7" pin="1" pinfunction="1_1" pintype="passive"/>
+      <node ref="U2" pin="6" pinfunction="EN1_6" pintype="input"/>
+      <node ref="U4" pin="45" pinfunction="GPIO40_45" pintype="bidirectional"/>
+    </net>
+    <net code="76" name="USB_DM" class="Default">
+      <node ref="J1" pin="A7" pinfunction="D-_A7" pintype="passive"/>
+      <node ref="J1" pin="B7" pinfunction="D-_B7" pintype="passive"/>
+      <node ref="R18" pin="1" pinfunction="1_1" pintype="passive"/>
+      <node ref="U1" pin="3" pinfunction="IO2_IN_3" pintype="passive"/>
+      <node ref="U1" pin="4" pinfunction="IO2_OUT_4" pintype="passive"/>
+    </net>
+    <net code="77" name="USB_DM_SOC" class="Default">
+      <node ref="R18" pin="2" pinfunction="2_2" pintype="passive"/>
+      <node ref="U4" pin="25" pinfunction="GPIO19_25" pintype="bidirectional"/>
+    </net>
+    <net code="78" name="USB_DP" class="Default">
+      <node ref="J1" pin="A6" pinfunction="D+_A6" pintype="passive"/>
+      <node ref="J1" pin="B6" pinfunction="D+_B6" pintype="passive"/>
+      <node ref="R19" pin="1" pinfunction="1_1" pintype="passive"/>
+      <node ref="U1" pin="1" pinfunction="IO1_IN_1" pintype="passive"/>
+      <node ref="U1" pin="6" pinfunction="IO1_OUT_6" pintype="passive"/>
+    </net>
+    <net code="79" name="USB_DP_SOC" class="Default">
+      <node ref="R19" pin="2" pinfunction="2_2" pintype="passive"/>
+      <node ref="U4" pin="26" pinfunction="GPIO20_26" pintype="bidirectional"/>
+    </net>
+    <net code="80" name="VBUS" class="Default">
+      <node ref="C1" pin="1" pinfunction="1_1" pintype="passive"/>
+      <node ref="J1" pin="A4" pinfunction="VBUS_A4" pintype="passive"/>
+      <node ref="J1" pin="A9" pinfunction="VBUS_A9" pintype="passive"/>
+      <node ref="J1" pin="B4" pinfunction="VBUS_B4" pintype="passive"/>
+      <node ref="J1" pin="B9" pinfunction="VBUS_B9" pintype="passive"/>
+      <node ref="R8" pin="1" pinfunction="1_1" pintype="passive"/>
+      <node ref="U1" pin="5" pinfunction="VBUS_5" pintype="power_in"/>
+      <node ref="U2" pin="13" pinfunction="IN_13" pintype="power_in"/>
+    </net>
+    <net code="81" name="VDD_SPI" class="Default">
+      <node ref="C14" pin="1" pinfunction="1_1" pintype="passive"/>
+      <node ref="U4" pin="29" pinfunction="VDD_SPI_29" pintype="power_out"/>
+    </net>
+    <net code="82" name="unconnected-(J5-NC-Pad1)" class="Default">
+      <node ref="J5" pin="1" pinfunction="NC_1" pintype="passive+no_connect"/>
+    </net>
+    <net code="83" name="unconnected-(J5-NC-Pad23)" class="Default">
+      <node ref="J5" pin="23" pinfunction="NC_23" pintype="passive+no_connect"/>
+    </net>
+    <net code="84" name="unconnected-(J5-NC-Pad24)" class="Default">
+      <node ref="J5" pin="24" pinfunction="NC_24" pintype="passive+no_connect"/>
+    </net>
+    <net code="85" name="unconnected-(U4-GPIO33_RESERVED_N8R8-Pad38)" class="Default">
+      <node ref="U4" pin="38" pinfunction="GPIO33_RESERVED_N8R8_38" pintype="no_connect"/>
+    </net>
+    <net code="86" name="unconnected-(U4-GPIO34_RESERVED_N8R8-Pad39)" class="Default">
+      <node ref="U4" pin="39" pinfunction="GPIO34_RESERVED_N8R8_39" pintype="no_connect"/>
+    </net>
+    <net code="87" name="unconnected-(U4-GPIO35_RESERVED_N8R8-Pad40)" class="Default">
+      <node ref="U4" pin="40" pinfunction="GPIO35_RESERVED_N8R8_40" pintype="no_connect"/>
+    </net>
+    <net code="88" name="unconnected-(U4-GPIO36_RESERVED_N8R8-Pad41)" class="Default">
+      <node ref="U4" pin="41" pinfunction="GPIO36_RESERVED_N8R8_41" pintype="no_connect"/>
+    </net>
+    <net code="89" name="unconnected-(U4-GPIO37_RESERVED_N8R8-Pad42)" class="Default">
+      <node ref="U4" pin="42" pinfunction="GPIO37_RESERVED_N8R8_42" pintype="no_connect"/>
+    </net>
+    <net code="90" name="unconnected-(U4-GPIO47_NOT_USED-Pad37)" class="Default">
+      <node ref="U4" pin="37" pinfunction="GPIO47_NOT_USED_37" pintype="bidirectional+no_connect"/>
+    </net>
+    <net code="91" name="unconnected-(U4-GPIO48_NOT_USED-Pad36)" class="Default">
+      <node ref="U4" pin="36" pinfunction="GPIO48_NOT_USED_36" pintype="bidirectional+no_connect"/>
+    </net>
+    <net code="92" name="unconnected-(U4-NC-Pad30)" class="Default">
+      <node ref="U4" pin="30" pinfunction="NC_30" pintype="no_connect"/>
+    </net>
+    <net code="93" name="unconnected-(U4-NC-Pad31)" class="Default">
+      <node ref="U4" pin="31" pinfunction="NC_31" pintype="no_connect"/>
+    </net>
+    <net code="94" name="unconnected-(U4-NC-Pad32)" class="Default">
+      <node ref="U4" pin="32" pinfunction="NC_32" pintype="no_connect"/>
+    </net>
+    <net code="95" name="unconnected-(U4-NC-Pad33)" class="Default">
+      <node ref="U4" pin="33" pinfunction="NC_33" pintype="no_connect"/>
+    </net>
+    <net code="96" name="unconnected-(U4-NC-Pad34)" class="Default">
+      <node ref="U4" pin="34" pinfunction="NC_34" pintype="no_connect"/>
+    </net>
+    <net code="97" name="unconnected-(U4-NC-Pad35)" class="Default">
+      <node ref="U4" pin="35" pinfunction="NC_35" pintype="no_connect"/>
+    </net>
+    <net code="98" name="unconnected-(U4-NC-Pad53)" class="Default">
+      <node ref="U4" pin="53" pinfunction="NC_53" pintype="no_connect"/>
+    </net>
+    <net code="99" name="unconnected-(U4-NC-Pad54)" class="Default">
+      <node ref="U4" pin="54" pinfunction="NC_54" pintype="no_connect"/>
+    </net>
+    <net code="100" name="unconnected-(U4-SPICS1_RESERVED_N8R8-Pad28)" class="Default">
+      <node ref="U4" pin="28" pinfunction="SPICS1_RESERVED_N8R8_28" pintype="no_connect"/>
+    </net>
+    <net code="101" name="unconnected-(U5-NC-Pad4)" class="Default">
+      <node ref="U5" pin="4" pinfunction="NC_4" pintype="no_connect"/>
+    </net>
+    <net code="102" name="unconnected-(U6-NC-Pad4)" class="Default">
+      <node ref="U6" pin="4" pinfunction="NC_4" pintype="no_connect"/>
+    </net>
+    <net code="103" name="unconnected-(U8-B4-Pad18)" class="Default">
+      <node ref="U8" pin="18" pinfunction="B4_18" pintype="output+no_connect"/>
+    </net>
+    <net code="104" name="unconnected-(U8-B5-Pad17)" class="Default">
+      <node ref="U8" pin="17" pinfunction="B5_17" pintype="output+no_connect"/>
+    </net>
+    <net code="105" name="unconnected-(U8-B6-Pad16)" class="Default">
+      <node ref="U8" pin="16" pinfunction="B6_16" pintype="output+no_connect"/>
+    </net>
+    <net code="106" name="unconnected-(U8-B7-Pad15)" class="Default">
+      <node ref="U8" pin="15" pinfunction="B7_15" pintype="output+no_connect"/>
+    </net>
+    <net code="107" name="unconnected-(U8-B8-Pad14)" class="Default">
+      <node ref="U8" pin="14" pinfunction="B8_14" pintype="output+no_connect"/>
+    </net>
+    <net code="108" name="unconnected-(U14-nALRT-Pad5)" class="Default">
+      <node ref="U14" pin="5" pinfunction="nALRT_5" pintype="open_collector+no_connect"/>
+    </net>
+  </nets>
+</export>

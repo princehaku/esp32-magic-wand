@@ -1,0 +1,2773 @@
+{
+  "stage": "schematic draft only; NOT fabrication-ready",
+  "parts": {
+    "R": {
+      "pins": [
+        [
+          "1",
+          "1",
+          "passive"
+        ],
+        [
+          "2",
+          "2",
+          "passive"
+        ]
+      ],
+      "footprint": "",
+      "url": ""
+    },
+    "C": {
+      "pins": [
+        [
+          "1",
+          "1",
+          "passive"
+        ],
+        [
+          "2",
+          "2",
+          "passive"
+        ]
+      ],
+      "footprint": "",
+      "url": ""
+    },
+    "L": {
+      "pins": [
+        [
+          "1",
+          "1",
+          "passive"
+        ],
+        [
+          "2",
+          "2",
+          "passive"
+        ]
+      ],
+      "footprint": "",
+      "url": ""
+    },
+    "FB": {
+      "pins": [
+        [
+          "1",
+          "1",
+          "passive"
+        ],
+        [
+          "2",
+          "2",
+          "passive"
+        ]
+      ],
+      "footprint": "",
+      "url": ""
+    },
+    "SW": {
+      "pins": [
+        [
+          "1",
+          "1",
+          "passive"
+        ],
+        [
+          "2",
+          "2",
+          "passive"
+        ]
+      ],
+      "footprint": "",
+      "url": ""
+    },
+    "LED": {
+      "pins": [
+        [
+          "1",
+          "1",
+          "passive"
+        ],
+        [
+          "2",
+          "2",
+          "passive"
+        ]
+      ],
+      "footprint": "",
+      "url": ""
+    },
+    "TP": {
+      "pins": [
+        [
+          "1",
+          "TP",
+          "passive"
+        ]
+      ],
+      "footprint": "TestPoint:TestPoint_Pad_D1.0mm",
+      "url": ""
+    },
+    "PWR_FLAG": {
+      "pins": [
+        [
+          "1",
+          "POWER_SOURCE",
+          "power_out"
+        ]
+      ],
+      "footprint": "",
+      "url": ""
+    },
+    "JST2": {
+      "pins": [
+        [
+          "1",
+          "POS",
+          "passive"
+        ],
+        [
+          "2",
+          "NEG",
+          "passive"
+        ]
+      ],
+      "footprint": "Connector_JST:JST_PH_B2B-PH-K_1x02_P2.00mm_Vertical",
+      "url": ""
+    },
+    "NTC2": {
+      "pins": [
+        [
+          "1",
+          "TS",
+          "passive"
+        ],
+        [
+          "2",
+          "GND",
+          "passive"
+        ]
+      ],
+      "footprint": "",
+      "url": ""
+    },
+    "UFL": {
+      "pins": [
+        [
+          "1",
+          "RF",
+          "passive"
+        ],
+        [
+          "2",
+          "GND",
+          "passive"
+        ],
+        [
+          "3",
+          "GND",
+          "passive"
+        ]
+      ],
+      "footprint": "Connector_Coaxial:U.FL_Hirose_U.FL-R-SMT-1_Vertical",
+      "url": ""
+    },
+    "USB2": {
+      "pins": [
+        [
+          "A1",
+          "GND",
+          "passive"
+        ],
+        [
+          "A4",
+          "VBUS",
+          "passive"
+        ],
+        [
+          "A5",
+          "CC1",
+          "passive"
+        ],
+        [
+          "A6",
+          "D+",
+          "passive"
+        ],
+        [
+          "A7",
+          "D-",
+          "passive"
+        ],
+        [
+          "A9",
+          "VBUS",
+          "passive"
+        ],
+        [
+          "A12",
+          "GND",
+          "passive"
+        ],
+        [
+          "B1",
+          "GND",
+          "passive"
+        ],
+        [
+          "B4",
+          "VBUS",
+          "passive"
+        ],
+        [
+          "B5",
+          "CC2",
+          "passive"
+        ],
+        [
+          "B6",
+          "D+",
+          "passive"
+        ],
+        [
+          "B7",
+          "D-",
+          "passive"
+        ],
+        [
+          "B9",
+          "VBUS",
+          "passive"
+        ],
+        [
+          "B12",
+          "GND",
+          "passive"
+        ],
+        [
+          "SH",
+          "SHIELD",
+          "passive"
+        ]
+      ],
+      "footprint": "",
+      "url": ""
+    },
+    "USBLC6": {
+      "pins": [
+        [
+          "1",
+          "IO1_IN",
+          "passive"
+        ],
+        [
+          "2",
+          "GND",
+          "power_in"
+        ],
+        [
+          "3",
+          "IO2_IN",
+          "passive"
+        ],
+        [
+          "4",
+          "IO2_OUT",
+          "passive"
+        ],
+        [
+          "5",
+          "VBUS",
+          "power_in"
+        ],
+        [
+          "6",
+          "IO1_OUT",
+          "passive"
+        ]
+      ],
+      "footprint": "Package_TO_SOT_SMD:SOT-23-6",
+      "url": "https://www.st.com/resource/en/datasheet/usblc6-2.pdf"
+    },
+    "BQ24074": {
+      "pins": [
+        [
+          "1",
+          "TS",
+          "passive"
+        ],
+        [
+          "2",
+          "BAT",
+          "power_out"
+        ],
+        [
+          "3",
+          "BAT",
+          "passive"
+        ],
+        [
+          "4",
+          "nCE",
+          "input"
+        ],
+        [
+          "5",
+          "EN2",
+          "input"
+        ],
+        [
+          "6",
+          "EN1",
+          "input"
+        ],
+        [
+          "7",
+          "nPGOOD",
+          "open_collector"
+        ],
+        [
+          "8",
+          "VSS",
+          "power_in"
+        ],
+        [
+          "9",
+          "nCHG",
+          "open_collector"
+        ],
+        [
+          "10",
+          "OUT",
+          "power_out"
+        ],
+        [
+          "11",
+          "OUT",
+          "passive"
+        ],
+        [
+          "12",
+          "ILIM",
+          "passive"
+        ],
+        [
+          "13",
+          "IN",
+          "power_in"
+        ],
+        [
+          "14",
+          "TMR",
+          "input"
+        ],
+        [
+          "15",
+          "ITERM",
+          "input"
+        ],
+        [
+          "16",
+          "ISET",
+          "passive"
+        ],
+        [
+          "17",
+          "EP_VSS",
+          "passive"
+        ]
+      ],
+      "footprint": "Package_DFN_QFN:VQFN-16-1EP_3x3mm_P0.5mm_EP1.6x1.6mm",
+      "url": "https://www.ti.com/lit/ds/symlink/bq24074.pdf"
+    },
+    "TPS63802": {
+      "pins": [
+        [
+          "1",
+          "EN",
+          "input"
+        ],
+        [
+          "2",
+          "MODE",
+          "input"
+        ],
+        [
+          "3",
+          "AGND",
+          "power_in"
+        ],
+        [
+          "4",
+          "FB",
+          "input"
+        ],
+        [
+          "5",
+          "PG",
+          "open_collector"
+        ],
+        [
+          "6",
+          "VOUT",
+          "power_out"
+        ],
+        [
+          "7",
+          "L2",
+          "passive"
+        ],
+        [
+          "8",
+          "GND",
+          "power_in"
+        ],
+        [
+          "9",
+          "L1",
+          "passive"
+        ],
+        [
+          "10",
+          "VIN",
+          "power_in"
+        ]
+      ],
+      "footprint": "",
+      "url": "https://www.ti.com/lit/ds/symlink/tps63802.pdf"
+    },
+    "ESP32_S3_PICO_1_N8R8": {
+      "pins": [
+        [
+          "1",
+          "LNA_IN",
+          "bidirectional"
+        ],
+        [
+          "2",
+          "VDD3P3",
+          "power_in"
+        ],
+        [
+          "3",
+          "VDD3P3",
+          "power_in"
+        ],
+        [
+          "4",
+          "CHIP_PU",
+          "input"
+        ],
+        [
+          "5",
+          "GPIO0",
+          "bidirectional"
+        ],
+        [
+          "6",
+          "GPIO1",
+          "bidirectional"
+        ],
+        [
+          "7",
+          "GPIO2",
+          "bidirectional"
+        ],
+        [
+          "8",
+          "GPIO3",
+          "bidirectional"
+        ],
+        [
+          "9",
+          "GPIO4",
+          "bidirectional"
+        ],
+        [
+          "10",
+          "GPIO5",
+          "bidirectional"
+        ],
+        [
+          "11",
+          "GPIO6",
+          "bidirectional"
+        ],
+        [
+          "12",
+          "GPIO7",
+          "bidirectional"
+        ],
+        [
+          "13",
+          "GPIO8",
+          "bidirectional"
+        ],
+        [
+          "14",
+          "GPIO9",
+          "bidirectional"
+        ],
+        [
+          "15",
+          "GPIO10",
+          "bidirectional"
+        ],
+        [
+          "16",
+          "GPIO11",
+          "bidirectional"
+        ],
+        [
+          "17",
+          "GPIO12",
+          "bidirectional"
+        ],
+        [
+          "18",
+          "GPIO13",
+          "bidirectional"
+        ],
+        [
+          "19",
+          "GPIO14",
+          "bidirectional"
+        ],
+        [
+          "20",
+          "VDD3P3_RTC",
+          "power_in"
+        ],
+        [
+          "21",
+          "GPIO15",
+          "bidirectional"
+        ],
+        [
+          "22",
+          "GPIO16",
+          "bidirectional"
+        ],
+        [
+          "23",
+          "GPIO17",
+          "bidirectional"
+        ],
+        [
+          "24",
+          "GPIO18",
+          "bidirectional"
+        ],
+        [
+          "25",
+          "GPIO19",
+          "bidirectional"
+        ],
+        [
+          "26",
+          "GPIO20",
+          "bidirectional"
+        ],
+        [
+          "27",
+          "GPIO21",
+          "bidirectional"
+        ],
+        [
+          "28",
+          "SPICS1_RESERVED_N8R8",
+          "no_connect"
+        ],
+        [
+          "29",
+          "VDD_SPI",
+          "power_out"
+        ],
+        [
+          "30",
+          "NC",
+          "no_connect"
+        ],
+        [
+          "31",
+          "NC",
+          "no_connect"
+        ],
+        [
+          "32",
+          "NC",
+          "no_connect"
+        ],
+        [
+          "33",
+          "NC",
+          "no_connect"
+        ],
+        [
+          "34",
+          "NC",
+          "no_connect"
+        ],
+        [
+          "35",
+          "NC",
+          "no_connect"
+        ],
+        [
+          "36",
+          "GPIO48_NOT_USED",
+          "bidirectional"
+        ],
+        [
+          "37",
+          "GPIO47_NOT_USED",
+          "bidirectional"
+        ],
+        [
+          "38",
+          "GPIO33_RESERVED_N8R8",
+          "no_connect"
+        ],
+        [
+          "39",
+          "GPIO34_RESERVED_N8R8",
+          "no_connect"
+        ],
+        [
+          "40",
+          "GPIO35_RESERVED_N8R8",
+          "no_connect"
+        ],
+        [
+          "41",
+          "GPIO36_RESERVED_N8R8",
+          "no_connect"
+        ],
+        [
+          "42",
+          "GPIO37_RESERVED_N8R8",
+          "no_connect"
+        ],
+        [
+          "43",
+          "GPIO38",
+          "bidirectional"
+        ],
+        [
+          "44",
+          "GPIO39",
+          "bidirectional"
+        ],
+        [
+          "45",
+          "GPIO40",
+          "bidirectional"
+        ],
+        [
+          "46",
+          "VDD3P3_CPU",
+          "power_in"
+        ],
+        [
+          "47",
+          "GPIO41",
+          "bidirectional"
+        ],
+        [
+          "48",
+          "GPIO42",
+          "bidirectional"
+        ],
+        [
+          "49",
+          "GPIO43",
+          "bidirectional"
+        ],
+        [
+          "50",
+          "GPIO44",
+          "bidirectional"
+        ],
+        [
+          "51",
+          "GPIO45",
+          "bidirectional"
+        ],
+        [
+          "52",
+          "GPIO46",
+          "bidirectional"
+        ],
+        [
+          "53",
+          "NC",
+          "no_connect"
+        ],
+        [
+          "54",
+          "NC",
+          "no_connect"
+        ],
+        [
+          "55",
+          "VDDA",
+          "power_in"
+        ],
+        [
+          "56",
+          "VDDA",
+          "power_in"
+        ],
+        [
+          "57",
+          "EP_GND",
+          "power_in"
+        ]
+      ],
+      "footprint": "",
+      "url": "https://documentation.espressif.com/esp32-s3-pico-1_datasheet_en.pdf"
+    },
+    "TLV70028": {
+      "pins": [
+        [
+          "1",
+          "IN",
+          "power_in"
+        ],
+        [
+          "2",
+          "GND",
+          "power_in"
+        ],
+        [
+          "3",
+          "EN",
+          "input"
+        ],
+        [
+          "4",
+          "NC",
+          "no_connect"
+        ],
+        [
+          "5",
+          "OUT",
+          "power_out"
+        ]
+      ],
+      "footprint": "Package_TO_SOT_SMD:SOT-353_SC-70-5",
+      "url": "https://www.ti.com/lit/ds/symlink/tlv700.pdf"
+    },
+    "TLV70015": {
+      "pins": [
+        [
+          "1",
+          "IN",
+          "power_in"
+        ],
+        [
+          "2",
+          "GND",
+          "power_in"
+        ],
+        [
+          "3",
+          "EN",
+          "input"
+        ],
+        [
+          "4",
+          "NC",
+          "no_connect"
+        ],
+        [
+          "5",
+          "OUT",
+          "power_out"
+        ]
+      ],
+      "footprint": "Package_TO_SOT_SMD:SOT-353_SC-70-5",
+      "url": "https://www.ti.com/lit/ds/symlink/tlv700.pdf"
+    },
+    "OV5640_FPC24": {
+      "pins": [
+        [
+          "1",
+          "NC",
+          "passive"
+        ],
+        [
+          "2",
+          "AGND",
+          "passive"
+        ],
+        [
+          "3",
+          "SIOD",
+          "passive"
+        ],
+        [
+          "4",
+          "AVDD",
+          "passive"
+        ],
+        [
+          "5",
+          "SIOC",
+          "passive"
+        ],
+        [
+          "6",
+          "RESETn",
+          "passive"
+        ],
+        [
+          "7",
+          "VSYNC",
+          "passive"
+        ],
+        [
+          "8",
+          "PWDN",
+          "passive"
+        ],
+        [
+          "9",
+          "HREF",
+          "passive"
+        ],
+        [
+          "10",
+          "DVDD",
+          "passive"
+        ],
+        [
+          "11",
+          "DOVDD",
+          "passive"
+        ],
+        [
+          "12",
+          "D7",
+          "passive"
+        ],
+        [
+          "13",
+          "XCLK",
+          "passive"
+        ],
+        [
+          "14",
+          "D6",
+          "passive"
+        ],
+        [
+          "15",
+          "DGND",
+          "passive"
+        ],
+        [
+          "16",
+          "D5",
+          "passive"
+        ],
+        [
+          "17",
+          "PCLK",
+          "passive"
+        ],
+        [
+          "18",
+          "D4",
+          "passive"
+        ],
+        [
+          "19",
+          "D0",
+          "passive"
+        ],
+        [
+          "20",
+          "D3",
+          "passive"
+        ],
+        [
+          "21",
+          "D1",
+          "passive"
+        ],
+        [
+          "22",
+          "D2",
+          "passive"
+        ],
+        [
+          "23",
+          "NC",
+          "passive"
+        ],
+        [
+          "24",
+          "NC",
+          "passive"
+        ]
+      ],
+      "footprint": "",
+      "url": "https://files.seeedstudio.com/wiki/SeeedStudio-XIAO-ESP32S3/new-res/OV5640_Camera_Module_Specification.pdf"
+    },
+    "SN74AXC8T245PW": {
+      "pins": [
+        [
+          "1",
+          "VCCA",
+          "power_in"
+        ],
+        [
+          "2",
+          "DIR1",
+          "input"
+        ],
+        [
+          "3",
+          "A1",
+          "input"
+        ],
+        [
+          "4",
+          "A2",
+          "input"
+        ],
+        [
+          "5",
+          "A3",
+          "input"
+        ],
+        [
+          "6",
+          "A4",
+          "input"
+        ],
+        [
+          "7",
+          "A5",
+          "input"
+        ],
+        [
+          "8",
+          "A6",
+          "input"
+        ],
+        [
+          "9",
+          "A7",
+          "input"
+        ],
+        [
+          "10",
+          "A8",
+          "input"
+        ],
+        [
+          "11",
+          "DIR2",
+          "input"
+        ],
+        [
+          "12",
+          "GND",
+          "power_in"
+        ],
+        [
+          "13",
+          "GND",
+          "power_in"
+        ],
+        [
+          "14",
+          "B8",
+          "output"
+        ],
+        [
+          "15",
+          "B7",
+          "output"
+        ],
+        [
+          "16",
+          "B6",
+          "output"
+        ],
+        [
+          "17",
+          "B5",
+          "output"
+        ],
+        [
+          "18",
+          "B4",
+          "output"
+        ],
+        [
+          "19",
+          "B3",
+          "output"
+        ],
+        [
+          "20",
+          "B2",
+          "output"
+        ],
+        [
+          "21",
+          "B1",
+          "output"
+        ],
+        [
+          "22",
+          "nOE",
+          "input"
+        ],
+        [
+          "23",
+          "VCCB",
+          "power_in"
+        ],
+        [
+          "24",
+          "VCCB",
+          "power_in"
+        ]
+      ],
+      "footprint": "Package_SO:TSSOP-24_4.4x7.8mm_P0.65mm",
+      "url": "https://www.ti.com/lit/ds/symlink/sn74axc8t245.pdf"
+    },
+    "SN74AXC1T45DBV": {
+      "pins": [
+        [
+          "1",
+          "VCCA",
+          "power_in"
+        ],
+        [
+          "2",
+          "GND",
+          "power_in"
+        ],
+        [
+          "3",
+          "A",
+          "input"
+        ],
+        [
+          "4",
+          "B",
+          "output"
+        ],
+        [
+          "5",
+          "DIR",
+          "input"
+        ],
+        [
+          "6",
+          "VCCB",
+          "power_in"
+        ]
+      ],
+      "footprint": "Package_TO_SOT_SMD:SOT-23-6",
+      "url": "https://www.ti.com/lit/ds/symlink/sn74axc1t45.pdf"
+    },
+    "MP34DT06J": {
+      "pins": [
+        [
+          "1",
+          "VDD",
+          "power_in"
+        ],
+        [
+          "2",
+          "LR",
+          "input"
+        ],
+        [
+          "3",
+          "CLK",
+          "input"
+        ],
+        [
+          "4",
+          "DOUT",
+          "output"
+        ],
+        [
+          "5",
+          "GROUND_RING",
+          "power_in"
+        ]
+      ],
+      "footprint": "",
+      "url": "https://www.st.com/resource/en/datasheet/mp34dt06j.pdf"
+    },
+    "DRV2605L": {
+      "pins": [
+        [
+          "1",
+          "REG",
+          "passive"
+        ],
+        [
+          "2",
+          "SCL",
+          "input"
+        ],
+        [
+          "3",
+          "SDA",
+          "bidirectional"
+        ],
+        [
+          "4",
+          "IN_TRIG",
+          "input"
+        ],
+        [
+          "5",
+          "EN",
+          "input"
+        ],
+        [
+          "6",
+          "VDD_NC",
+          "power_in"
+        ],
+        [
+          "7",
+          "OUT_PLUS",
+          "output"
+        ],
+        [
+          "8",
+          "GND",
+          "power_in"
+        ],
+        [
+          "9",
+          "OUT_MINUS",
+          "output"
+        ],
+        [
+          "10",
+          "VDD",
+          "power_in"
+        ]
+      ],
+      "footprint": "Package_SO:TSSOP-10_3x3mm_P0.5mm",
+      "url": "https://www.ti.com/lit/ds/symlink/drv2605l.pdf"
+    },
+    "MAX17048": {
+      "pins": [
+        [
+          "1",
+          "CTG",
+          "input"
+        ],
+        [
+          "2",
+          "CELL_UNUSED_1S",
+          "passive"
+        ],
+        [
+          "3",
+          "VDD",
+          "power_in"
+        ],
+        [
+          "4",
+          "GND",
+          "power_in"
+        ],
+        [
+          "5",
+          "nALRT",
+          "open_collector"
+        ],
+        [
+          "6",
+          "QSTRT",
+          "input"
+        ],
+        [
+          "7",
+          "SCL",
+          "input"
+        ],
+        [
+          "8",
+          "SDA",
+          "bidirectional"
+        ],
+        [
+          "9",
+          "EP_GND",
+          "passive"
+        ]
+      ],
+      "footprint": "",
+      "url": "https://www.analog.com/media/en/technical-documentation/data-sheets/max17048-max17049.pdf"
+    }
+  },
+  "components": [
+    {
+      "ref": "#FLG1",
+      "kind": "PWR_FLAG",
+      "value": "PWR_FLAG",
+      "nets": {
+        "1": "GND"
+      },
+      "page": 1,
+      "note": "",
+      "footprint": ""
+    },
+    {
+      "ref": "#FLG2",
+      "kind": "PWR_FLAG",
+      "value": "PWR_FLAG",
+      "nets": {
+        "1": "VBUS"
+      },
+      "page": 1,
+      "note": "",
+      "footprint": ""
+    },
+    {
+      "ref": "J1",
+      "kind": "USB2",
+      "value": "USB-C USB2.0 receptacle; MPN/contact orientation REVIEW",
+      "nets": {
+        "A1": "GND",
+        "A4": "VBUS",
+        "A5": "CC1",
+        "A6": "USB_DP",
+        "A7": "USB_DM",
+        "A9": "VBUS",
+        "A12": "GND",
+        "B1": "GND",
+        "B4": "VBUS",
+        "B5": "CC2",
+        "B6": "USB_DP",
+        "B7": "USB_DM",
+        "B9": "VBUS",
+        "B12": "GND",
+        "SH": "GND"
+      },
+      "page": 1,
+      "note": "",
+      "footprint": ""
+    },
+    {
+      "ref": "R1",
+      "kind": "R",
+      "value": "5.1k 1%",
+      "nets": {
+        "1": "CC1",
+        "2": "GND"
+      },
+      "page": 1,
+      "note": "",
+      "footprint": ""
+    },
+    {
+      "ref": "R2",
+      "kind": "R",
+      "value": "5.1k 1%",
+      "nets": {
+        "1": "CC2",
+        "2": "GND"
+      },
+      "page": 1,
+      "note": "",
+      "footprint": ""
+    },
+    {
+      "ref": "C1",
+      "kind": "C",
+      "value": "1uF 10V",
+      "nets": {
+        "1": "VBUS",
+        "2": "GND"
+      },
+      "page": 1,
+      "note": "",
+      "footprint": ""
+    },
+    {
+      "ref": "U1",
+      "kind": "USBLC6",
+      "value": "USBLC6-2SC6",
+      "nets": {
+        "1": "USB_DP",
+        "2": "GND",
+        "3": "USB_DM",
+        "4": "USB_DM",
+        "5": "VBUS",
+        "6": "USB_DP"
+      },
+      "page": 1,
+      "note": "",
+      "footprint": "Package_TO_SOT_SMD:SOT-23-6"
+    },
+    {
+      "ref": "J2",
+      "kind": "JST2",
+      "value": "Protected 1S cell / keyed JST-PH; verify polarity",
+      "nets": {
+        "1": "BAT",
+        "2": "GND"
+      },
+      "page": 1,
+      "note": "",
+      "footprint": "Connector_JST:JST_PH_B2B-PH-K_1x02_P2.00mm_Vertical"
+    },
+    {
+      "ref": "J3",
+      "kind": "NTC2",
+      "value": "10k 103AT-2 thermistor on cell; NOT fixed bypass",
+      "nets": {
+        "1": "BAT_TS",
+        "2": "GND"
+      },
+      "page": 1,
+      "note": "",
+      "footprint": ""
+    },
+    {
+      "ref": "U2",
+      "kind": "BQ24074",
+      "value": "BQ24074RGTR",
+      "nets": {
+        "1": "BAT_TS",
+        "2": "BAT",
+        "3": "BAT",
+        "4": "GND",
+        "5": "GND",
+        "6": "USB500_EN",
+        "7": "CHG_PGOODn",
+        "8": "GND",
+        "9": "CHG_STATUSn",
+        "10": "SYS",
+        "11": "SYS",
+        "12": "CHG_ILIM",
+        "13": "VBUS",
+        "14": "CHG_TMR",
+        "15": "CHG_ITERM",
+        "16": "CHG_ISET",
+        "17": "GND"
+      },
+      "page": 1,
+      "note": "",
+      "footprint": "Package_DFN_QFN:VQFN-16-1EP_3x3mm_P0.5mm_EP1.6x1.6mm"
+    },
+    {
+      "ref": "R3",
+      "kind": "R",
+      "value": "3.57k 1% / nominal 249mA",
+      "nets": {
+        "1": "CHG_ISET",
+        "2": "GND"
+      },
+      "page": 1,
+      "note": "",
+      "footprint": ""
+    },
+    {
+      "ref": "R4",
+      "kind": "R",
+      "value": "3.24k 1% / fallback only",
+      "nets": {
+        "1": "CHG_ILIM",
+        "2": "GND"
+      },
+      "page": 1,
+      "note": "",
+      "footprint": ""
+    },
+    {
+      "ref": "R5",
+      "kind": "R",
+      "value": "49.9k 1%",
+      "nets": {
+        "1": "CHG_TMR",
+        "2": "GND"
+      },
+      "page": 1,
+      "note": "",
+      "footprint": ""
+    },
+    {
+      "ref": "R6",
+      "kind": "R",
+      "value": "1.21k 1% / USB500 nominal 10mA",
+      "nets": {
+        "1": "CHG_ITERM",
+        "2": "GND"
+      },
+      "page": 1,
+      "note": "",
+      "footprint": ""
+    },
+    {
+      "ref": "R7",
+      "kind": "R",
+      "value": "100k default USB100",
+      "nets": {
+        "1": "USB500_EN",
+        "2": "GND"
+      },
+      "page": 1,
+      "note": "",
+      "footprint": ""
+    },
+    {
+      "ref": "C2",
+      "kind": "C",
+      "value": "4.7uF 10V",
+      "nets": {
+        "1": "BAT",
+        "2": "GND"
+      },
+      "page": 1,
+      "note": "",
+      "footprint": ""
+    },
+    {
+      "ref": "C3",
+      "kind": "C",
+      "value": "10uF 10V",
+      "nets": {
+        "1": "SYS",
+        "2": "GND"
+      },
+      "page": 1,
+      "note": "",
+      "footprint": ""
+    },
+    {
+      "ref": "TP1",
+      "kind": "TP",
+      "value": "CHG_PGOODn",
+      "nets": {
+        "1": "CHG_PGOODn"
+      },
+      "page": 1,
+      "note": "",
+      "footprint": "TestPoint:TestPoint_Pad_D1.0mm"
+    },
+    {
+      "ref": "R8",
+      "kind": "R",
+      "value": "2.2k",
+      "nets": {
+        "1": "VBUS",
+        "2": "CHG_LED_A"
+      },
+      "page": 1,
+      "note": "",
+      "footprint": ""
+    },
+    {
+      "ref": "D1",
+      "kind": "LED",
+      "value": "Charge indicator LED",
+      "nets": {
+        "1": "CHG_LED_A",
+        "2": "CHG_STATUSn"
+      },
+      "page": 1,
+      "note": "",
+      "footprint": ""
+    },
+    {
+      "ref": "R9",
+      "kind": "R",
+      "value": "100k",
+      "nets": {
+        "1": "MAIN_EN",
+        "2": "GND"
+      },
+      "page": 1,
+      "note": "",
+      "footprint": ""
+    },
+    {
+      "ref": "SW1",
+      "kind": "SW",
+      "value": "Main ON/OFF; switch regulator EN only",
+      "nets": {
+        "1": "SYS",
+        "2": "MAIN_EN"
+      },
+      "page": 1,
+      "note": "",
+      "footprint": ""
+    },
+    {
+      "ref": "U3",
+      "kind": "TPS63802",
+      "value": "TPS63802DLAR",
+      "nets": {
+        "1": "MAIN_EN",
+        "2": "GND",
+        "3": "GND",
+        "4": "BUCK_FB",
+        "5": "BUCK_PG",
+        "6": "+3V3",
+        "7": "BUCK_L2",
+        "8": "GND",
+        "9": "BUCK_L1",
+        "10": "SYS"
+      },
+      "page": 1,
+      "note": "",
+      "footprint": ""
+    },
+    {
+      "ref": "L1",
+      "kind": "L",
+      "value": "0.47uH shielded / Isat>=5A; MPN REVIEW",
+      "nets": {
+        "1": "BUCK_L1",
+        "2": "BUCK_L2"
+      },
+      "page": 1,
+      "note": "",
+      "footprint": ""
+    },
+    {
+      "ref": "R10",
+      "kind": "R",
+      "value": "560k 1%",
+      "nets": {
+        "1": "+3V3",
+        "2": "BUCK_FB"
+      },
+      "page": 1,
+      "note": "",
+      "footprint": ""
+    },
+    {
+      "ref": "R11",
+      "kind": "R",
+      "value": "100k 1%",
+      "nets": {
+        "1": "BUCK_FB",
+        "2": "GND"
+      },
+      "page": 1,
+      "note": "",
+      "footprint": ""
+    },
+    {
+      "ref": "R12",
+      "kind": "R",
+      "value": "100k",
+      "nets": {
+        "1": "+3V3",
+        "2": "BUCK_PG"
+      },
+      "page": 1,
+      "note": "",
+      "footprint": ""
+    },
+    {
+      "ref": "TP2",
+      "kind": "TP",
+      "value": "BUCK_PG",
+      "nets": {
+        "1": "BUCK_PG"
+      },
+      "page": 1,
+      "note": "",
+      "footprint": "TestPoint:TestPoint_Pad_D1.0mm"
+    },
+    {
+      "ref": "C4",
+      "kind": "C",
+      "value": "10uF 10V",
+      "nets": {
+        "1": "SYS",
+        "2": "GND"
+      },
+      "page": 1,
+      "note": "",
+      "footprint": ""
+    },
+    {
+      "ref": "C5",
+      "kind": "C",
+      "value": "22uF 10V X5R",
+      "nets": {
+        "1": "+3V3",
+        "2": "GND"
+      },
+      "page": 1,
+      "note": "",
+      "footprint": ""
+    },
+    {
+      "ref": "C6",
+      "kind": "C",
+      "value": "22uF 10V X5R",
+      "nets": {
+        "1": "+3V3",
+        "2": "GND"
+      },
+      "page": 1,
+      "note": "",
+      "footprint": ""
+    },
+    {
+      "ref": "U4",
+      "kind": "ESP32_S3_PICO_1_N8R8",
+      "value": "ESP32-S3-PICO-1-N8R8",
+      "nets": {
+        "1": "RF_SOC",
+        "2": "+3V3",
+        "3": "+3V3",
+        "4": "MCU_EN",
+        "5": "BOOT0",
+        "6": "CAM_SDA",
+        "7": "CAM_SCL",
+        "8": "STRAP_GPIO3",
+        "9": "CAM_D0_CPU",
+        "10": "CAM_D1_CPU",
+        "11": "CAM_D2_CPU",
+        "12": "CAM_D3_CPU",
+        "13": "CAM_D4_CPU",
+        "14": "CAM_D5_CPU",
+        "15": "CAM_D6_CPU",
+        "16": "CAM_D7_CPU",
+        "17": "CAM_XCLK_CPU",
+        "18": "CAM_PCLK_CPU",
+        "19": "CAM_VSYNC_CPU",
+        "20": "+3V3",
+        "21": "CAM_HREF_CPU",
+        "22": "CAM_PWDN_CPU",
+        "23": "CAM_RESETn_CPU",
+        "24": "CAM_PWR_EN",
+        "25": "USB_DM_SOC",
+        "26": "USB_DP_SOC",
+        "27": "SPELL_BTN",
+        "28": null,
+        "29": "VDD_SPI",
+        "30": null,
+        "31": null,
+        "32": null,
+        "33": null,
+        "34": null,
+        "35": null,
+        "36": null,
+        "37": null,
+        "38": null,
+        "39": null,
+        "40": null,
+        "41": null,
+        "42": null,
+        "43": "AUX_SDA",
+        "44": "AUX_SCL",
+        "45": "USB500_EN",
+        "47": "MIC_DATA",
+        "48": "MIC_CLK_SOC",
+        "49": "UART_TX",
+        "50": "UART_RX",
+        "51": "STRAP_GPIO45",
+        "52": "STRAP_GPIO46",
+        "46": "+3V3",
+        "53": null,
+        "54": null,
+        "55": "+3V3",
+        "56": "+3V3",
+        "57": "GND"
+      },
+      "page": 2,
+      "note": "",
+      "footprint": ""
+    },
+    {
+      "ref": "C7",
+      "kind": "C",
+      "value": "100nF local at each supply",
+      "nets": {
+        "1": "+3V3",
+        "2": "GND"
+      },
+      "page": 2,
+      "note": "",
+      "footprint": ""
+    },
+    {
+      "ref": "C8",
+      "kind": "C",
+      "value": "100nF local at each supply",
+      "nets": {
+        "1": "+3V3",
+        "2": "GND"
+      },
+      "page": 2,
+      "note": "",
+      "footprint": ""
+    },
+    {
+      "ref": "C9",
+      "kind": "C",
+      "value": "100nF local at each supply",
+      "nets": {
+        "1": "+3V3",
+        "2": "GND"
+      },
+      "page": 2,
+      "note": "",
+      "footprint": ""
+    },
+    {
+      "ref": "C10",
+      "kind": "C",
+      "value": "100nF local at each supply",
+      "nets": {
+        "1": "+3V3",
+        "2": "GND"
+      },
+      "page": 2,
+      "note": "",
+      "footprint": ""
+    },
+    {
+      "ref": "C11",
+      "kind": "C",
+      "value": "100nF local at each supply",
+      "nets": {
+        "1": "+3V3",
+        "2": "GND"
+      },
+      "page": 2,
+      "note": "",
+      "footprint": ""
+    },
+    {
+      "ref": "C12",
+      "kind": "C",
+      "value": "100nF local at each supply",
+      "nets": {
+        "1": "+3V3",
+        "2": "GND"
+      },
+      "page": 2,
+      "note": "",
+      "footprint": ""
+    },
+    {
+      "ref": "C13",
+      "kind": "C",
+      "value": "22uF local bulk",
+      "nets": {
+        "1": "+3V3",
+        "2": "GND"
+      },
+      "page": 2,
+      "note": "",
+      "footprint": ""
+    },
+    {
+      "ref": "C14",
+      "kind": "C",
+      "value": "100nF per reference",
+      "nets": {
+        "1": "VDD_SPI",
+        "2": "GND"
+      },
+      "page": 2,
+      "note": "",
+      "footprint": ""
+    },
+    {
+      "ref": "R13",
+      "kind": "R",
+      "value": "10k",
+      "nets": {
+        "1": "+3V3",
+        "2": "MCU_EN"
+      },
+      "page": 2,
+      "note": "",
+      "footprint": ""
+    },
+    {
+      "ref": "C15",
+      "kind": "C",
+      "value": "1uF",
+      "nets": {
+        "1": "MCU_EN",
+        "2": "GND"
+      },
+      "page": 2,
+      "note": "",
+      "footprint": ""
+    },
+    {
+      "ref": "R14",
+      "kind": "R",
+      "value": "10k",
+      "nets": {
+        "1": "+3V3",
+        "2": "BOOT0"
+      },
+      "page": 2,
+      "note": "",
+      "footprint": ""
+    },
+    {
+      "ref": "R15",
+      "kind": "R",
+      "value": "10k",
+      "nets": {
+        "1": "STRAP_GPIO3",
+        "2": "GND"
+      },
+      "page": 2,
+      "note": "",
+      "footprint": ""
+    },
+    {
+      "ref": "R16",
+      "kind": "R",
+      "value": "10k",
+      "nets": {
+        "1": "STRAP_GPIO45",
+        "2": "GND"
+      },
+      "page": 2,
+      "note": "",
+      "footprint": ""
+    },
+    {
+      "ref": "R17",
+      "kind": "R",
+      "value": "10k",
+      "nets": {
+        "1": "STRAP_GPIO46",
+        "2": "GND"
+      },
+      "page": 2,
+      "note": "",
+      "footprint": ""
+    },
+    {
+      "ref": "SW2",
+      "kind": "SW",
+      "value": "RESET service button",
+      "nets": {
+        "1": "MCU_EN",
+        "2": "GND"
+      },
+      "page": 2,
+      "note": "",
+      "footprint": ""
+    },
+    {
+      "ref": "SW3",
+      "kind": "SW",
+      "value": "BOOT service button",
+      "nets": {
+        "1": "BOOT0",
+        "2": "GND"
+      },
+      "page": 2,
+      "note": "",
+      "footprint": ""
+    },
+    {
+      "ref": "R18",
+      "kind": "R",
+      "value": "22R; final SI tune",
+      "nets": {
+        "1": "USB_DM",
+        "2": "USB_DM_SOC"
+      },
+      "page": 2,
+      "note": "",
+      "footprint": ""
+    },
+    {
+      "ref": "R19",
+      "kind": "R",
+      "value": "22R; final SI tune",
+      "nets": {
+        "1": "USB_DP",
+        "2": "USB_DP_SOC"
+      },
+      "page": 2,
+      "note": "",
+      "footprint": ""
+    },
+    {
+      "ref": "R20",
+      "kind": "R",
+      "value": "0R 0402 tuneable RF series",
+      "nets": {
+        "1": "RF_SOC",
+        "2": "RF_ANT"
+      },
+      "page": 2,
+      "note": "",
+      "footprint": ""
+    },
+    {
+      "ref": "C16",
+      "kind": "C",
+      "value": "DNP RF tuning",
+      "nets": {
+        "1": "RF_SOC",
+        "2": "GND"
+      },
+      "page": 2,
+      "note": "",
+      "footprint": ""
+    },
+    {
+      "ref": "C17",
+      "kind": "C",
+      "value": "DNP RF tuning",
+      "nets": {
+        "1": "RF_ANT",
+        "2": "GND"
+      },
+      "page": 2,
+      "note": "",
+      "footprint": ""
+    },
+    {
+      "ref": "J4",
+      "kind": "UFL",
+      "value": "External 2.4GHz antenna / U.FL",
+      "nets": {
+        "1": "RF_ANT",
+        "2": "GND",
+        "3": "GND"
+      },
+      "page": 2,
+      "note": "",
+      "footprint": "Connector_Coaxial:U.FL_Hirose_U.FL-R-SMT-1_Vertical"
+    },
+    {
+      "ref": "TP3",
+      "kind": "TP",
+      "value": "UART_TX",
+      "nets": {
+        "1": "UART_TX"
+      },
+      "page": 2,
+      "note": "",
+      "footprint": "TestPoint:TestPoint_Pad_D1.0mm"
+    },
+    {
+      "ref": "TP4",
+      "kind": "TP",
+      "value": "UART_RX",
+      "nets": {
+        "1": "UART_RX"
+      },
+      "page": 2,
+      "note": "",
+      "footprint": "TestPoint:TestPoint_Pad_D1.0mm"
+    },
+    {
+      "ref": "TP5",
+      "kind": "TP",
+      "value": "GND",
+      "nets": {
+        "1": "GND"
+      },
+      "page": 2,
+      "note": "",
+      "footprint": "TestPoint:TestPoint_Pad_D1.0mm"
+    },
+    {
+      "ref": "TP6",
+      "kind": "TP",
+      "value": "BOOT0",
+      "nets": {
+        "1": "BOOT0"
+      },
+      "page": 2,
+      "note": "",
+      "footprint": "TestPoint:TestPoint_Pad_D1.0mm"
+    },
+    {
+      "ref": "TP7",
+      "kind": "TP",
+      "value": "MCU_EN",
+      "nets": {
+        "1": "MCU_EN"
+      },
+      "page": 2,
+      "note": "",
+      "footprint": "TestPoint:TestPoint_Pad_D1.0mm"
+    },
+    {
+      "ref": "U5",
+      "kind": "TLV70028",
+      "value": "TLV70028DCKR",
+      "nets": {
+        "1": "+3V3",
+        "2": "GND",
+        "3": "CAM_PWR_EN",
+        "4": null,
+        "5": "CAM_2V8"
+      },
+      "page": 3,
+      "note": "",
+      "footprint": "Package_TO_SOT_SMD:SOT-353_SC-70-5"
+    },
+    {
+      "ref": "U6",
+      "kind": "TLV70015",
+      "value": "TLV70015DCKR",
+      "nets": {
+        "1": "+3V3",
+        "2": "GND",
+        "3": "CAM_PWR_EN",
+        "4": null,
+        "5": "CAM_1V5"
+      },
+      "page": 3,
+      "note": "",
+      "footprint": "Package_TO_SOT_SMD:SOT-353_SC-70-5"
+    },
+    {
+      "ref": "R21",
+      "kind": "R",
+      "value": "100k",
+      "nets": {
+        "1": "CAM_PWR_EN",
+        "2": "GND"
+      },
+      "page": 3,
+      "note": "",
+      "footprint": ""
+    },
+    {
+      "ref": "C18",
+      "kind": "C",
+      "value": "1uF LDO input",
+      "nets": {
+        "1": "+3V3",
+        "2": "GND"
+      },
+      "page": 3,
+      "note": "",
+      "footprint": ""
+    },
+    {
+      "ref": "C19",
+      "kind": "C",
+      "value": "1uF",
+      "nets": {
+        "1": "CAM_2V8",
+        "2": "GND"
+      },
+      "page": 3,
+      "note": "",
+      "footprint": ""
+    },
+    {
+      "ref": "C20",
+      "kind": "C",
+      "value": "1uF",
+      "nets": {
+        "1": "CAM_1V5",
+        "2": "GND"
+      },
+      "page": 3,
+      "note": "",
+      "footprint": ""
+    },
+    {
+      "ref": "FB1",
+      "kind": "FB",
+      "value": "600R@100MHz, low DCR, >150mA; MPN REVIEW",
+      "nets": {
+        "1": "CAM_2V8",
+        "2": "CAM_AVDD"
+      },
+      "page": 3,
+      "note": "",
+      "footprint": ""
+    },
+    {
+      "ref": "C21",
+      "kind": "C",
+      "value": "1uF",
+      "nets": {
+        "1": "CAM_AVDD",
+        "2": "GND"
+      },
+      "page": 3,
+      "note": "",
+      "footprint": ""
+    },
+    {
+      "ref": "C22",
+      "kind": "C",
+      "value": "100nF",
+      "nets": {
+        "1": "CAM_AVDD",
+        "2": "GND"
+      },
+      "page": 3,
+      "note": "",
+      "footprint": ""
+    },
+    {
+      "ref": "C23",
+      "kind": "C",
+      "value": "100nF at FPC",
+      "nets": {
+        "1": "CAM_1V5",
+        "2": "GND"
+      },
+      "page": 3,
+      "note": "",
+      "footprint": ""
+    },
+    {
+      "ref": "C24",
+      "kind": "C",
+      "value": "100nF at FPC",
+      "nets": {
+        "1": "CAM_2V8",
+        "2": "GND"
+      },
+      "page": 3,
+      "note": "",
+      "footprint": ""
+    },
+    {
+      "ref": "R22",
+      "kind": "R",
+      "value": "4.7k",
+      "nets": {
+        "1": "CAM_2V8",
+        "2": "CAM_SDA"
+      },
+      "page": 3,
+      "note": "",
+      "footprint": ""
+    },
+    {
+      "ref": "R23",
+      "kind": "R",
+      "value": "4.7k",
+      "nets": {
+        "1": "CAM_2V8",
+        "2": "CAM_SCL"
+      },
+      "page": 3,
+      "note": "",
+      "footprint": ""
+    },
+    {
+      "ref": "J5",
+      "kind": "OV5640_FPC24",
+      "value": "OV5640 fixed module FPC24; connector MPN/orientation REVIEW",
+      "nets": {
+        "1": null,
+        "2": "GND",
+        "3": "CAM_SDA",
+        "4": "CAM_AVDD",
+        "5": "CAM_SCL",
+        "6": "CAM_RESETn_2V8",
+        "7": "CAM_VSYNC_2V8",
+        "8": "CAM_PWDN_2V8",
+        "9": "CAM_HREF_2V8",
+        "10": "CAM_1V5",
+        "11": "CAM_2V8",
+        "12": "CAM_D7_2V8",
+        "13": "CAM_XCLK_2V8",
+        "14": "CAM_D6_2V8",
+        "15": "GND",
+        "16": "CAM_D5_2V8",
+        "17": "CAM_PCLK_2V8",
+        "18": "CAM_D4_2V8",
+        "19": "CAM_D0_2V8",
+        "20": "CAM_D3_2V8",
+        "21": "CAM_D1_2V8",
+        "22": "CAM_D2_2V8",
+        "23": null,
+        "24": null
+      },
+      "page": 3,
+      "note": "Pin map bound to Seeed fixed-module specification; not generic OV5640/OV2640",
+      "footprint": ""
+    },
+    {
+      "ref": "U7",
+      "kind": "SN74AXC8T245PW",
+      "value": "SN74AXC8T245PWR",
+      "nets": {
+        "1": "CAM_2V8",
+        "2": "CAM_2V8",
+        "3": "CAM_D0_2V8",
+        "4": "CAM_D1_2V8",
+        "5": "CAM_D2_2V8",
+        "6": "CAM_D3_2V8",
+        "7": "CAM_D4_2V8",
+        "8": "CAM_D5_2V8",
+        "9": "CAM_D6_2V8",
+        "10": "CAM_D7_2V8",
+        "11": "GND",
+        "12": "GND",
+        "13": "GND",
+        "14": "CAM_D7_CPU",
+        "15": "CAM_D6_CPU",
+        "16": "CAM_D5_CPU",
+        "17": "CAM_D4_CPU",
+        "18": "CAM_D3_CPU",
+        "19": "CAM_D2_CPU",
+        "20": "CAM_D1_CPU",
+        "21": "CAM_D0_CPU",
+        "22": "GND",
+        "23": "+3V3",
+        "24": "+3V3"
+      },
+      "page": 4,
+      "note": "",
+      "footprint": "Package_SO:TSSOP-24_4.4x7.8mm_P0.65mm"
+    },
+    {
+      "ref": "C25",
+      "kind": "C",
+      "value": "100nF translator A",
+      "nets": {
+        "1": "CAM_2V8",
+        "2": "GND"
+      },
+      "page": 4,
+      "note": "",
+      "footprint": ""
+    },
+    {
+      "ref": "C26",
+      "kind": "C",
+      "value": "100nF translator B",
+      "nets": {
+        "1": "+3V3",
+        "2": "GND"
+      },
+      "page": 4,
+      "note": "",
+      "footprint": ""
+    },
+    {
+      "ref": "U8",
+      "kind": "SN74AXC8T245PW",
+      "value": "SN74AXC8T245PWR",
+      "nets": {
+        "1": "CAM_2V8",
+        "2": "CAM_2V8",
+        "3": "CAM_PCLK_2V8",
+        "4": "CAM_VSYNC_2V8",
+        "5": "CAM_HREF_2V8",
+        "6": "GND",
+        "7": "GND",
+        "8": "GND",
+        "9": "GND",
+        "10": "GND",
+        "11": "GND",
+        "12": "GND",
+        "13": "GND",
+        "14": null,
+        "15": null,
+        "16": null,
+        "17": null,
+        "18": null,
+        "19": "CAM_HREF_CPU",
+        "20": "CAM_VSYNC_CPU",
+        "21": "CAM_PCLK_CPU",
+        "22": "GND",
+        "23": "+3V3",
+        "24": "+3V3"
+      },
+      "page": 4,
+      "note": "",
+      "footprint": "Package_SO:TSSOP-24_4.4x7.8mm_P0.65mm"
+    },
+    {
+      "ref": "C27",
+      "kind": "C",
+      "value": "100nF translator A",
+      "nets": {
+        "1": "CAM_2V8",
+        "2": "GND"
+      },
+      "page": 4,
+      "note": "",
+      "footprint": ""
+    },
+    {
+      "ref": "C28",
+      "kind": "C",
+      "value": "100nF translator B",
+      "nets": {
+        "1": "+3V3",
+        "2": "GND"
+      },
+      "page": 4,
+      "note": "",
+      "footprint": ""
+    },
+    {
+      "ref": "U9",
+      "kind": "SN74AXC1T45DBV",
+      "value": "SN74AXC1T45DBVR",
+      "nets": {
+        "1": "+3V3",
+        "2": "GND",
+        "3": "CAM_XCLK_CPU",
+        "4": "CAM_XCLK_SHIFT",
+        "5": "+3V3",
+        "6": "CAM_2V8"
+      },
+      "page": 4,
+      "note": "",
+      "footprint": "Package_TO_SOT_SMD:SOT-23-6"
+    },
+    {
+      "ref": "R24",
+      "kind": "R",
+      "value": "22R source damping",
+      "nets": {
+        "1": "CAM_XCLK_SHIFT",
+        "2": "CAM_XCLK_2V8"
+      },
+      "page": 4,
+      "note": "",
+      "footprint": ""
+    },
+    {
+      "ref": "C29",
+      "kind": "C",
+      "value": "100nF translator A",
+      "nets": {
+        "1": "+3V3",
+        "2": "GND"
+      },
+      "page": 4,
+      "note": "",
+      "footprint": ""
+    },
+    {
+      "ref": "C30",
+      "kind": "C",
+      "value": "100nF translator B",
+      "nets": {
+        "1": "CAM_2V8",
+        "2": "GND"
+      },
+      "page": 4,
+      "note": "",
+      "footprint": ""
+    },
+    {
+      "ref": "U10",
+      "kind": "SN74AXC1T45DBV",
+      "value": "SN74AXC1T45DBVR",
+      "nets": {
+        "1": "+3V3",
+        "2": "GND",
+        "3": "CAM_PWDN_CPU",
+        "4": "CAM_PWDN_SHIFT",
+        "5": "+3V3",
+        "6": "CAM_2V8"
+      },
+      "page": 4,
+      "note": "",
+      "footprint": "Package_TO_SOT_SMD:SOT-23-6"
+    },
+    {
+      "ref": "R25",
+      "kind": "R",
+      "value": "22R source damping",
+      "nets": {
+        "1": "CAM_PWDN_SHIFT",
+        "2": "CAM_PWDN_2V8"
+      },
+      "page": 4,
+      "note": "",
+      "footprint": ""
+    },
+    {
+      "ref": "C31",
+      "kind": "C",
+      "value": "100nF translator A",
+      "nets": {
+        "1": "+3V3",
+        "2": "GND"
+      },
+      "page": 4,
+      "note": "",
+      "footprint": ""
+    },
+    {
+      "ref": "C32",
+      "kind": "C",
+      "value": "100nF translator B",
+      "nets": {
+        "1": "CAM_2V8",
+        "2": "GND"
+      },
+      "page": 4,
+      "note": "",
+      "footprint": ""
+    },
+    {
+      "ref": "U11",
+      "kind": "SN74AXC1T45DBV",
+      "value": "SN74AXC1T45DBVR",
+      "nets": {
+        "1": "+3V3",
+        "2": "GND",
+        "3": "CAM_RESETn_CPU",
+        "4": "CAM_RESETn_SHIFT",
+        "5": "+3V3",
+        "6": "CAM_2V8"
+      },
+      "page": 4,
+      "note": "",
+      "footprint": "Package_TO_SOT_SMD:SOT-23-6"
+    },
+    {
+      "ref": "R26",
+      "kind": "R",
+      "value": "22R source damping",
+      "nets": {
+        "1": "CAM_RESETn_SHIFT",
+        "2": "CAM_RESETn_2V8"
+      },
+      "page": 4,
+      "note": "",
+      "footprint": ""
+    },
+    {
+      "ref": "C33",
+      "kind": "C",
+      "value": "100nF translator A",
+      "nets": {
+        "1": "+3V3",
+        "2": "GND"
+      },
+      "page": 4,
+      "note": "",
+      "footprint": ""
+    },
+    {
+      "ref": "C34",
+      "kind": "C",
+      "value": "100nF translator B",
+      "nets": {
+        "1": "CAM_2V8",
+        "2": "GND"
+      },
+      "page": 4,
+      "note": "",
+      "footprint": ""
+    },
+    {
+      "ref": "R27",
+      "kind": "R",
+      "value": "10k",
+      "nets": {
+        "1": "CAM_2V8",
+        "2": "CAM_RESETn_2V8"
+      },
+      "page": 4,
+      "note": "",
+      "footprint": ""
+    },
+    {
+      "ref": "R28",
+      "kind": "R",
+      "value": "100k default powerdown",
+      "nets": {
+        "1": "CAM_PWDN_2V8",
+        "2": "CAM_2V8"
+      },
+      "page": 4,
+      "note": "",
+      "footprint": ""
+    },
+    {
+      "ref": "R29",
+      "kind": "R",
+      "value": "33R source damping",
+      "nets": {
+        "1": "MIC_CLK_SOC",
+        "2": "MIC_CLK"
+      },
+      "page": 5,
+      "note": "",
+      "footprint": ""
+    },
+    {
+      "ref": "U12",
+      "kind": "MP34DT06J",
+      "value": "MP34DT06JTR",
+      "nets": {
+        "1": "+3V3",
+        "2": "GND",
+        "3": "MIC_CLK",
+        "4": "MIC_DATA",
+        "5": "GND"
+      },
+      "page": 5,
+      "note": "",
+      "footprint": ""
+    },
+    {
+      "ref": "C35",
+      "kind": "C",
+      "value": "1uF mic local",
+      "nets": {
+        "1": "+3V3",
+        "2": "GND"
+      },
+      "page": 5,
+      "note": "",
+      "footprint": ""
+    },
+    {
+      "ref": "C36",
+      "kind": "C",
+      "value": "100nF mic local",
+      "nets": {
+        "1": "+3V3",
+        "2": "GND"
+      },
+      "page": 5,
+      "note": "",
+      "footprint": ""
+    },
+    {
+      "ref": "R30",
+      "kind": "R",
+      "value": "4.7k",
+      "nets": {
+        "1": "+3V3",
+        "2": "AUX_SDA"
+      },
+      "page": 5,
+      "note": "",
+      "footprint": ""
+    },
+    {
+      "ref": "R31",
+      "kind": "R",
+      "value": "4.7k",
+      "nets": {
+        "1": "+3V3",
+        "2": "AUX_SCL"
+      },
+      "page": 5,
+      "note": "",
+      "footprint": ""
+    },
+    {
+      "ref": "U13",
+      "kind": "DRV2605L",
+      "value": "DRV2605LDGSR",
+      "nets": {
+        "1": "HAPTIC_REG",
+        "2": "AUX_SCL",
+        "3": "AUX_SDA",
+        "4": "GND",
+        "5": "+3V3",
+        "6": "+3V3",
+        "7": "MOTOR_PLUS",
+        "8": "GND",
+        "9": "MOTOR_MINUS",
+        "10": "+3V3"
+      },
+      "page": 5,
+      "note": "",
+      "footprint": "Package_SO:TSSOP-10_3x3mm_P0.5mm"
+    },
+    {
+      "ref": "C37",
+      "kind": "C",
+      "value": "1uF",
+      "nets": {
+        "1": "HAPTIC_REG",
+        "2": "GND"
+      },
+      "page": 5,
+      "note": "",
+      "footprint": ""
+    },
+    {
+      "ref": "C38",
+      "kind": "C",
+      "value": "1uF haptic local",
+      "nets": {
+        "1": "+3V3",
+        "2": "GND"
+      },
+      "page": 5,
+      "note": "",
+      "footprint": ""
+    },
+    {
+      "ref": "C39",
+      "kind": "C",
+      "value": "22uF haptic bulk",
+      "nets": {
+        "1": "+3V3",
+        "2": "GND"
+      },
+      "page": 5,
+      "note": "",
+      "footprint": ""
+    },
+    {
+      "ref": "J6",
+      "kind": "JST2",
+      "value": "10x2.7mm ERM motor; firmware voltage/clamp calibration REQUIRED",
+      "nets": {
+        "1": "MOTOR_PLUS",
+        "2": "MOTOR_MINUS"
+      },
+      "page": 5,
+      "note": "",
+      "footprint": "Connector_JST:JST_PH_B2B-PH-K_1x02_P2.00mm_Vertical"
+    },
+    {
+      "ref": "U14",
+      "kind": "MAX17048",
+      "value": "MAX17048G+T10",
+      "nets": {
+        "1": "GND",
+        "2": "BAT",
+        "3": "BAT",
+        "4": "GND",
+        "5": null,
+        "6": "GND",
+        "7": "AUX_SCL",
+        "8": "AUX_SDA",
+        "9": "GND"
+      },
+      "page": 5,
+      "note": "",
+      "footprint": ""
+    },
+    {
+      "ref": "C40",
+      "kind": "C",
+      "value": "100nF gauge local",
+      "nets": {
+        "1": "BAT",
+        "2": "GND"
+      },
+      "page": 5,
+      "note": "",
+      "footprint": ""
+    },
+    {
+      "ref": "R32",
+      "kind": "R",
+      "value": "10k",
+      "nets": {
+        "1": "+3V3",
+        "2": "SPELL_BTN"
+      },
+      "page": 5,
+      "note": "",
+      "footprint": ""
+    },
+    {
+      "ref": "C41",
+      "kind": "C",
+      "value": "100nF",
+      "nets": {
+        "1": "SPELL_BTN",
+        "2": "GND"
+      },
+      "page": 5,
+      "note": "",
+      "footprint": ""
+    },
+    {
+      "ref": "SW4",
+      "kind": "SW",
+      "value": "Momentary spell button; switch MPN REVIEW",
+      "nets": {
+        "1": "SPELL_BTN",
+        "2": "GND"
+      },
+      "page": 5,
+      "note": "",
+      "footprint": ""
+    },
+    {
+      "ref": "TP8",
+      "kind": "TP",
+      "value": "+3V3",
+      "nets": {
+        "1": "+3V3"
+      },
+      "page": 5,
+      "note": "",
+      "footprint": "TestPoint:TestPoint_Pad_D1.0mm"
+    },
+    {
+      "ref": "TP9",
+      "kind": "TP",
+      "value": "CAM_2V8",
+      "nets": {
+        "1": "CAM_2V8"
+      },
+      "page": 5,
+      "note": "",
+      "footprint": "TestPoint:TestPoint_Pad_D1.0mm"
+    },
+    {
+      "ref": "TP10",
+      "kind": "TP",
+      "value": "CAM_1V5",
+      "nets": {
+        "1": "CAM_1V5"
+      },
+      "page": 5,
+      "note": "",
+      "footprint": "TestPoint:TestPoint_Pad_D1.0mm"
+    },
+    {
+      "ref": "TP11",
+      "kind": "TP",
+      "value": "SYS",
+      "nets": {
+        "1": "SYS"
+      },
+      "page": 5,
+      "note": "",
+      "footprint": "TestPoint:TestPoint_Pad_D1.0mm"
+    },
+    {
+      "ref": "TP12",
+      "kind": "TP",
+      "value": "BAT",
+      "nets": {
+        "1": "BAT"
+      },
+      "page": 5,
+      "note": "",
+      "footprint": "TestPoint:TestPoint_Pad_D1.0mm"
+    }
+  ]
+}

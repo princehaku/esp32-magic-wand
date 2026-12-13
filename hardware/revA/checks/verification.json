@@ -1,0 +1,24 @@
+{
+  "status": "PASS: schematic connectivity only, NOT hardware qualification",
+  "erc_errors": 0,
+  "erc_warnings": 0,
+  "exported_connected_pin_assignments_verified": 383,
+  "no_connect_assignments_verified": 27,
+  "component_count_including_2_power_flags": 114,
+  "physical_BOM_line_count": 112,
+  "net_count": 108,
+  "design_peak_budget_3V3_A": 0.8,
+  "assumed_min_battery_V": 3.0,
+  "assumed_conversion_efficiency": 0.85,
+  "calculated_battery_current_budget_A": 1.035294117647059,
+  "does_not_prove": [
+    "footprint correctness",
+    "PCB routability or DRC",
+    "camera supply timing",
+    "DVP timing and signal integrity",
+    "RF impedance and antenna performance",
+    "battery compatibility and thermal safety",
+    "voice recognition or latency",
+    "mechanical assembly"
+  ]
+}

@@ -1,0 +1,58 @@
+[
+  {
+    "name": "bq24074",
+    "url": "https://www.ti.com/lit/ds/symlink/bq24074.pdf",
+    "ok": true,
+    "bytes": 3739103,
+    "error": ""
+  },
+  {
+    "name": "tps63802",
+    "url": "https://www.ti.com/lit/ds/symlink/tps63802.pdf",
+    "ok": true,
+    "bytes": 2466159,
+    "error": ""
+  },
+  {
+    "name": "mp34dt06j",
+    "url": "https://www.st.com/resource/en/datasheet/mp34dt06j.pdf",
+    "ok": false,
+    "bytes": 0,
+    "error": "curl: (56) The requested URL returned error: 567\n"
+  },
+  {
+    "name": "sn74axc8t245",
+    "url": "https://www.ti.com/lit/ds/symlink/sn74axc8t245.pdf",
+    "ok": true,
+    "bytes": 2203973,
+    "error": ""
+  },
+  {
+    "name": "sn74axc1t45",
+    "url": "https://www.ti.com/lit/ds/symlink/sn74axc1t45.pdf",
+    "ok": true,
+    "bytes": 1840072,
+    "error": ""
+  },
+  {
+    "name": "drv2605l",
+    "url": "https://www.ti.com/lit/ds/symlink/drv2605l.pdf",
+    "ok": true,
+    "bytes": 2642481,
+    "error": ""
+  },
+  {
+    "name": "tlv700",
+    "url": "https://www.ti.com/lit/ds/symlink/tlv700.pdf",
+    "ok": true,
+    "bytes": 1123994,
+    "error": ""
+  },
+  {
+    "name": "max17048",
+    "url": "https://www.analog.com/media/en/technical-documentation/data-sheets/max17048-max17049.pdf",
+    "ok": true,
+    "bytes": 1109267,
+    "error": ""
+  }
+]

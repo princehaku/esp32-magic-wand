@@ -1,0 +1,1 @@
+(sym_lib_table (version 7) (lib (name "Wand") (type "KiCad") (uri "${KIPRJMOD}/Wand.kicad_sym") (options "") (descr "Local reviewed-pin schematic draft symbols")))

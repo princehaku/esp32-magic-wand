@@ -1,0 +1,9 @@
+# Generated previews, local datasheet downloads and KiCad user state.
+previews/
+datasheets/
+__pycache__/
+*.zip
+*.kicad_prl
+*-backups/
+~*.lck
+.DS_Store

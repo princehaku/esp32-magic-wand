@@ -1,0 +1,25 @@
+{
+  "charge_current_nominal_A": 0.24929971988795518,
+  "termination_USB500_nominal_A": 0.010168067226890756,
+  "termination_USB100_nominal_A": 0.0033893557422969185,
+  "buck_voltage_nominal_V": 3.3,
+  "timer_hours_nominal": 6.653333333333333,
+  "supply_design_intent": "3V3 regulator capability is not permission to exceed battery discharge rating",
+  "old_350mAh_battery_max_discharge_A": 0.525,
+  "new_candidate": "KeepPower P1495U 3.6V 950mAh protected 14500",
+  "candidate_continuous_discharge_A": 1.8,
+  "candidate_external_charger_standard_A": 0.5,
+  "candidate_manufacturer_url": "https://keeppower.com.cn/products_detail.php?id=661",
+  "candidate_mechanical_dimensions_not_locked": true,
+  "battery_requires_measured_worst_case_current_and_thermal_validation": true,
+  "camera_IO_V": 2.8,
+  "camera_core_V": 1.5,
+  "usb_input_default_mA": 100,
+  "usb_input_after_host_configuration_mA": 500,
+  "board_outline_budget_mm": [
+    16,
+    90
+  ],
+  "layers_budget": 4,
+  "board_outline_and_routing_validated": false
+}

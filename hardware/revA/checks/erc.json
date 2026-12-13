@@ -1,0 +1,61 @@
+{
+    "$schema": "https://schemas.kicad.org/erc.v1.json",
+    "coordinate_units": "mm",
+    "date": "2026-12-13T17:57:08",
+    "ignored_checks": [
+        {
+            "description": "Global label only appears once in the schematic",
+            "key": "single_global_label"
+        },
+        {
+            "description": "Four connection points are joined together",
+            "key": "four_way_junction"
+        },
+        {
+            "description": "SPICE model issue",
+            "key": "simulation_model_issue"
+        },
+        {
+            "description": "Assigned footprint doesn't match footprint filters",
+            "key": "footprint_filter"
+        }
+    ],
+    "included_severities": [
+        "error",
+        "warning"
+    ],
+    "kicad_version": "10.0.8",
+    "sheets": [
+        {
+            "path": "/",
+            "uuid_path": "/db6d7743-0303-508a-b8bd-e03f4258332b",
+            "violations": []
+        },
+        {
+            "path": "/USB-C + protected 1S battery + power-path + 3V3 buck-boost/",
+            "uuid_path": "/db6d7743-0303-508a-b8bd-e03f4258332b/1f9bffed-7157-546b-87f9-b5d533fcc6ad",
+            "violations": []
+        },
+        {
+            "path": "/ESP32-S3-PICO-1-N8R8 / no external flash or crystal/",
+            "uuid_path": "/db6d7743-0303-508a-b8bd-e03f4258332b/dcdb0853-08b1-59d1-bb9a-13f62099f167",
+            "violations": []
+        },
+        {
+            "path": "/OV5640 FPC24 + switched 2V8 / 1V5 camera rails/",
+            "uuid_path": "/db6d7743-0303-508a-b8bd-e03f4258332b/51904b8c-2959-5c42-b843-c2d2c37a6ee0",
+            "violations": []
+        },
+        {
+            "path": "/Camera voltage translation: no 3V3 direct drive into 2V8 IO/",
+            "uuid_path": "/db6d7743-0303-508a-b8bd-e03f4258332b/70777de7-4a41-50ac-ae70-f6ddf4d490ee",
+            "violations": []
+        },
+        {
+            "path": "/PDM microphone + haptic driver + fuel gauge + spell button/",
+            "uuid_path": "/db6d7743-0303-508a-b8bd-e03f4258332b/b37bd453-14b9-5c38-95f9-cbc1ae015c95",
+            "violations": []
+        }
+    ],
+    "source": "wand.kicad_sch"
+}

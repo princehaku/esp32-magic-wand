@@ -1,0 +1,8 @@
+Category,Quantity,Candidate,Status,Constraint
+Battery,1,KeepPower P1495U protected 14500 950mAh 3.6V,Electrical candidate only,1.8A continuous manufacturer rating; dimensions/holder/NTC integration NOT locked
+Battery holder,1,Protected-14500 compatible holder,MPN NOT selected,Do not solder directly to cell; include protected-cell length and polarity in CAD
+Battery temperature,1,10k NTC Semitec 103AT-2 or qualified equivalent,Candidate,Must be thermally coupled to cell and recheck actual charge temperature thresholds
+Camera module,1,Seeed fixed-focus OV5640 with documented 24-pin FPC,Candidate exact purchase SKU pending,Not arbitrary pin-compatible OV5640; supply timing/contact orientation/bend radius need review
+Motor,1,10x2.7mm ERM vibration motor,MPN NOT selected,Rated voltage/current must match DRV2605L firmware calibration
+Antenna,1,2.4GHz 50-ohm U.FL antenna,MPN NOT selected,Real antenna clearance and RF tune not validated
+Wiring and fasteners,1 set,NTC/motor/battery leads and supports,Not designed yet,Reserve nonoverlapping space; maintain service access
