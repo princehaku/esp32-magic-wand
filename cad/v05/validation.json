@@ -1,0 +1,132 @@
+{
+  "version": "v0.5",
+  "stage": "appearance refinement and battery-only fit study; not a functional enclosure",
+  "length_mm": 340,
+  "tip_cap_radius_mm": 2,
+  "battery_reference_mm": [
+    19.6,
+    5.2,
+    36
+  ],
+  "battery_reference_capacity_mAh": 350,
+  "battery_cavity_mm": [
+    20.4,
+    6.6,
+    38
+  ],
+  "minimum_tested_battery_cavity_wall_mm": 1.2,
+  "battery_each_face_additional_clearance_test_mm": 0.2,
+  "geometric_checks": {
+    "battery_in_cavity_outside_mm3": 0.0,
+    "battery_plus_0_2mm_each_face_outside_cavity_mm3": 0.0,
+    "cavity_with_1_2mm_wall_outside_outer_mm3": 0.0
+  },
+  "custom_board_study_only_mm": [
+    9.4,
+    3.2,
+    34
+  ],
+  "custom_board_study_outside_outer_mm3": 0.0,
+  "custom_board_is_real_selected_part": false,
+  "full_electronics_fit_verified": false,
+  "camera_and_fpc_verified": false,
+  "stl_files": [
+    {
+      "file": "wand_v05_primary_SLIM22_SOLID_APPEARANCE_REFERENCE_340mm.stl",
+      "removed_zero_area_triangles": 1,
+      "stage": "reference",
+      "watertight": true,
+      "positive_volume": true,
+      "components": 1,
+      "bounds_mm": [
+        21.971529006958008,
+        18.034770011901855,
+        340.0
+      ]
+    },
+    {
+      "file": "wand_v05_WIDE_BATTERY_STUDY_ONLY_340mm.stl",
+      "removed_zero_area_triangles": 1,
+      "stage": "reference",
+      "watertight": true,
+      "positive_volume": true,
+      "components": 1,
+      "bounds_mm": [
+        25.564209938049316,
+        20.926047325134277,
+        340.0
+      ]
+    },
+    {
+      "file": "battery_fit_coupon_lower.stl",
+      "removed_zero_area_triangles": 0,
+      "stage": "battery-fit-coupon",
+      "watertight": true,
+      "positive_volume": true,
+      "components": 1,
+      "bounds_mm": [
+        25.532784468086902,
+        54.99999989671496,
+        10.531848807470702
+      ]
+    },
+    {
+      "file": "battery_fit_coupon_upper.stl",
+      "removed_zero_area_triangles": 0,
+      "stage": "battery-fit-coupon",
+      "watertight": true,
+      "positive_volume": true,
+      "components": 1,
+      "bounds_mm": [
+        25.561119965277612,
+        54.99999989937861,
+        10.388906378881835
+      ]
+    },
+    {
+      "file": "battery_DIMENSION_DUMMY_DO_NOT_USE_AS_CELL.stl",
+      "removed_zero_area_triangles": 0,
+      "stage": "battery-fit-coupon",
+      "watertight": true,
+      "positive_volume": true,
+      "components": 1,
+      "bounds_mm": [
+        19.600000381469727,
+        36.0,
+        5.199999809265137
+      ]
+    }
+  ],
+  "remaining_requirements": {
+    "battery": "22mm primary does not fit this candidate with wall allowance; a separate 25.6mm trial passes geometry only, not adopted as primary",
+    "camera": "required; location, FPC and optical solution unresolved; no pretend window",
+    "audio": "required; mic and acoustic routing unresolved",
+    "controller": "requires fresh hardware layout; custom-board reserve is not a built PCB",
+    "button": "required; hidden control position not finalized",
+    "vibration_and_indicator": "required; placement and drive not finalized",
+    "charging_and_power": "required; no validated power path or external charging port",
+    "fasteners_and_service": "required; full enclosure split/retention deferred pending silhouette approval"
+  },
+  "not_verified": [
+    "physical print",
+    "physical cell and connector fit",
+    "electrical or battery safety",
+    "camera optical view and FPC",
+    "manufacturable custom PCB",
+    "full enclosure fixation and service",
+    "firmware and Home Assistant operation"
+  ],
+  "primary_silhouette_bounds_mm": [
+    21.982912655465515,
+    18.041533087092553,
+    340.0000001
+  ],
+  "battery_study_outer_bounds_mm": [
+    25.579957072726465,
+    20.940285276252293,
+    340.0000001
+  ],
+  "primary_slim_retained_battery_reference_fits_with_1_2mm_wall": false,
+  "battery_wall_envelope_outside_primary_slim_mm3": 683.7284496805885,
+  "wide_battery_study_is_primary_design": false
+}
